@@ -1,0 +1,98 @@
+[
+ {
+  "id": "l00",
+  "text": "Stesso gioco. Stesso giorno.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0
+ },
+ {
+  "id": "l01",
+  "text": "Lui ha speso ottanta euro. Lei... ne ha guadagnati centocinquanta.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.3
+ },
+ {
+  "id": "l02",
+  "text": "Lui è Matteo. Ha pagato GTA 6 a prezzo pieno.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.55
+ },
+ {
+  "id": "l03",
+  "text": "Lei è Sofia. Ha fatto una cosa diversa.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.5
+ },
+ {
+  "id": "l04",
+  "text": "Ha aperto un conto Buddy con un codice amico.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.5
+ },
+ {
+  "id": "l05",
+  "text": "Ottanta euro di bonus. GTA costa settantanove e novantanove.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.45
+ },
+ {
+  "id": "l06",
+  "text": "Le è avanzato pure un centesimo.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.35
+ },
+ {
+  "id": "l07",
+  "text": "Poi ha mandato il suo codice a tre amici.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.55
+ },
+ {
+  "id": "l08",
+  "text": "Cinquanta euro per ognuno. Centocinquanta euro.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.4
+ },
+ {
+  "id": "l09",
+  "text": "Matteo ha un gioco. Sofia ha un gioco... e centocinquanta euro.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.6
+ },
+ {
+  "id": "l10",
+  "text": "E tu, da che parte stai?",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.6
+ },
+ {
+  "id": "l11",
+  "text": "Il codice è sullo schermo. Condizioni nel link in bio.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.6
+ }
+]
