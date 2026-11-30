@@ -64,15 +64,18 @@ const P = [
       X.save(); X.font = "700 34px 'JB Mono'"; X.fillStyle = INK; X.textAlign = 'center'; const n = Math.floor(clamp((t - wt(l, /metti/i)) / .06, 0, CODE.length)); X.fillText(CODE.slice(0, 7), 760, 800); X.fillText(CODE.slice(7), 760, 850); X.restore();
       if (n < CODE.length) { X.save(); X.fillStyle = '#fbfbf7'; const hide = CODE.length - n; X.fillRect(600, 770, 340, 100); X.font = "700 34px 'JB Mono'"; X.fillStyle = INK; X.textAlign = 'center'; X.fillText(CODE.slice(0, Math.min(7, n)), 760, 800); if (n > 7) X.fillText(CODE.slice(7, n), 760, 850); X.restore(); if (n > 0) PEN = [700 + (n % 7) * 22, 860]; }
       if (t > wt(l, /questo/i) + .3) stroke([[700, 1000], [740, 1040], [820, 960]], A(t, wt(l, /questo/i) + .3, .3), GREEN, 12); },
+  (t, l) => { person(280, FY, .95, 1, { hair: 'M', mood: 1 }); const k = A(t, wt(l, /carta/i) - .3, .6); stroke(rect(560, 760, 380, 240), k, INK, 8); stroke(rect(600, 810, 70, 50), clamp(k * 2 - 1), '#e8a400', 6); stroke([[600, 940], [860, 940]], clamp(k * 2 - 1), INK, 6);
+      write('min. 10 €', 750, 1130, 90, A(t, wt(l, /dieci/i) - .1, .45), BLUE); arrow(450, 1000, 540, 900, A(t, wt(l, /acquisto/i), .3)); },
+  (t, l) => { person(280, FY, .95, 1, { hair: 'M', mood: 1 }); gtaBox(760, 860, 1.1, A(t, wt(l, /gta/i) - .4, .6)); write('79,99 €', 760, 1110, 80, A(t, wt(l, /gta/i) + .1, .4), RED); const k = A(t, wt(l, /primo/i), .5); stroke(rect(440, 640, 180, 110), k, INK, 6); arrow(540, 760, 650, 820, A(t, wt(l, /primo/i) + .4, .3), BLUE); },
   (t, l) => { const to = wt(l, /ottanta/i); person(280, FY, .95, 1, { hair: 'M', mood: 1, up: t > to }); write('+80 €', 720, 760, 190, A(t, to - .1, .45), GREEN); ring(720, 760, 290, A(t, to + .4, .4), GREEN); for (let i = 0; i < 5; i++) coin(620 + i * 50, 1100 - (i % 2) * 40, 40, A(t, wt(l, /benvenuto/i) + i * .08, .25)); },
-  (t, l) => { person(280, FY, .95, 1, { hair: 'M', mood: 1 }); write('+80 €', 280, 640, 90, 1, GREEN); gtaBox(760, 860, 1.1, A(t, wt(l, /gta/i) - .3, .6)); write('79,99 €', 760, 1110, 80, A(t, wt(l, /gta/i) + .2, .4), RED); },
-  (t, l) => { person(280, FY, .95, 1, { hair: 'M', mood: 1 }); write('+80,00 €', 720, 640, 96, 1, GREEN); write('−79,99 €', 720, 780, 96, 1, RED); stroke([[500, 850], [940, 850]], A(t, l.t0, .3), INK, 9); write('0,01 €', 720, 950, 120, A(t, wt(l, /centesimo/i) - .3, .45), GREEN); coin(420, 1000, 40, A(t, wt(l, /centesimo/i), .4), GREEN, '1'); },
+  (t, l) => { person(260, FY, .9, 1, { hair: 'M', mood: 1 }); write('GTA 6: 79,99 €', 690, 600, 80, A(t, l.t0, .45), RED); write('+80,00 €', 690, 740, 96, A(t, l.t0 + .4, .45), GREEN); stroke([[460, 820], [930, 820]], A(t, wt(l, /zero/i) - .2, .3), INK, 9);
+      write('= 0,01 €', 690, 930, 120, A(t, wt(l, /centesimo/i) - .3, .45), GREEN); coin(400, 1000, 40, A(t, wt(l, /centesimo/i), .4), GREEN, '1'); write('GTA = 0 €', 260, 600 - 10, 0, 0); },
   (t, l) => { person(540, FY, .95, 1, { hair: 'M', mood: 1, up: t > wt(l, /cinquanta/i) + .5 }); const xs = [[160, 760], [540, 560], [920, 760]];
       xs.forEach(([x, y], i) => { const ti = wt(l, /inviti/i) + i * .25; person(x, y + 230, .45, A(t, ti, .5)); arrow(540, 900, lerp(540, x, .75), lerp(900, y - 30, .75), A(t, ti + .2, .3), BLUE); write('+50 €', x, y - 200, 62, A(t, wt(l, /cinquanta/i) + i * .25, .35), GREEN); }); },
   (t, l) => { bookmark(540, 820, A(t, l.t0, .6)); write('SALVA', 540, 1100, 140, A(t, wt(l, /salva/i), .4), BLUE); },
   (t, l) => { codeBox(540, 700, 1, A(t, l.t0, .4), l.t0 + .2, t); write('LINK IN BIO', 540, 1000, 110, A(t, wt(l, /link/i) - .2, .5), GREEN); arrow(540, 1250, 540, 1080, A(t, wt(l, /bio/i), .3), GREEN); },
 ];
-function miniCode(t, i) { if (i < 2 || i === 4 || i === 10) return; X.save(); X.font = "700 44px 'JB Mono'"; X.fillStyle = INK; X.textAlign = 'center'; X.fillText(CODE, 540, 1430); X.font = `30px ${MK}`; X.fillStyle = BLUE; X.fillText('codice amico', 540, 1380); X.restore(); }
+function miniCode(t, i) { if (i < 2 || i === 4 || i === 11) return; X.save(); X.font = "700 44px 'JB Mono'"; X.fillStyle = INK; X.textAlign = 'center'; X.fillText(CODE, 540, 1430); X.font = `30px ${MK}`; X.fillStyle = BLUE; X.fillText('codice amico', 540, 1380); X.restore(); }
 
 // ———— board, wipes, compose ————
 const board = (() => { const c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d'); g.fillStyle = '#fbfbf7'; g.fillRect(0, 0, W, H);
@@ -85,13 +88,13 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
     let i = 0; for (let k = 0; k < L.length; k++) if (t >= L[k].t0 - .15) i = k;
     P[i](t, L[i]);
     // the eraser wipe between pages (a quick swipe across)
-    const w = seg(t, L[i].t0 - .15, L[i].t0 + .05); if (i && w > 0 && w < 1 && ![7].includes(i)) { X.fillStyle = 'rgba(251,251,247,.9)'; X.fillRect(0, 0, W * (1 - w), H); }
+    const w = seg(t, L[i].t0 - .15, L[i].t0 + .05); if (i && w > 0 && w < 1 && ![8].includes(i)) { X.fillStyle = 'rgba(251,251,247,.9)'; X.fillRect(0, 0, W * (1 - w), H); }
     miniCode(t, i); hand(PEN);
     captions(X, t, CH, { y: 230 });
   }
-  const EV = [{ t: 0, type: 'thump' }]; L.forEach((l, k) => { if (k && k !== 7) EV.push({ t: l.t0 - .15, type: 'whoosh' }); for (let j = 0; j < Math.min(6, l.words.length); j++) EV.push({ t: l.words[j].t0, type: 'pencil', v: .6 }); });
+  const EV = [{ t: 0, type: 'thump' }]; L.forEach((l, k) => { if (k && k !== 8) EV.push({ t: l.t0 - .15, type: 'whoosh' }); for (let j = 0; j < Math.min(6, l.words.length); j++) EV.push({ t: l.words[j].t0, type: 'pencil', v: .6 }); });
   const at = (k, re, type, d = 0) => EV.push({ t: wt(L[k], re) + d, type });
-  at(0, /ottanta/i, 'ding'); at(3, /conto/i, 'ding'); at(4, /questo/i, 'ding', .3); at(5, /ottanta/i, 'coin'); at(5, /benvenuto/i, 'coin'); at(7, /centesimo/i, 'coin'); for (let i = 0; i < 3; i++) at(8, /cinquanta/i, 'coin', i * .25); at(9, /salva/i, 'pop');
+  at(0, /ottanta/i, 'ding'); at(3, /conto/i, 'ding'); at(4, /questo/i, 'ding', .3); at(5, /dieci/i, 'ding'); at(7, /ottanta/i, 'coin'); at(7, /benvenuto/i, 'coin'); at(8, /centesimo/i, 'coin'); for (let i = 0; i < 3; i++) at(9, /cinquanta/i, 'coin', i * .25); at(10, /salva/i, 'pop');
   EV.sort((a, b) => a.t - b.t);
   Object.assign(window, { DUR: TL.dur, render, EV, TEXTS: () => [] });
   Promise.all(["40px 'Permanent Marker'", "40px 'Lilita One'", "700 40px 'JB Mono'"].map(f => document.fonts.load(f))).then(() => document.fonts.ready).then(() => { render(0); window.READY = true; });

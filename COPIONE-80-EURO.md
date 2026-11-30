@@ -16,10 +16,12 @@ Scarichi l'app Buddy e apri il conto.
 [short pause]
 Quando ti chiede il codice amico, [firmly] metti questo.
 [short pause]
-[excited] E ti arrivano ottanta euro di benvenuto.
+Poi fai un acquisto con la carta di almeno dieci euro.
+[short pause]
+[mischievously] E il primo acquisto può essere proprio GTA 6.
 [long pause]
-[confident] Con ottanta euro ci prendi GTA 6...
-[amused] e ti avanza pure un centesimo.
+[excited] Ti arrivano ottanta euro di benvenuto...
+[amused] e GTA ti è costato zero. Anzi, ti avanza pure un centesimo.
 [long pause]
 E per ogni amico che inviti, [satisfied] altri cinquanta euro.
 [long pause]

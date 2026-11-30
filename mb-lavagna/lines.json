@@ -41,7 +41,7 @@
  },
  {
   "id": "l05",
-  "text": "E ti arrivano ottanta euro di benvenuto.",
+  "text": "Poi fai un acquisto con la carta di almeno dieci euro.",
   "voice": "im_nicola",
   "speed": 0.95,
   "lang": "it",
@@ -49,22 +49,30 @@
  },
  {
   "id": "l06",
-  "text": "Con ottanta euro ci prendi GTA 6...",
+  "text": "E il primo acquisto può essere proprio GTA 6.",
   "voice": "im_nicola",
   "speed": 0.95,
   "lang": "it",
-  "gap": 0.55
+  "gap": 0.4
  },
  {
   "id": "l07",
-  "text": "e ti avanza pure un centesimo.",
+  "text": "Ti arrivano ottanta euro di benvenuto...",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.5
+ },
+ {
+  "id": "l08",
+  "text": "e GTA ti è costato zero. Anzi, ti avanza pure un centesimo.",
   "voice": "im_nicola",
   "speed": 0.95,
   "lang": "it",
   "gap": 0.3
  },
  {
-  "id": "l08",
+  "id": "l09",
   "text": "E per ogni amico che inviti, altri cinquanta euro.",
   "voice": "im_nicola",
   "speed": 0.95,
@@ -72,7 +80,7 @@
   "gap": 0.55
  },
  {
-  "id": "l09",
+  "id": "l10",
   "text": "Salva il video, così non lo perdi.",
   "voice": "im_nicola",
   "speed": 0.95,
@@ -80,7 +88,7 @@
   "gap": 0.6
  },
  {
-  "id": "l10",
+  "id": "l11",
   "text": "Condizioni e info nel link in bio.",
   "voice": "im_nicola",
   "speed": 0.95,
