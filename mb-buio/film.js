@@ -1,0 +1,44 @@
+// "Questo codice vale 80 €" — dark pictogram version: the code itself is the hook, on screen from the first frame.
+import { X, W, GROUND, WHITE, DIM, GREEN, A, person, pill, ground, line2, coin, phone, check, arrowUp, codeCard, glow, run, clamp, lerp, seg, eo, back, hash, TAU, CODE } from './stick.js';
+
+const CAPS = [
+  'Questo codice vale **80 €.**',
+  'E quasi *nessuno* lo **SA.**',
+  'Ti spiego come **FUNZIONA.**',
+  'Scarichi l’app **BUDDY** e apri il *conto.*',
+  'Quando ti chiede il *codice amico,* metti **QUESTO.**',
+  'E ti arrivano **+80 €** di *benvenuto.*',
+  'Con 80 € ci prendi **GTA 6…**',
+  'e ti avanza pure **1 CENTESIMO.**',
+  'Ogni amico che *inviti:* **+50 €.**',
+  '**SALVA** il video, così non lo *perdi.*',
+  'Condizioni e info nel **LINK IN BIO.**',
+];
+const wt = (l, re) => (l.words.find(w => re.test(w.w)) || l.words[0]).t0;
+const me = (t, o = {}) => person(o.x ?? 540, GROUND, { s: o.s ?? .9, label: 'TU', t, arms: o.arms, jump: o.jump, alpha: o.alpha ?? 1 });
+function spot(x, a) { if (a <= 0) return; X.save(); X.globalAlpha = a * .5; const g = X.createLinearGradient(0, 700, 0, GROUND); g.addColorStop(0, 'rgba(255,255,255,0)'); g.addColorStop(1, 'rgba(255,255,255,.22)'); X.fillStyle = g; X.beginPath(); X.moveTo(x - 30, 700); X.lineTo(x + 30, 700); X.lineTo(x + 210, GROUND + 10); X.lineTo(x - 210, GROUND + 10); X.fill(); X.restore(); }
+function box(x, y, s, a) { if (a <= 0) return; X.save(); X.globalAlpha = clamp(a); X.translate(x, y); X.scale(s, s); X.strokeStyle = WHITE; X.lineWidth = 5; glow(() => { X.beginPath(); X.roundRect(-90, -120, 180, 240, 12); X.stroke(); }, 20);
+  X.font = "900 46px 'Montserrat'"; X.fillStyle = WHITE; X.textAlign = 'center'; X.textBaseline = 'middle'; glow(() => X.fillText('GTA 6', 0, -55), 16); X.fillRect(-60, 10, 120, 4); X.restore(); }
+function bookmark(x, y, s, a) { if (a <= 0) return; const k = back(clamp(a), 2.4); X.save(); X.translate(x, y); X.scale(s * k, s * k); glow(() => { X.fillStyle = WHITE; X.beginPath(); X.moveTo(-80, -120); X.lineTo(80, -120); X.lineTo(80, 120); X.lineTo(0, 60); X.lineTo(-80, 120); X.closePath(); X.fill(); }, 30); X.restore(); }
+const stack = (x, n, t, t0) => { for (let i = 0; i < n; i++) coin(x, GROUND - 30 - i * 34, 30, A(t, t0 + i * .06, .15)); };
+
+const S = [
+  (lt, t, l) => { codeCard(540, 930, 1, t, -1, 1); pill('= 80 €', 540, 1160, 70, A(t, -.2, .25), true, GREEN); },
+  (lt, t, l) => { ground(); codeCard(540, 820, .7, t, -1, 1); [140, 280, 420, 660, 800, 940].forEach((x, i) => { person(x, GROUND, { s: .55, dim: true, t }); pill('?', x, GROUND - 300, 30, A(t, l.t0 + .2 + i * .08, .2), false, DIM); }); },
+  (lt, t, l) => { ground(); spot(540, A(t, l.t0, .3)); me(t, { s: lerp(.8, 1, eo(A(t, l.t0, .5))) }); },
+  (lt, t, l) => { ground(); me(t, { x: 300, arms: [.12, -1.2] }); phone(740, 990, 1.1, 1, () => { if (t < wt(l, /conto/i)) { X.font = "900 110px 'Montserrat'"; X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillStyle = WHITE; glow(() => X.fillText('B', 0, -20), 20); } else check(0, -10, 1.2, A(t, wt(l, /conto/i), .3)); }, t); },
+  (lt, t, l) => { ground(); me(t, { x: 300, arms: [.12, -1.2] }); phone(740, 990, 1.1, 1, () => { X.font = "900 18px 'Montserrat'"; X.textAlign = 'center'; X.fillStyle = DIM; X.fillText('CODICE AMICO', 0, -70); X.font = "700 19px 'JB Mono'"; X.fillStyle = WHITE;
+      const n = Math.floor(clamp((t - wt(l, /metti/i)) / .05, 0, CODE.length)); X.fillText(CODE.slice(0, n), 0, -30); if (t > wt(l, /questo/i) + .4) check(0, 50, .9, A(t, wt(l, /questo/i) + .4, .3)); }, t); },
+  (lt, t, l) => { ground(); const k = eo(A(t, wt(l, /ottanta/i) - .1, .5)); me(t, { x: 300, arms: k >= 1 ? [2.6, -2.6] : [.12, -1.2], jump: k >= 1 ? 14 * Math.abs(Math.sin(t * 7)) : 0 }); phone(740, 990, 1.1, 1 - k, null, t);
+      pill('+80 €', lerp(740, 300, k), lerp(990, 850, k), 56, k > 0 ? 1 : 0, true, GREEN); if (k >= 1) stack(470, 8, t, wt(l, /benvenuto/i) - .3); },
+  (lt, t, l) => { ground(); me(t, { x: 300 }); stack(470, 8, t, -9); box(760, 950, 1.1, A(t, wt(l, /gta/i) - .1, .3)); pill('79,99 €', 760, 1150, 40, A(t, wt(l, /gta/i) + .2, .3)); },
+  (lt, t, l) => { ground(); me(t, { x: 300, arms: [.12, -1.2] }); box(760, 950, 1.1, 1); check(760, 950, 1.4, A(t, l.t0, .3)); coin(470, GROUND - 30, 24, A(t, wt(l, /centesimo/i) - .1, .25)); pill('0,01 €', 470, GROUND - 120, 36, A(t, wt(l, /centesimo/i), .25), true, GREEN); },
+  (lt, t, l) => { ground(); me(t, { arms: t > wt(l, /cinquanta/i) + .5 ? [2.6, -2.6] : undefined }); const xs = [180, 360, 900];
+      xs.forEach((x, i) => { const ti = wt(l, /inviti/i) + i * .2; line2(540, GROUND - 200, x, GROUND - 170, A(t, ti - .2, .3), WHITE, 2, 10); person(x, GROUND, { s: .62, t, alpha: A(t, ti, .2) }); const c = wt(l, /cinquanta/i) + i * .2, u = seg(t, c, c + .5); if (u > 0 && u < 1) coin(lerp(x, 540, u), GROUND - 260 - Math.sin(u * Math.PI) * 110, 24); pill('+50 €', x, GROUND - 330, 28, A(t, c, .2), true, GREEN); }); },
+  (lt, t, l) => { bookmark(540, 950, 1.3, A(t, l.t0, .3)); },
+  (lt, t, l) => { codeCard(540, 900, .95, t, -1, 1); arrowUp(540, 1200, 1, A(t, wt(l, /link/i), .3)); },
+];
+// the code stays visible after the hook, small, above TikTok's caption area
+function extra(t, i) { if (i < 2 || i === 4 || i === 10) return; codeCard(540, 1420, .55, t, -1, .9); }
+
+fetch('timeline.json').then(r => r.json()).then(TL => run({ TL, scenes: S, caps: CAPS, extra, ev: [{ t: 0, type: 'hit' }, { t: TL.lines[5].t0 + 1, type: 'cash' }, { t: TL.lines[7].t0 + 1.2, type: 'cash' }, { t: TL.lines[8].t0 + 2, type: 'cash' }] }));
