@@ -1,47 +1,47 @@
 1
-00:00:00,350 --> 00:00:02,695
+00:00:00,000 --> 00:00:02,220
 Questo codice vale ottanta euro.
 
 2
-00:00:03,145 --> 00:00:04,813
+00:00:02,860 --> 00:00:04,260
 E quasi nessuno lo sa.
 
 3
-00:00:05,363 --> 00:00:07,154
+00:00:05,260 --> 00:00:06,380
 Ti spiego come funziona.
 
 4
-00:00:07,554 --> 00:00:09,917
+00:00:06,830 --> 00:00:08,860
 Scarichi l'app Buddy e apri il conto.
 
 5
-00:00:10,317 --> 00:00:13,241
+00:00:09,300 --> 00:00:11,830
 Quando ti chiede il codice amico, metti questo.
 
 6
-00:00:13,691 --> 00:00:17,056
+00:00:12,270 --> 00:00:15,000
 Poi fai un acquisto con la carta di almeno dieci euro.
 
 7
-00:00:17,456 --> 00:00:20,646
+00:00:15,360 --> 00:00:18,370
 E il primo acquisto può essere proprio GTA 6.
 
 8
-00:00:21,146 --> 00:00:23,712
+00:00:19,130 --> 00:00:21,310
 Ti arrivano ottanta euro di benvenuto...
 
 9
-00:00:24,012 --> 00:00:28,399
+00:00:21,490 --> 00:00:25,300
 e GTA ti è costato zero. Anzi, ti avanza pure un centesimo.
 
 10
-00:00:28,949 --> 00:00:32,118
+00:00:25,690 --> 00:00:28,710
 E per ogni amico che inviti, altri cinquanta euro.
 
 11
-00:00:32,718 --> 00:00:35,009
+00:00:29,220 --> 00:00:30,910
 Salva il video, così non lo perdi.
 
 12
-00:00:35,459 --> 00:00:37,816
+00:00:31,350 --> 00:00:33,270
 Condizioni e info nel link in bio.
