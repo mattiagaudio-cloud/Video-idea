@@ -1,0 +1,82 @@
+[
+ {
+  "id": "l00",
+  "text": "Fuori dal supermercato, uno sconosciuto mi ferma: ti do ottanta euro.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Stringo il carrello e penso: ecco, la solita truffa.",
+  "gap": 0.55,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Tranquillo, non ti chiedo niente. Non devi darmi neanche un euro.",
+  "gap": 0.55,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Mi fa vedere il telefono: un conto Buddy.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Ti iscrivi con il mio codice amico e fai un acquisto di almeno dieci euro con la carta.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "E ricevi ottanta euro di benvenuto.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Ho provato. La spesa dopo l'ho pagata con la carta Buddy, e gli ottanta euro sono arrivati davvero.",
+  "gap": 0.6,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l07",
+  "text": "E se lo passi ai tuoi amici, cinquanta euro per ognuno.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l08",
+  "text": "Adesso lo sconosciuto sono io. Il codice è sullo schermo.",
+  "gap": 0.6,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l09",
+  "text": "Condizioni nel link in bio.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ }
+]
