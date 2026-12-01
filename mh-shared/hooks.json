@@ -1,0 +1,51 @@
+[
+ {
+  "id": "h_c1",
+  "text": "Non comprare GTA 6.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "h_c2",
+  "text": "Almeno... non con i tuoi soldi.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "h_b1",
+  "text": "Esiste un modo legale per avere GTA 6 gratis.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "h_b2",
+  "text": "E quasi nessuno lo conosce.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "h_l1",
+  "text": "Il tuo amico ha pagato GTA 6 ottanta euro.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "h_l2",
+  "text": "Tu... zero euro.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "trucco",
+  "text": "Ecco il trucco.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ }
+]

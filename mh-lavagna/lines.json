@@ -1,0 +1,98 @@
+[
+ {
+  "id": "l00",
+  "text": "Questo codice vale ottanta euro.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0
+ },
+ {
+  "id": "l01",
+  "text": "E quasi nessuno lo sa.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.45
+ },
+ {
+  "id": "l02",
+  "text": "Ti spiego come funziona.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.55
+ },
+ {
+  "id": "l03",
+  "text": "Scarichi l'app Buddy e apri il conto.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.4
+ },
+ {
+  "id": "l04",
+  "text": "Quando ti chiede il codice amico, metti questo.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.4
+ },
+ {
+  "id": "l05",
+  "text": "Poi fai un acquisto con la carta di almeno dieci euro.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.45
+ },
+ {
+  "id": "l06",
+  "text": "E il primo acquisto può essere proprio GTA 6.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.4
+ },
+ {
+  "id": "l07",
+  "text": "Ti arrivano ottanta euro di benvenuto...",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.5
+ },
+ {
+  "id": "l08",
+  "text": "e GTA ti è costato zero. Anzi, ti avanza pure un centesimo.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.3
+ },
+ {
+  "id": "l09",
+  "text": "E per ogni amico che inviti, altri cinquanta euro.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.55
+ },
+ {
+  "id": "l10",
+  "text": "Salva il video, così non lo perdi.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.6
+ },
+ {
+  "id": "l11",
+  "text": "Condizioni e info nel link in bio.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.45
+ }
+]
