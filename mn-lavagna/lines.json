@@ -1,0 +1,82 @@
+[
+ {
+  "id": "l00",
+  "text": "Sara ha diciannove anni. A fine mese le restano dodici euro.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0
+ },
+ {
+  "id": "l01",
+  "text": "Niente lavoretti strani, niente trading, niente promesse.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.5
+ },
+ {
+  "id": "l02",
+  "text": "Ha fatto una cosa sola: ha aperto un conto Buddy con un codice amico.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.5
+ },
+ {
+  "id": "l03",
+  "text": "Ha pagato la spesa con la carta, più di dieci euro.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.45
+ },
+ {
+  "id": "l04",
+  "text": "E le sono arrivati ottanta euro di benvenuto.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.4
+ },
+ {
+  "id": "l05",
+  "text": "Poi ha mandato il suo codice nel gruppo dell'università.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.55
+ },
+ {
+  "id": "l06",
+  "text": "Tre amiche si sono iscritte. Cinquanta euro per ognuna.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.45
+ },
+ {
+  "id": "l07",
+  "text": "Non è un lavoro. Non la fa diventare ricca.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.6
+ },
+ {
+  "id": "l08",
+  "text": "Ma sono duecentotrenta euro che prima non c'erano.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.35
+ },
+ {
+  "id": "l09",
+  "text": "Il codice è sullo schermo. Condizioni nel link in bio.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.6
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "l00",
+  "text": "Se qualcuno ti dice: ti regalo ottanta euro, pensi subito a una truffa.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0
+ },
+ {
+  "id": "l01",
+  "text": "Anche io. Poi ho capito come funziona.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.5
+ },
+ {
+  "id": "l02",
+  "text": "Una banca, per trovare nuovi clienti, spende soldi in pubblicità.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.55
+ },
+ {
+  "id": "l03",
+  "text": "Buddy invece quei soldi li dà a te.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.4
+ },
+ {
+  "id": "l04",
+  "text": "Ti iscrivi con un codice amico, fai un acquisto con la carta di almeno dieci euro...",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.5
+ },
+ {
+  "id": "l05",
+  "text": "e ricevi ottanta euro di benvenuto.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.3
+ },
+ {
+  "id": "l06",
+  "text": "E se inviti i tuoi amici, cinquanta euro per ognuno.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.5
+ },
+ {
+  "id": "l07",
+  "text": "Nessun trucco: è il loro modo di farsi conoscere.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.55
+ },
+ {
+  "id": "l08",
+  "text": "Il codice è sullo schermo. Condizioni nel link in bio.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.6
+ }
+]

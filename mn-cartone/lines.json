@@ -1,0 +1,74 @@
+[
+ {
+  "id": "l00",
+  "text": "Tre cose che avrei voluto sapere a diciotto anni.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0
+ },
+ {
+  "id": "l01",
+  "text": "Uno: metti da parte i soldi appena arrivano, non quello che avanza.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.6
+ },
+ {
+  "id": "l02",
+  "text": "Perché non avanza mai niente.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.35
+ },
+ {
+  "id": "l03",
+  "text": "Due: controlla gli abbonamenti. Probabilmente ne paghi uno che non usi.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.6
+ },
+ {
+  "id": "l04",
+  "text": "Tre: alcune banche ti pagano per aprire un conto.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.6
+ },
+ {
+  "id": "l05",
+  "text": "Con Buddy, se ti iscrivi con un codice amico e fai un acquisto di almeno dieci euro con la carta, ricevi ottanta euro.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.45
+ },
+ {
+  "id": "l06",
+  "text": "E se lo passi ai tuoi amici, cinquanta euro per ognuno.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.45
+ },
+ {
+  "id": "l07",
+  "text": "Non ti cambia la vita. Ma a diciotto anni, ottanta euro sono ottanta euro.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.6
+ },
+ {
+  "id": "l08",
+  "text": "Il codice è sullo schermo. Condizioni nel link in bio.",
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it",
+  "gap": 0.6
+ }
+]
