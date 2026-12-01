@@ -1,35 +1,36 @@
 1
-00:00:00,350 --> 00:00:04,929
+00:00:00,410 --> 00:00:04,708
 Se qualcuno ti dice: ti regalo ottanta euro, pensi subito a una truffa.
 
 2
-00:00:05,429 --> 00:00:07,819
+00:00:05,110 --> 00:00:07,716
 Anche io. Poi ho capito come funziona.
 
 3
-00:00:08,369 --> 00:00:12,464
+00:00:08,105 --> 00:00:11,602
 Una banca, per trovare nuovi clienti, spende soldi in pubblicità.
 
 4
-00:00:12,864 --> 00:00:15,226
+00:00:11,975 --> 00:00:14,143
 Buddy invece quei soldi li dà a te.
 
 5
-00:00:15,726 --> 00:00:20,897
+00:00:14,529 --> 00:00:18,629
 Ti iscrivi con un codice amico, fai un acquisto con la carta di almeno dieci euro...
 
 6
-00:00:21,197 --> 00:00:23,601
+00:00:19,025 --> 00:00:21,175
 e ricevi ottanta euro di benvenuto.
 
 7
-00:00:24,101 --> 00:00:27,268
+00:00:21,537 --> 00:00:24,334
 E se inviti i tuoi amici, cinquanta euro per ognuno.
 
 8
-00:00:27,818 --> 00:00:30,863
+00:00:24,744 --> 00:00:27,413
 Nessun trucco: è il loro modo di farsi conoscere.
 
 9
-00:00:31,463 --> 00:00:35,082
+00:00:27,737 --> 00:00:30,983
 Il codice è sullo schermo. Condizioni nel link in bio.
+

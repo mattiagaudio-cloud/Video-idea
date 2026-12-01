@@ -1,40 +1,40 @@
 1
-00:00:00,350 --> 00:00:04,352
+00:00:00,410 --> 00:00:04,141
 Sara ha diciannove anni. A fine mese le restano dodici euro.
 
 2
-00:00:04,852 --> 00:00:08,317
+00:00:04,626 --> 00:00:08,014
 Niente lavoretti strani, niente trading, niente promesse.
 
 3
-00:00:08,817 --> 00:00:13,217
+00:00:08,465 --> 00:00:12,298
 Ha fatto una cosa sola: ha aperto un conto Buddy con un codice amico.
 
 4
-00:00:13,667 --> 00:00:16,727
+00:00:12,707 --> 00:00:15,361
 Ha pagato la spesa con la carta, più di dieci euro.
 
 5
-00:00:17,127 --> 00:00:20,073
+00:00:15,746 --> 00:00:18,224
 E le sono arrivati ottanta euro di benvenuto.
 
 6
-00:00:20,623 --> 00:00:24,005
+00:00:18,642 --> 00:00:21,125
 Poi ha mandato il suo codice nel gruppo dell'università.
 
 7
-00:00:24,455 --> 00:00:27,880
+00:00:21,540 --> 00:00:24,566
 Tre amiche si sono iscritte. Cinquanta euro per ognuna.
 
 8
-00:00:28,480 --> 00:00:31,128
+00:00:24,985 --> 00:00:27,351
 Non è un lavoro. Non la fa diventare ricca.
 
 9
-00:00:31,478 --> 00:00:34,692
+00:00:27,715 --> 00:00:30,357
 Ma sono duecentotrenta euro che prima non c'erano.
 
 10
-00:00:35,292 --> 00:00:38,911
+00:00:30,745 --> 00:00:33,973
 Il codice è sullo schermo. Condizioni nel link in bio.
 

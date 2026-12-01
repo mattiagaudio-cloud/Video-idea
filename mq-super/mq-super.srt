@@ -1,40 +1,40 @@
 1
-00:00:00,350 --> 00:00:04,695
+00:00:00,410 --> 00:00:05,050
 Fuori dal supermercato, uno sconosciuto mi ferma: ti do ottanta euro.
 
 2
-00:00:05,245 --> 00:00:08,701
+00:00:06,173 --> 00:00:09,892
 Stringo il carrello e penso: ecco, la solita truffa.
 
 3
-00:00:09,251 --> 00:00:13,330
+00:00:10,466 --> 00:00:14,720
 Tranquillo, non ti chiedo niente. Non devi darmi neanche un euro.
 
 4
-00:00:13,830 --> 00:00:16,440
+00:00:15,410 --> 00:00:17,938
 Mi fa vedere il telefono: un conto Buddy.
 
 5
-00:00:16,890 --> 00:00:22,426
+00:00:18,531 --> 00:00:22,714
 Ti iscrivi con il mio codice amico e fai un acquisto di almeno dieci euro con la carta.
 
 6
-00:00:22,726 --> 00:00:25,179
+00:00:23,195 --> 00:00:25,285
 E ricevi ottanta euro di benvenuto.
 
 7
-00:00:25,779 --> 00:00:32,109
+00:00:26,234 --> 00:00:31,765
 Ho provato. La spesa dopo l'ho pagata con la carta Buddy, e gli ottanta euro sono arrivati davvero.
 
 8
-00:00:32,609 --> 00:00:35,965
+00:00:32,363 --> 00:00:35,206
 E se lo passi ai tuoi amici, cinquanta euro per ognuno.
 
 9
-00:00:36,565 --> 00:00:40,376
+00:00:35,886 --> 00:00:39,292
 Adesso lo sconosciuto sono io. Il codice è sullo schermo.
 
 10
-00:00:40,726 --> 00:00:42,714
+00:00:39,774 --> 00:00:41,271
 Condizioni nel link in bio.
 
