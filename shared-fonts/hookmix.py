@@ -3,6 +3,7 @@ Usage: python hookmix.py <project dir> <hook id 1> <hook id 2> <body wav>"""
 import sys, json, re, subprocess, wave
 import numpy as np
 P, h1, h2, body = sys.argv[1:5]; SR = 48000; HD = 'mh-shared/audio/hooks'
+HOOK = json.loads(sys.argv[5]) if len(sys.argv) > 5 else None   # optional: {"wav": path, "lines": [[a, b], [a, b], [a, b]]} — the user's own hook recording
 TXT = {d['id']: d['text'] for d in json.load(open('mh-shared/hooks.json'))}
 def kok(i):
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', f'{HD}/{i}.wav', '-af', 'asetrate=24000*0.93,aresample=48000,atempo=1.0753', '-f', 'f32le', '-ac', '1', '-'], capture_output=True).stdout
@@ -22,8 +23,12 @@ def words_for(txt, a, b):
     ws = txt.split(); wt = [max(1, len(re.findall('[aeiouàèéìòù]', w.lower()))) + (.6 if re.search('[.,:]$', w) else 0) for w in ws]; s = sum(wt); acc = a; d = b - a; r = []
     for w, q in zip(ws, wt): r.append({'w': w, 't0': round(acc, 3), 't1': round(acc + d * q / s, 3)}); acc += d * q / s
     return r
+hsrc = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', HOOK['wav'], '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True).stdout, dtype=np.float32).astype(float) if HOOK else None
 for k, (hid, gap) in enumerate([(h1, 0), (h2, .45), ('trucco', .55)]):
-    t += gap; x = kok(hid); out.append((t, x)); d = len(x) / SR
+    t += gap
+    if HOOK: a, b = HOOK['lines'][k]; x = hsrc[int(max(0, a - .03) * SR):int((b + .06) * SR)].copy(); n = int(.01 * SR); x[:n] *= np.linspace(0, 1, n); x[-n:] *= np.linspace(1, 0, n)
+    else: x = kok(hid)
+    out.append((t, x)); d = len(x) / SR
     lines.append({'id': f'l{k:02d}', 'text': TXT[hid], 't0': round(t, 3), 't1': round(t + d, 3), 'words': words_for(TXT[hid], t, t + d)}); t += d
 for k, parts in enumerate(BODY):
     t += .45 if k else .4; words = []; t0 = None
