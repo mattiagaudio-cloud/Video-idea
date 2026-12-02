@@ -1,36 +1,36 @@
 1
-00:00:00,350 --> 00:00:03,518
+00:00:00,400 --> 00:00:03,852
 Fine della pizza. Arriva il conto: ottanta euro.
 
 2
-00:00:04,018 --> 00:00:06,905
+00:00:04,532 --> 00:00:07,116
 E all'improvviso, tutti devono andare in bagno.
 
 3
-00:00:07,405 --> 00:00:11,160
+00:00:07,796 --> 00:00:10,897
 Io pago tranquillo. Quegli ottanta euro me li ha dati Buddy.
 
 4
-00:00:11,660 --> 00:00:17,737
+00:00:11,577 --> 00:00:16,048
 Ho aperto il conto con un codice amico e ho fatto un acquisto di almeno dieci euro con la carta.
 
 5
-00:00:18,237 --> 00:00:21,113
+00:00:16,728 --> 00:00:19,349
 Ottanta euro di benvenuto. Pizza per tutti.
 
 6
-00:00:21,613 --> 00:00:24,587
+00:00:20,029 --> 00:00:22,340
 Poi ho passato il codice ai miei amici al tavolo.
 
 7
-00:00:25,087 --> 00:00:27,614
+00:00:23,020 --> 00:00:25,345
 Tre iscritti, cinquanta euro per ognuno.
 
 8
-00:00:28,114 --> 00:00:30,749
+00:00:26,025 --> 00:00:28,284
 La prossima pizza? La offro di nuovo io.
 
 9
-00:00:31,249 --> 00:00:34,869
+00:00:28,964 --> 00:00:32,130
 Il codice è sullo schermo. Condizioni nel link in bio.
 
