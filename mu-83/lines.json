@@ -1,0 +1,58 @@
+[
+ {
+  "id": "l00",
+  "text": "Ultimo giorno del mese: sul conto tre euro.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Il giorno dopo: ottantatré.",
+  "gap": 0.7,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "No, non è lo stipendio. È Buddy.",
+  "gap": 0.7,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Ho aperto il conto con un codice amico e ho fatto un acquisto di almeno dieci euro con la carta.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Mi sono arrivati ottanta euro di benvenuto.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "E per ogni amico che si iscrive con il mio codice, altri cinquanta.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Il codice è sullo schermo. Condizioni nel link in bio.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ }
+]
