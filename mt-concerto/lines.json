@@ -1,0 +1,58 @@
+[
+ {
+  "id": "l00",
+  "text": "Il biglietto per il concerto? Me l'ha pagato Buddy: ottanta euro.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Costava settantacinque euro. Io ne avevo zero.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Ho aperto un conto Buddy con un codice amico e ho fatto un acquisto di almeno dieci euro con la carta.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Mi sono arrivati ottanta euro di benvenuto. Biglietto preso.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Poi ho mandato il codice ai miei amici, così venivano anche loro.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Per ogni amico iscritto, cinquanta euro a me.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Il codice è sullo schermo. Condizioni nel link in bio.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ }
+]

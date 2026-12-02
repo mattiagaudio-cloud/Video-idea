@@ -1,0 +1,58 @@
+[
+ {
+  "id": "l00",
+  "text": "Il primo appuntamento con lei l'ha offerto Buddy: ottanta euro.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Gelato, cinema, pizza dopo. Sul conto avevo dodici euro.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Allora ho aperto un conto Buddy con un codice amico e ho fatto un acquisto di almeno dieci euro con la carta.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Ottanta euro di benvenuto. Serata salvata.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "E alla fine le ho passato il mio codice.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Lei ha preso ottanta euro, io cinquanta. Il secondo appuntamento lo offre lei.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Il codice è sullo schermo. Condizioni nel link in bio.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ }
+]

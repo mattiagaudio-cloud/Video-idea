@@ -1,0 +1,58 @@
+[
+ {
+  "id": "l00",
+  "text": "Il treno per tornare a casa a Natale? Me l'ha pagato Buddy: ottanta euro.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Fuorisede, fine dicembre, conto quasi vuoto.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Ho aperto un conto Buddy con un codice amico e ho fatto un acquisto di almeno dieci euro con la carta.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Ottanta euro di benvenuto: biglietto pagato.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Poi ho mandato il codice ai coinquilini: cinquanta euro per ognuno che si iscrive.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Così a Natale porto pure i regali.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Il codice è sullo schermo. Condizioni nel link in bio.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ }
+]
