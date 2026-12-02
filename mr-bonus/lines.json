@@ -1,0 +1,74 @@
+[
+ {
+  "id": "l00",
+  "text": "Se sei nato nel duemilasette, hai tempo fino al trentuno dicembre per usare questi soldi.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Ecco tre bonus da sfruttare entro fine anno.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Uno: la Carta della cultura giovani. Cinquecento euro, se hai un ISEE fino a trentacinquemila euro.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Due: la Carta del merito. Altri cinquecento euro, se ti sei diplomato con cento.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Si possono sommare: libri, concerti, cinema, corsi di lingua.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Ma attenzione: valgono solo se le hai attivate entro giugno, e quello che non spendi entro il trentuno dicembre lo perdi.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Tre: apri un conto Buddy con un codice amico e fai un acquisto di almeno dieci euro con la carta.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l07",
+  "text": "Ti arrivano ottanta euro di benvenuto. E cinquanta euro per ogni amico che inviti.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l08",
+  "text": "Il codice è sullo schermo. Condizioni nel link in bio.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ }
+]

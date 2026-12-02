@@ -1,0 +1,74 @@
+[
+ {
+  "id": "l00",
+  "text": "Fine della pizza. Arriva il conto: ottanta euro.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "E all'improvviso, tutti devono andare in bagno.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Io pago tranquillo. Quegli ottanta euro me li ha dati Buddy.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Ho aperto il conto con un codice amico e ho fatto un acquisto di almeno dieci euro con la carta.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Ottanta euro di benvenuto. Pizza per tutti.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Poi ho passato il codice ai miei amici al tavolo.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Tre iscritti, cinquanta euro per ognuno.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l07",
+  "text": "La prossima pizza? La offro di nuovo io.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ },
+ {
+  "id": "l08",
+  "text": "Il codice è sullo schermo. Condizioni nel link in bio.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.93,
+  "lang": "it"
+ }
+]
