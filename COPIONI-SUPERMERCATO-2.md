@@ -7,11 +7,9 @@ Eleven v3, voce giovane e naturale (stessa voce degli ultimi), Stability **Natur
 Fatti verificati (2 dicembre 2026): Carta della cultura giovani e Carta del merito valgono 500 € ciascuna, sono cumulabili, si potevano attivare dal 31 gennaio al 30 giugno 2026 e vanno spese entro il 31 dicembre 2026, poi il credito si perde. Carta cultura: nati nel 2007, ISEE fino a 35.000 €. Carta merito: diploma con 100 o 100 e lode.
 
 ```
-[urgent] Se sei nato nel duemilasette, [short pause] hai tempo fino al trentuno dicembre per usare questi soldi.
+[urgent] Ecco tre bonus da non perdere entro la fine dell'anno.
 [long pause]
-[confident] Ecco tre bonus da sfruttare entro fine anno.
-[long pause]
-[clear] Uno: la Carta della cultura giovani. [short pause] Cinquecento euro, se hai un ISEE fino a trentacinquemila euro.
+[clear] Uno: la Carta della cultura giovani, per chi è nato nel duemilasette. [short pause] Cinquecento euro, se hai un ISEE fino a trentacinquemila euro.
 [long pause]
 Due: la Carta del merito. [short pause] Altri cinquecento euro, se ti sei diplomato con cento.
 [long pause]

@@ -32,15 +32,15 @@ function icon(kind, x, y, a) { if (a <= 0) return; const k = back(clamp(a), 2.6)
   X.restore(); }
 
 fetch('timeline.json').then(r => r.json()).then(TL => {
-  const L = TL.lines, CH = chunks(L);
+  const L0 = TL.lines, L = [L0[0], ...L0], CH = chunks(L0);   // old two-line intro merged into one hook line
   function render(t) {
     X.setTransform(SC, 0, 0, SC, 0, 0); X.globalAlpha = 1; if (!BG) BG = street(); X.drawImage(BG, 0, 0); marquee(t); garland(t); walkers(t);
-    let i = 0; for (let k = 0; k < L.length; k++) if (t >= L[k].t0 - .15) i = k; const l = L[i];
+    let i = 1; for (let k = 1; k < L.length; k++) if (t >= L[k].t0 - .15) i = k; const l = L[i];
     const t7 = wt(L[7], /ottanta/i), worried = i === 0 || i === 5;
     const tuX = i <= 5 ? 300 : 540; person({ x: tuX, y: FEET, s: 1, dir: 1, pal: TU, mood: i >= 7 ? 'happy' : worried ? 'wide' : 'ok', smile: 1, hold: i === 6 ? 'phone' : null, hF: i === 6 ? [70, -330] : i === 1 || i === 4 ? [110, -420] : undefined, jump: i === 7 && t > t7 ? Math.abs(Math.sin((t - t7) * 8)) * 24 : 0, lookCam: i === 0 || i === 8 }, t);
     if (i === 0) { const t31 = wt(l, /trentuno/i); calendar(760, 720, 1, A(t, -.2, .35), t); tag('NATO NEL 2007?', 760, 1020, A(t, wt(l, /nato/i) - .1, .3), '#ffd23a', 56, OUT); if (t > t31 - .1 && t < t31 + .25) { X.fillStyle = 'rgba(238,75,85,.15)'; X.fillRect(0, 0, W, H); } }
-    if (i === 1) { [0, 1, 2].forEach(k => { const x = 300 + k * 240; fillO(() => X.roundRect(x - 95, 560, 190, 250, 24), ['#9b7cf0', '#ffb534', '#22b462'][k], 6); txt(String(k + 1), x, 690, 130, '#fff'); X.globalAlpha = 1; }); X.globalAlpha = 1; calendar(870, 1000, .5, 1, t); }
-    if (i === 2) { const ti = wt(l, /isee/i); bonusCard(560, 700, 1, A(t, l.t0 - .1, .4), ['CARTA DELLA', 'CULTURA', 'GIOVANI'], '#7c5fd4', '#9b7cf0', eo(A(t, wt(l, /carta/i), .4))); tag('ISEE fino a 35.000 €', 640, 960, A(t, ti - .1, .3), '#ffffff', 46, OUT); }
+    if (i === 1) { [0, 1, 2].forEach(k => { const x = 300 + k * 240, a = back(clamp(A(t, k * .18, .3)), 2.6); if (a <= 0) return; X.save(); X.translate(x, 690); X.scale(a, a); X.rotate(Math.sin(t * 3 + k) * .04); fillO(() => X.roundRect(-95, -130, 190, 250, 24), ['#9b7cf0', '#ffb534', '#22b462'][k], 6); txt(String(k + 1), 0, 0, 130, '#fff'); X.restore(); }); calendar(820, 1040, .6, A(t, wt(L[1], /fine/i) - .2, .35), t); }
+    if (i === 2) { const ti = wt(l, /isee/i); bonusCard(560, 700, 1, A(t, l.t0 - .1, .4), ['CARTA DELLA', 'CULTURA', 'GIOVANI'], '#7c5fd4', '#9b7cf0', eo(A(t, wt(l, /carta/i), .4))); tag('NATI NEL 2007', 640, 960, A(t, wt(l, /duemilasette/i) - .1, .3) * (1 - A(t, ti - .3, .2)), '#ffd23a', 50, OUT); tag('ISEE fino a 35.000 €', 640, 960, A(t, ti - .1, .3), '#ffffff', 46, OUT); }
     if (i === 3) { const tm = wt(l, /cento$/i); bonusCard(560, 700, 1, A(t, l.t0 - .1, .4), ['CARTA DEL', 'MERITO'], '#d4901f', '#ffb534', eo(A(t, wt(l, /carta/i), .4))); if (t > tm - .2) { const k = back(A(t, tm - .2, .3), 2.6); X.save(); X.translate(820, 960); X.scale(k, k); fillO(() => { X.moveTo(-40, -110); X.lineTo(-10, -40); X.lineTo(10, -40); X.lineTo(40, -110); X.closePath(); }, '#e94f5c', 5); fillO(() => X.arc(0, 0, 66, 0, TAU), '#ffd23a', 6); txt('100', 0, 4, 54, OUT); X.restore(); } }
     if (i === 4) { const tsum = wt(l, /sommare/i); bonusCard(380, 640, .55, 1, ['CARTA DELLA', 'CULTURA', 'GIOVANI'], '#7c5fd4', '#9b7cf0'); bonusCard(760, 640, .55, 1, ['CARTA DEL', 'MERITO'], '#d4901f', '#ffb534'); tag('= 1.000 €', 650, 850, A(t, tsum, .3), GREEN, 80);
       [/libri/i, /concerti/i, /cinema/i, /lingua/i].forEach((re, k) => icon(k, 735 + (k - 1.5) * 172, 1090 + (k % 2) * 40, A(t, wt(l, re) - .1, .3))); }
@@ -56,9 +56,9 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
     if (i === 7) codeCard(560, 345, .5, 1, t);
     snow(t); vignette(); captions(X, t, CH, { y: 215, stroke: OUT });
   }
-  const EV = [{ t: 0, type: 'pop' }]; L.forEach((l, k) => { if (k) EV.push({ t: l.t0 - .15, type: 'whoosh' }); });
+  const EV = [{ t: 0, type: 'pop' }]; L.forEach((l, k) => { if (k > 1) EV.push({ t: l.t0 - .15, type: 'whoosh' }); });
   const at = (k, re, type, d = 0) => EV.push({ t: wt(L[k], re) + d, type });
-  at(0, /nato/i, 'pop'); at(0, /trentuno/i, 'boing'); for (let k = 0; k < 3; k++) EV.push({ t: L[1].t0 + .2 + k * .2, type: 'pop' }); at(2, /carta/i, 'whoosh'); at(2, /cinquecento/i, 'cash'); at(3, /carta/i, 'whoosh'); at(3, /cinquecento/i, 'cash'); at(3, /cento$/i, 'ding');
+  for (let k = 0; k < 3; k++) EV.push({ t: .05 + k * .18, type: 'pop' }); at(1, /fine/i, 'boing'); at(2, /duemilasette/i, 'pop'); at(2, /carta/i, 'whoosh'); at(2, /cinquecento/i, 'cash'); at(3, /carta/i, 'whoosh'); at(3, /cinquecento/i, 'cash'); at(3, /cento$/i, 'ding');
   at(4, /sommare/i, 'cash'); [/libri/i, /concerti/i, /cinema/i, /lingua/i].forEach(re => at(4, re, 'pop')); at(5, /giugno/i, 'snap'); at(5, /perdi/i, 'boing'); at(6, /codice/i, 'ding', 1); at(6, /acquisto/i, 'pop'); at(6, /dieci/i, 'ding');
   at(7, /ottanta/i, 'cash'); for (let k = 0; k < 3; k++) at(7, /cinquanta/i, 'coin', k * .25); at(8, /link/i, 'ding');
   EV.sort((a, b) => a.t - b.t);
