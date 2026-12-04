@@ -1,0 +1,58 @@
+[
+ {
+  "id": "l00",
+  "text": "La mia PS5 me l'hanno pagata undici amici.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "E ci hanno pure guadagnato.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "I bagarini la rivendono a oltre mille euro. Io ho usato Buddy.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Ti iscrivi con un codice amico e fai un acquisto di almeno dieci euro con la carta: ottanta euro di benvenuto.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Poi ogni amico che si iscrive con il tuo codice prende i suoi ottanta euro, e tu cinquanta.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Undici amici: cinquecentocinquanta euro. Più i tuoi ottanta: seicentotrenta. La PS5 digital ne costa seicento.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Il codice è sullo schermo. Condizioni nel link in bio.",
+  "gap": 0.5,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ }
+]
