@@ -1,0 +1,50 @@
+[
+ {
+  "id": "l00",
+  "text": "Il bagarino voleva milleduecentonovanta euro per una PS5.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Io l'ho pagata con un codice.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Si chiama Buddy: ti iscrivi con un codice amico e fai un acquisto di almeno dieci euro con la carta. Ottanta euro di benvenuto.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Poi il tuo codice lo passi agli amici: ognuno che si iscrive prende ottanta euro, e tu cinquanta.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Undici amici, più il benvenuto: seicentotrenta euro. Più della PS5 digital.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Il bagarino è ancora lì. Il codice è sullo schermo. Condizioni nel link in bio.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ }
+]
