@@ -1,0 +1,42 @@
+[
+ {
+  "id": "l00",
+  "text": "Ho speso dieci euro in pizza. Me ne hanno ridati ottanta.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Non ho vinto niente: ho aperto Buddy con un codice amico.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Fai un acquisto di almeno dieci euro con la carta, e arrivano ottanta euro di benvenuto.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Poi passi il tuo codice: ogni amico che si iscrive prende i suoi ottanta euro, e tu cinquanta.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Il codice è sullo schermo. Condizioni nel link in bio.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ }
+]
