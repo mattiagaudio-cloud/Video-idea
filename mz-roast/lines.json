@@ -1,0 +1,50 @@
+[
+ {
+  "id": "l00",
+  "text": "Ehi, morto di fame. Ancora senza PS5?",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Ma usa Buddy, genio.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Ti iscrivi con un codice amico, fai un acquisto di almeno dieci euro con la carta, e ti arrivano ottanta euro. Sì, anche a uno come te.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Poi mandi il codice a quei quattro sfigati dei tuoi amici: loro prendono ottanta euro, e tu cinquanta a testa.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Undici amici e la PS5 è pagata. Ce la fai a trovarne undici? Ne dubito.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Il codice è sullo schermo. Condizioni nel link in bio. E adesso smettila di scrollare.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ }
+]
