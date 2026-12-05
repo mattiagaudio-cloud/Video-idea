@@ -1,0 +1,50 @@
+[
+ {
+  "id": "l00",
+  "text": "Ho trovato un glitch per farmi pagare la PS5.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "E non è nemmeno illegale. Si chiama Buddy.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Missione uno: ti iscrivi con un codice amico e fai un acquisto di almeno dieci euro con la carta. Ricompensa: ottanta euro.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Missione due: recluti i tuoi amici col tuo codice. Loro prendono ottanta euro, e tu cinquanta per ognuno.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Undici amici reclutati: seicentotrenta euro. La PS5 digital ne costa seicento. Boss sconfitto.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Il codice è sullo schermo. Condizioni nel link in bio.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ }
+]
