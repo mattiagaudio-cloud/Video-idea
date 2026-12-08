@@ -1,0 +1,50 @@
+[
+ {
+  "id": "l00",
+  "text": "Fino a cinquemila euro entro il venti gennaio?",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Sì. Con Buddy.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Ti iscrivi con un codice amico e fai una transazione di almeno dieci euro entro trenta giorni: cinquanta euro a te.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Poi inviti i tuoi amici: per ogni amico che si iscrive con il tuo codice, cinquanta euro a te e cinquanta a lui.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Fino a cento amici: cinquemila euro. Hai tempo fino al venti gennaio duemilaventisette.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Il codice è sullo schermo. Condizioni nel link in bio.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ }
+]
