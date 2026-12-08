@@ -1,0 +1,50 @@
+[
+ {
+  "id": "l00",
+  "text": "Questo codice vale cinquanta euro.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "È un codice amico Buddy: copialo.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Ti iscrivi con il codice e fai una transazione di almeno dieci euro entro trenta giorni: i cinquanta euro sono tuoi.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Poi ricevi il tuo codice. Ogni amico che lo usa prende cinquanta euro, e tu altri cinquanta.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Fino a cento amici: cinquemila euro. Fino al venti gennaio.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Il codice è sullo schermo. Condizioni nel link in bio.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 0.95,
+  "lang": "it"
+ }
+]
