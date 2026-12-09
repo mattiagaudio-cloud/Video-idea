@@ -1,27 +1,27 @@
 1
-00:00:00,350 --> 00:00:05,334
+00:00:00,140 --> 00:00:04,758
 Sono le ventitré e quaranta del ventitré dicembre.
 
 2
-00:00:06,014 --> 00:00:10,749
+00:00:05,188 --> 00:00:09,405
 E Luca non ha ancora un regalo per la sua ragazza.
 
 3
-00:00:11,429 --> 00:00:15,293
+00:00:09,835 --> 00:00:13,185
 Il problema? Sul conto ha dodici euro.
 
 4
-00:00:15,973 --> 00:00:18,166
+00:00:13,615 --> 00:00:15,665
 Poi un amico gli manda un codice Buddy.
 
 5
-00:00:18,846 --> 00:00:23,829
+00:00:16,094 --> 00:00:20,681
 Si iscrive, fa una transazione di almeno dieci euro, e prende cinquanta euro.
 
 6
-00:00:24,509 --> 00:00:31,237
+00:00:21,111 --> 00:00:27,398
 Poi gira il suo codice nel gruppo: cinquanta euro per ogni amico che si iscrive, fino a cinquemila.
 
 7
-00:00:31,917 --> 00:00:39,634
+00:00:27,828 --> 00:00:35,041
 Quest'anno il regalo lo paga Buddy. Il codice è sullo schermo, condizioni nel link in bio.
