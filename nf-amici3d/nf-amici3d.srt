@@ -1,31 +1,31 @@
 1
-00:00:00,140 --> 00:00:01,968
+00:00:00,100 --> 00:00:02,027
 Due amici. Stesso gioco.
 
 2
-00:00:02,398 --> 00:00:07,304
+00:00:03,587 --> 00:00:07,304
 Marco l'ha pagato ottanta euro. Luca ci ha guadagnato.
 
 3
-00:00:07,734 --> 00:00:09,463
+00:00:07,563 --> 00:00:10,285
 Il trucco? Si chiama Buddy.
 
 4
-00:00:09,893 --> 00:00:19,502
+00:00:10,631 --> 00:00:19,495
 Luca si iscrive con un codice amico, fa una transazione di almeno dieci euro, e prende cinquanta euro.
 
 5
-00:00:19,932 --> 00:00:24,176
+00:00:19,875 --> 00:00:24,123
 Poi invita due amici: cinquanta euro per ognuno.
 
 6
-00:00:24,606 --> 00:00:29,176
+00:00:24,466 --> 00:00:29,125
 Centocinquanta euro. Il gioco costa ottanta: gliene avanzano settanta.
 
 7
-00:00:29,606 --> 00:00:34,280
+00:00:29,505 --> 00:00:34,458
 Marco ha pagato. Luca ha incassato. Tu chi vuoi essere?
 
 8
-00:00:34,710 --> 00:00:37,664
+00:00:34,838 --> 00:00:37,793
 Il codice è sullo schermo, condizioni nel link in bio.
