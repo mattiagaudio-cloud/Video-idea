@@ -1,24 +1,24 @@
 1
-00:00:00,350 --> 00:00:03,693
+00:00:00,139 --> 00:00:03,382
 Quest'anno ho regalato cinquanta euro a ogni mio amico.
 
 2
-00:00:04,043 --> 00:00:07,455
+00:00:03,654 --> 00:00:07,308
 E non ho speso un euro. Il regalo era il mio codice Buddy.
 
 3
-00:00:07,805 --> 00:00:14,044
+00:00:08,373 --> 00:00:13,850
 Si iscrivono con il mio codice e fanno una transazione di almeno dieci euro: cinquanta euro a loro.
 
 4
-00:00:14,394 --> 00:00:16,670
+00:00:14,102 --> 00:00:16,457
 E per ognuno, cinquanta euro anche a me.
 
 5
-00:00:17,020 --> 00:00:22,291
+00:00:17,847 --> 00:00:22,024
 Dieci amici: cinquecento euro a loro, cinquecento a me. E si arriva fino a cinquemila.
 
 6
-00:00:22,641 --> 00:00:25,856
+00:00:23,146 --> 00:00:26,248
 Il codice è sullo schermo, condizioni nel link in bio.
 

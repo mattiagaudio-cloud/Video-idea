@@ -1,24 +1,24 @@
 1
-00:00:00,350 --> 00:00:04,438
+00:00:00,139 --> 00:00:04,158
 Mancano pochi giorni a Natale, non ho fatto i regali e non ho un euro.
 
 2
-00:00:04,638 --> 00:00:06,221
+00:00:04,538 --> 00:00:05,389
 Ma ho trovato Buddy.
 
 3
-00:00:06,571 --> 00:00:12,391
+00:00:06,778 --> 00:00:11,984
 Mi iscrivo con un codice amico e faccio una transazione di almeno dieci euro: cinquanta euro.
 
 4
-00:00:12,741 --> 00:00:16,666
+00:00:12,273 --> 00:00:16,086
 Poi invito i miei amici: cinquanta euro per ognuno che si iscrive.
 
 5
-00:00:17,016 --> 00:00:20,197
+00:00:17,012 --> 00:00:20,526
 Quattro amici, duecentocinquanta euro. Albero pieno.
 
 6
-00:00:20,547 --> 00:00:23,761
+00:00:21,928 --> 00:00:25,012
 Il codice è sullo schermo, condizioni nel link in bio.
 
