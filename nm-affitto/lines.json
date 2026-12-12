@@ -1,0 +1,50 @@
+[
+ {
+  "id": "l00",
+  "text": "Il mio coinquilino ha pagato l'affitto con la rubrica del telefono.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Gli ho chiesto come. Mi ha detto solo: Buddy.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Si è iscritto con un codice amico e ha fatto una transazione di almeno dieci euro: cinquanta euro.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Poi ha mandato il suo codice a tutta la rubrica: cinquanta euro per ognuno che si iscrive.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Dieci iscritti: cinquecentocinquanta euro. Affitto pagato.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Il mio codice è sullo schermo, condizioni nel link in bio.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ }
+]
