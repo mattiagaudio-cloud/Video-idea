@@ -1,0 +1,58 @@
+[
+ {
+  "id": "l00",
+  "text": "Il mio calendario dell'avvento quest'anno paga.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Niente cioccolatini: dietro ogni casella c'è un amico, e ogni amico vale cinquanta euro. Come?",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Mi sono iscritto a un conto online con il codice di un amico e ho fatto una transazione di almeno dieci euro: cinquanta euro.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Poi ho mandato il mio codice: per ogni amico che si iscrive, cinquanta euro a lui e cinquanta a me.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Dodici caselle aperte: seicento euro. E mancano ancora dodici giorni.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Il conto? Si chiama Buddy.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Il codice è sullo schermo, condizioni nel link in bio.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ }
+]
