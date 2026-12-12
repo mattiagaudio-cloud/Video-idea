@@ -1,28 +1,28 @@
 1
-00:00:00,350 --> 00:00:03,427
+00:00:00,140 --> 00:00:03,482
 Ho chiesto un aumento. Il mio capo si è messo a ridere.
 
 2
-00:00:03,677 --> 00:00:05,831
+00:00:04,834 --> 00:00:07,105
 Allora me lo sono dato da solo. Come?
 
 3
-00:00:06,181 --> 00:00:14,025
+00:00:07,485 --> 00:00:14,551
 Ho aperto un conto online con il codice di un amico e ho fatto una transazione di almeno dieci euro: cinquanta euro di bonus.
 
 4
-00:00:14,375 --> 00:00:19,354
+00:00:14,850 --> 00:00:19,261
 Poi ho girato il mio codice ai colleghi: cinquanta euro per ognuno che si iscrive.
 
 5
-00:00:19,704 --> 00:00:23,673
+00:00:20,326 --> 00:00:24,672
 Dieci colleghi: cinquecento euro. Adesso il capo non ride più.
 
 6
-00:00:24,023 --> 00:00:25,793
+00:00:26,429 --> 00:00:28,364
 La banca? Si chiama Buddy.
 
 7
-00:00:26,143 --> 00:00:29,358
+00:00:28,681 --> 00:00:31,766
 Il codice è sullo schermo, condizioni nel link in bio.
 

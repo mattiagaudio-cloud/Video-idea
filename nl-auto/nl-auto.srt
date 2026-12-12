@@ -1,28 +1,28 @@
 1
-00:00:00,350 --> 00:00:04,345
+00:00:00,139 --> 00:00:04,083
 La macchina mi ha lasciato a piedi. Il meccanico vuole trecento euro.
 
 2
-00:00:04,595 --> 00:00:07,648
+00:00:04,439 --> 00:00:08,678
 Sul conto ne avevo dodici. Eppure l'ho riparata. Come?
 
 3
-00:00:07,998 --> 00:00:15,842
+00:00:09,052 --> 00:00:16,034
 Ho aperto un conto online con il codice di un amico e ho fatto una transazione di almeno dieci euro: cinquanta euro di bonus.
 
 4
-00:00:16,192 --> 00:00:21,998
+00:00:16,333 --> 00:00:21,034
 Poi ho mandato il mio codice in tutte le chat: cinquanta euro per ognuno che si iscrive.
 
 5
-00:00:22,348 --> 00:00:25,339
+00:00:22,108 --> 00:00:25,557
 Cinque amici, trecento euro. Macchina riparata.
 
 6
-00:00:25,689 --> 00:00:27,508
+00:00:27,248 --> 00:00:29,146
 Il conto? Si chiama Buddy.
 
 7
-00:00:27,858 --> 00:00:31,072
+00:00:29,463 --> 00:00:32,548
 Il codice è sullo schermo, condizioni nel link in bio.
 
