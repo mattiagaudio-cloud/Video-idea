@@ -3,22 +3,26 @@
 La macchina mi ha lasciato a piedi. Il meccanico vuole trecento euro.
 
 2
-00:00:04,595 --> 00:00:07,468
-Sul conto ne avevo dodici. Poi ho aperto Buddy.
+00:00:04,595 --> 00:00:07,648
+Sul conto ne avevo dodici. Eppure l'ho riparata. Come?
 
 3
-00:00:07,818 --> 00:00:13,638
-Mi iscrivo con un codice amico e faccio una transazione di almeno dieci euro: cinquanta euro.
+00:00:07,998 --> 00:00:15,842
+Ho aperto un conto online con il codice di un amico e ho fatto una transazione di almeno dieci euro: cinquanta euro di bonus.
 
 4
-00:00:13,988 --> 00:00:19,554
-Poi mando il mio codice in tutte le chat: cinquanta euro per ognuno che si iscrive.
+00:00:16,192 --> 00:00:21,998
+Poi ho mandato il mio codice in tutte le chat: cinquanta euro per ognuno che si iscrive.
 
 5
-00:00:19,904 --> 00:00:22,895
+00:00:22,348 --> 00:00:25,339
 Cinque amici, trecento euro. Macchina riparata.
 
 6
-00:00:23,245 --> 00:00:26,459
+00:00:25,689 --> 00:00:27,508
+Il conto? Si chiama Buddy.
+
+7
+00:00:27,858 --> 00:00:31,072
 Il codice è sullo schermo, condizioni nel link in bio.
 

@@ -9,7 +9,7 @@
  },
  {
   "id": "l01",
-  "text": "Allora me lo sono dato da solo. Con Buddy.",
+  "text": "Allora me lo sono dato da solo. Come?",
   "gap": 0.25,
   "voice": "im_nicola",
   "speed": 1.0,
@@ -17,7 +17,7 @@
  },
  {
   "id": "l02",
-  "text": "Mi iscrivo con un codice amico e faccio una transazione di almeno dieci euro: cinquanta euro.",
+  "text": "Ho aperto un conto online con il codice di un amico e ho fatto una transazione di almeno dieci euro: cinquanta euro di bonus.",
   "gap": 0.35,
   "voice": "im_nicola",
   "speed": 1.0,
@@ -25,7 +25,7 @@
  },
  {
   "id": "l03",
-  "text": "Poi giro il mio codice ai colleghi: cinquanta euro per ognuno che si iscrive.",
+  "text": "Poi ho girato il mio codice ai colleghi: cinquanta euro per ognuno che si iscrive.",
   "gap": 0.35,
   "voice": "im_nicola",
   "speed": 1.0,
@@ -41,6 +41,14 @@
  },
  {
   "id": "l05",
+  "text": "La banca? Si chiama Buddy.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
   "text": "Il codice è sullo schermo, condizioni nel link in bio.",
   "gap": 0.35,
   "voice": "im_nicola",

@@ -5,7 +5,7 @@ Video:
 2. **"La macchina mi ha lasciato a piedi"** (`nl-auto`): auto in panne che fuma, preventivo da 300 €, 12 € sul conto.
 3. **"Il mio coinquilino ha pagato l'affitto con la rubrica"** (`nm-affitto`): i contatti escono dal telefono, la busta dell'affitto viene timbrata PAGATO.
 
-Il gancio non nomina Buddy: prima arriva il problema (aumento negato, 300 € di riparazione, l'affitto pagato in modo misterioso), poi "Buddy" subito dopo, a circa 5–7 secondi.
+Il nome Buddy non si dice fino alla fine: prima il problema, poi "Come?" e il meccanismo (conto online, codice amico, 50 € a testa) senza nomi. "Buddy" arriva solo nella penultima frase (circa 24–27 s), con la moneta B che si gira. Fino a lì nel video non compare nessun logo B: il telefono mostra un generico "Conto online" e la moneta ha il simbolo €.
 
 Eleven v3, stessa voce, Stability **Natural**. Copia tutto il blocco in **una sola generazione**. Se è troppo lungo, genera i 3 video separati e mandami 3 file.
 
@@ -19,11 +19,11 @@ Regole perché resti tutto a tempo:
 [short pause]
 [man laughing]
 [short pause]
-[mischievously] Allora me lo sono dato da solo. [short pause] Con Buddy.
+[mischievously] Allora me lo sono dato da solo. [short pause] [curious] Come?
 [short pause]
-[casual] Mi iscrivo con un codice amico e faccio una transazione di almeno dieci euro: [happy] cinquanta euro.
+[casual] Ho aperto un conto online con il codice di un amico e ho fatto una transazione di almeno dieci euro: [happy] cinquanta euro di bonus.
 [short pause]
-Poi giro il mio codice ai colleghi: [short pause] cinquanta euro per ognuno che si iscrive.
+Poi ho girato il mio codice ai colleghi: [short pause] cinquanta euro per ognuno che si iscrive.
 [short pause]
 [coins clinking]
 [short pause]
@@ -31,18 +31,18 @@ Poi giro il mio codice ai colleghi: [short pause] cinquanta euro per ognuno che 
 [short pause]
 [crowd cheering]
 [short pause]
+[mischievously] La banca? [short pause] [excited] Si chiama Buddy.
+[short pause]
 [calm] Il codice è sullo schermo, condizioni nel link in bio.
 [long pause]
 [long pause]
 [frustrated] La macchina mi ha lasciato a piedi. [short pause] Il meccanico vuole trecento euro.
 [short pause]
-[sighs] Sul conto ne avevo dodici. [short pause] [excited] Poi ho aperto Buddy.
+[sighs] Sul conto ne avevo dodici. [short pause] [mischievously] Eppure l'ho riparata. [short pause] [curious] Come?
 [short pause]
-[phone notification]
+[casual] Ho aperto un conto online con il codice di un amico e ho fatto una transazione di almeno dieci euro: [happy] cinquanta euro di bonus.
 [short pause]
-[casual] Mi iscrivo con un codice amico e faccio una transazione di almeno dieci euro: [happy] cinquanta euro.
-[short pause]
-Poi mando il mio codice in tutte le chat: [short pause] cinquanta euro per ognuno che si iscrive.
+Poi ho mandato il mio codice in tutte le chat: [short pause] cinquanta euro per ognuno che si iscrive.
 [short pause]
 [coins clinking]
 [short pause]
@@ -50,16 +50,16 @@ Poi mando il mio codice in tutte le chat: [short pause] cinquanta euro per ognun
 [short pause]
 [car engine starting]
 [short pause]
+[mischievously] Il conto? [short pause] [excited] Si chiama Buddy.
+[short pause]
 [calm] Il codice è sullo schermo, condizioni nel link in bio.
 [long pause]
 [long pause]
 [intrigued] Il mio coinquilino ha pagato l'affitto con la rubrica del telefono.
 [short pause]
-[curious] Gli ho chiesto come. [short pause] [whispers] Mi ha detto solo: [short pause] Buddy.
+[curious] Gli ho chiesto come. [short pause] [whispers] Mi ha fatto vedere.
 [short pause]
-[phone notification]
-[short pause]
-[casual] Si è iscritto con un codice amico e ha fatto una transazione di almeno dieci euro: [happy] cinquanta euro.
+[casual] Ha aperto un conto online con il codice di un amico e ha fatto una transazione di almeno dieci euro: [happy] cinquanta euro di bonus.
 [short pause]
 Poi ha mandato il suo codice a tutta la rubrica: [short pause] cinquanta euro per ognuno che si iscrive.
 [short pause]
@@ -68,6 +68,8 @@ Poi ha mandato il suo codice a tutta la rubrica: [short pause] cinquanta euro pe
 [excited] Dieci iscritti: cinquecentocinquanta euro. [short pause] [relieved] Affitto pagato.
 [short pause]
 [cash register]
+[short pause]
+[mischievously] Il conto? [short pause] [excited] Si chiama Buddy.
 [short pause]
 [calm] Il mio codice è sullo schermo, condizioni nel link in bio.
 ```
@@ -79,10 +81,8 @@ Poi ha mandato il suo codice a tutta la rubrica: [short pause] cinquanta euro pe
 | 1 | `[man laughing]` | "…si è messo a ridere." | il capo ride, "HA HA" |
 | 1 | `[coins clinking]` | "…che si iscrive." | +50 € sopra ogni collega |
 | 1 | `[crowd cheering]` | "…non ride più." | "AUMENTO: APPROVATO ✓" |
-| 2 | `[phone notification]` | "…ho aperto Buddy." | la moneta esce dal telefono |
 | 2 | `[coins clinking]` | "…che si iscrive." | +50 € sopra ogni amico |
 | 2 | `[car engine starting]` | "…Macchina riparata." | il fumo sparisce, si accendono i fari |
-| 3 | `[phone notification]` | "…Buddy." | la moneta esce dal suo telefono |
 | 3 | `[coins clinking]` | "…che si iscrive." | i contatti diventano +50 € |
 | 3 | `[cash register]` | "…Affitto pagato." | la busta timbrata PAGATO |
 

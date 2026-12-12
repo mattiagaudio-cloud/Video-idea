@@ -1,7 +1,8 @@
 // "La macchina mi ha lasciato a piedi. Il meccanico vuole trecento euro." — three.js street at sunset: my car smokes with hazards on in front of the
 // garage, the quote says 300 €; I'm on the bench with 12 € on my phone; the Buddy coin pops out of the phone; sign-up (+50 €); five friends pop onto the
 // bench and the car (+50 € each); 300 €, smoke gone, headlights on: car fixed; code.
-import { THREE, RoundedBoxGeometry, scene, camM, V, M, mesh, canvasTex, PZ, person, drawCoin, bCoin, rainMesh, coinRain, bigPh, bScr, dim, scrSteps, setCam, project, FULL, setViews, draw, rrect, T2 } from './k3d.js';
+import { THREE, RoundedBoxGeometry, scene, camM, V, M, mesh, canvasTex, PZ, person, drawCoin, bCoin, rainMesh, coinRain, bigPh, bScr, dim, scrSteps, setCam, project, FULL, setViews, draw, rrect, T2 , eFaceM, faceM as FACE_B, goldM as GOLD_M } from './k3d.js';
+const EMAT = [GOLD_M, eFaceM, eFaceM], BMAT = [GOLD_M, FACE_B, FACE_B];
 import { clamp, lerp, eo, back, hash, TAU, chunks, captions, W, H, X, SC, A, wt, OUT, GREEN, RED, tag, confetti, codeCard, vignette } from './kit.js';
 import { codeEnd } from './common.js';
 import { GOLD, neon } from './promo.js';
@@ -59,8 +60,8 @@ const SHOT = { car: [V(.25, 1.25, 1.6), V(-.85, .6, -1.1), 48], wide: [V(-.05, 1
 
 fetch('timeline.json').then(r => r.json()).then(TL => {
   const L = TL.lines, CH = chunks(L);
-  const T = { pie: wt(L[0], /piedi/i), mec: wt(L[0], /meccanico/i), tre: wt(L[0], /trecento/i), cont: wt(L[1], /conto/i), dod: wt(L[1], /dodici/i), ap: wt(L[1], /aperto/i), b: wt(L[1], /buddy/i),
-    tc: wt(L[2], /codice/i), tt: wt(L[2], /transazione/i), t50: wt(L[2], /cinquanta/i), chat: wt(L[3], /chat/i), c50: wt(L[3], /cinquanta/i), cin: wt(L[4], /cinque/i), t300: wt(L[4], /trecento/i), rip: wt(L[4], /riparata/i), cod: wt(L[5], /codice/i) };
+  const T = { pie: wt(L[0], /piedi/i), mec: wt(L[0], /meccanico/i), tre: wt(L[0], /trecento/i), cont: wt(L[1], /conto/i), dod: wt(L[1], /dodici/i), ap: wt(L[1], /come/i) - .45, b: wt(L[1], /come/i), rev: wt(L[5], /buddy/i),
+    tc: wt(L[2], /codice/i), tt: wt(L[2], /transazione/i), t50: wt(L[2], /cinquanta/i), chat: wt(L[3], /chat/i), c50: wt(L[3], /cinquanta/i), cin: wt(L[4], /cinque/i), t300: wt(L[4], /trecento/i), rip: wt(L[4], /riparata/i), cod: wt(L[6], /codice/i) };
   const SHOTS = [[0, 0, 'car'], [T.mec - .3, .7, 'wide'], [L[1].t0 - .15, .5, 'me'], [L[2].t0 - .15, .5, 'ui'], [L[3].t0 - .15, .6, 'group']];
   function cam(t) { let p = SHOT.car[0].clone(), q = SHOT.car[1].clone(), f = SHOT.car[2]; if (t < T.mec) p.lerp(q, eo(clamp(t / 2.5)) * .12);
     for (const [t0, d, n] of SHOTS) { if (t < t0) break; const u = d ? eo(clamp((t - t0) / d)) : 1; p.lerp(SHOT[n][0], u); q.lerp(SHOT[n][1], u); f = lerp(f, SHOT[n][2], u); } setCam(camM, [p, q, f], 1, t); }
@@ -84,8 +85,11 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
     { const a = A(t, T.ap, .5); bCoin.visible = i === 1 && a > 0; if (bCoin.visible) { myPh.getWorldPosition(wp); const tgt = V(BX + .1, 1.1 + Math.sin(t * 2) * .02, BZ + .75); bCoin.position.copy(wp.clone().lerp(tgt, eo(clamp(a)))); bCoin.position.y += Math.sin(Math.PI * clamp(a)) * .12;
       bCoin.scale.setScalar(lerp(.06, .2, back(clamp(a), 1.8))); bCoin.rotation.set(Math.PI / 2, 0, 0); bCoin.rotateZ(TAU * 2 * eo(A(t, T.ap, 1.2)) + Math.sin(t * 1.5) * .25); } }
     const pa = i === 2 ? A(t, l.t0 - .1, .45) : 0; bigPh.visible = pa > 0; dim.material.opacity = .55 * clamp(pa); dim.visible = pa > 0;
-    if (bigPh.visible) { const k = back(clamp(pa), 1.8); bigPh.position.set(0, -.11, -1.7); bigPh.scale.setScalar(.84 * k); bigPh.rotation.set(Math.sin(t * 1.1) * .05, (1 - clamp(pa)) * -.9 + Math.sin(t * .8) * .08, (1 - clamp(pa)) * .2); scrSteps(bScr.g, t, T.tc, T.tt, T.t50); bScr.tx.needsUpdate = true; }
-    if (i === 1 && t > T.b) coinRain(rain, t, T.b - .1, A(t, T.b, .3), W / H); else if (i === 4 && t > T.t300 - .1) coinRain(rain, t, T.t300 - .4, A(t, T.t300, .3), W / H); else rain.visible = false;
+    if (bigPh.visible) { const k = back(clamp(pa), 1.8); bigPh.position.set(0, -.11, -1.7); bigPh.scale.setScalar(.84 * k); bigPh.rotation.set(Math.sin(t * 1.1) * .05, (1 - clamp(pa)) * -.9 + Math.sin(t * .8) * .08, (1 - clamp(pa)) * .2); scrSteps(bScr.g, t, T.tc, T.tt, T.t50, false); bScr.tx.needsUpdate = true; }
+    if (i === 1 && t > T.b) coinRain(rain, t, T.b - .1, A(t, T.b, .3), W / H); else if (i === 4 && t > T.t300 - .1) coinRain(rain, t, T.t300 - .4, A(t, T.t300, .3), W / H); else if (i === 5 && t > T.rev) coinRain(rain, t, T.rev - .1, A(t, T.rev, .3), W / H); else rain.visible = false;
+    bCoin.material = i === 5 ? BMAT : EMAT;
+    if (i === 5) { const a = A(t, T.rev - .4, .45); bCoin.visible = a > 0; if (bCoin.visible) { const fw = V(0, 0, -1).applyQuaternion(camM.quaternion); bCoin.position.copy(camM.position).addScaledVector(fw, 1.6); bCoin.position.y += Math.sin(t * 2) * .02;
+      bCoin.scale.setScalar(.8 * back(clamp(a), 1.8)); bCoin.quaternion.copy(camM.quaternion); bCoin.rotateX(Math.PI / 2); bCoin.rotateY(TAU * 2 * eo(A(t, T.rev - .4, 1.2)) + Math.sin(t * 1.5) * .25); } }
     draw();
 
     // ---------- overlay ----------
@@ -96,22 +100,23 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
       X.fillStyle = OUT; X.fillRect(-290, 50, 580, 6); X.textAlign = 'left'; X.font = "50px 'Lilita One'"; X.fillText('Totale', -290, 110); X.textAlign = 'right'; X.fillStyle = totCol; X.font = "78px 'Lilita One'"; X.fillText(tot, 290, 110); X.restore(); };
     if (i === 0) { tag('IN PANNE', 540, 1600, A(t, .3, .3), RED, 70); card(600, back(A(t, T.mec, .35), 1.8), [['Motorino avviamento', '220 €', OUT], ['Manodopera', '80 €', OUT]], '300 €', RED, 'PREVENTIVO'); }
     if (i === 1) { if (t < T.b - .2) tag('SUL CONTO: 12 €', 540, 1600, A(t, T.dod, .3), RED, 66);
-      if (t > T.b - .1) { tag('BUDDY', ...project(V(BX + .1, 1.27, BZ + .75), camM, FULL), A(t, T.b - .1, .3), OUT, 66, GOLD); confetti(t, T.b, 40); codeCard(560, 345, .5, A(t, T.b + .1, .3), t); } }
+      if (t > T.b - .1) { tag('COME?', ...project(V(BX + .1, 1.27, BZ + .75), camM, FULL), A(t, T.b - .1, .3), OUT, 66, GOLD); confetti(t, T.b, 40);  } }
     if (i === 2) { neon('PASSO 1', 540, 470, 64, '#ffffff', A(t, l.t0, .3)); if (t > T.t50) confetti(t, T.t50, 30); codeCard(560, 345, .5, 1, t); }
     if (i === 3) { codeCard(560, 345, .5, 1, t); neon('PASSO 2', 540, 470, 64, '#ffffff', A(t, l.t0, .3));
       FR.forEach((f, j) => { if (!f.g.visible) return; f.head.getWorldPosition(wp); const [x, y] = project(wp.add(V(0, .4, 0)), camM, FULL); tag('+50 €', x, y, A(t, T.c50 + j * .18, .3), GREEN, 44); }); }
     if (i === 4) { card(600, back(A(t, T.cin - .1, .35), 1.8) * (1 - A(t, T.rip - .2, .3)), [['Bonus iscrizione', '+50 €', GREEN], ['5 amici × 50 €', '+250 €', GREEN]], '300 €', GREEN, 'BUDDY');
       if (t > T.rip - .2) { tag('PREVENTIVO PAGATO ✓', 540, 560, A(t, T.rip - .2, .3), GREEN, 60); tag('MACCHINA RIPARATA', 540, 1600, A(t, T.rip, .3), OUT, 64, GOLD); }
       if (t > T.t300) confetti(t, T.t300, 40); }
-    if (i === 5) { confetti(t, l.t0, 30); codeEnd(t, { ...l, t0: T.cod - .1 }, codeCard); }
+    if (i === 5) { if (t > T.rev - .1) { tag('BUDDY', 540, 1330, A(t, T.rev - .1, .3), OUT, 140, GOLD); confetti(t, T.rev, 50); } else if (t < T.rev - .4) neon('?', 540, 960, 220, '#ffffff', A(t, l.t0, .3)); }
+    if (i === 6) { confetti(t, l.t0, 30); codeEnd(t, { ...l, t0: T.cod - .1 }, codeCard); }
     vignette(); captions(X, t, CH, { y: 215, stroke: OUT });
   }
   const EV = [{ t: 0, type: 'whoosh' }]; L.forEach((l, k) => { if (k) EV.push({ t: l.t0 - .15, type: 'whoosh' }); });
   const at = (t, type) => EV.push({ t, type });
   at(.3, 'boing'); at(T.mec, 'pop'); at(T.tre, 'snap'); at(T.dod, 'boing'); at(T.ap, 'pop'); at(T.ap + .3, 'cash'); at(T.b, 'ding');
   at(T.tc + 1.1, 'ding'); at(T.tt, 'pop'); at(T.t50, 'cash'); for (let j = 0; j < 5; j++) { at(T.chat - .1 + j * .17, 'pop'); at(T.c50 + j * .18, 'coin'); }
-  at(T.cin - .1, 'pop'); at(T.t300, 'cash'); at(T.rip, 'ding'); at(T.rip + .1, 'snap'); at(wt(L[5], /link/i), 'ding');
-  EV.sort((a, b) => a.t - b.t);
+  at(T.cin - .1, 'pop'); at(T.t300, 'cash'); at(T.rip, 'ding'); at(T.rip + .1, 'snap'); at(wt(L[6], /link/i), 'ding');
+  at(T.rev - .4, 'whoosh'); at(T.rev, 'cash'); at(T.rev + .05, 'ding'); EV.sort((a, b) => a.t - b.t);
   Object.assign(window, { DUR: TL.dur, render, EV, TEXTS: () => [] });
   Promise.all(["40px 'Lilita One'", "700 40px 'JB Mono'"].map(f => document.fonts.load(f))).then(() => document.fonts.ready).then(() => { drawCoin(); drawFac(); render(0); window.READY = true; });
 });

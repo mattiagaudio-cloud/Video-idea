@@ -3,22 +3,26 @@
 Il mio coinquilino ha pagato l'affitto con la rubrica del telefono.
 
 2
-00:00:04,396 --> 00:00:06,825
-Gli ho chiesto come. Mi ha detto solo: Buddy.
+00:00:04,396 --> 00:00:06,577
+Gli ho chiesto come. Mi ha fatto vedere.
 
 3
-00:00:07,175 --> 00:00:13,274
-Si è iscritto con un codice amico e ha fatto una transazione di almeno dieci euro: cinquanta euro.
+00:00:06,927 --> 00:00:14,746
+Ha aperto un conto online con il codice di un amico e ha fatto una transazione di almeno dieci euro: cinquanta euro di bonus.
 
 4
-00:00:13,624 --> 00:00:18,952
+00:00:15,096 --> 00:00:20,424
 Poi ha mandato il suo codice a tutta la rubrica: cinquanta euro per ognuno che si iscrive.
 
 5
-00:00:19,302 --> 00:00:23,077
+00:00:20,774 --> 00:00:24,550
 Dieci iscritti: cinquecentocinquanta euro. Affitto pagato.
 
 6
-00:00:23,427 --> 00:00:26,860
+00:00:24,900 --> 00:00:26,718
+Il conto? Si chiama Buddy.
+
+7
+00:00:27,068 --> 00:00:30,501
 Il mio codice è sullo schermo, condizioni nel link in bio.
 

@@ -9,7 +9,7 @@
  },
  {
   "id": "l01",
-  "text": "Gli ho chiesto come. Mi ha detto solo: Buddy.",
+  "text": "Gli ho chiesto come. Mi ha fatto vedere.",
   "gap": 0.25,
   "voice": "im_nicola",
   "speed": 1.0,
@@ -17,7 +17,7 @@
  },
  {
   "id": "l02",
-  "text": "Si è iscritto con un codice amico e ha fatto una transazione di almeno dieci euro: cinquanta euro.",
+  "text": "Ha aperto un conto online con il codice di un amico e ha fatto una transazione di almeno dieci euro: cinquanta euro di bonus.",
   "gap": 0.35,
   "voice": "im_nicola",
   "speed": 1.0,
@@ -41,6 +41,14 @@
  },
  {
   "id": "l05",
+  "text": "Il conto? Si chiama Buddy.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
   "text": "Il mio codice è sullo schermo, condizioni nel link in bio.",
   "gap": 0.35,
   "voice": "im_nicola",

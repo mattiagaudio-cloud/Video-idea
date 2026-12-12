@@ -3,22 +3,26 @@
 Ho chiesto un aumento. Il mio capo si è messo a ridere.
 
 2
-00:00:03,677 --> 00:00:06,115
-Allora me lo sono dato da solo. Con Buddy.
+00:00:03,677 --> 00:00:05,831
+Allora me lo sono dato da solo. Come?
 
 3
-00:00:06,465 --> 00:00:12,285
-Mi iscrivo con un codice amico e faccio una transazione di almeno dieci euro: cinquanta euro.
+00:00:06,181 --> 00:00:14,025
+Ho aperto un conto online con il codice di un amico e ho fatto una transazione di almeno dieci euro: cinquanta euro di bonus.
 
 4
-00:00:12,635 --> 00:00:17,326
-Poi giro il mio codice ai colleghi: cinquanta euro per ognuno che si iscrive.
+00:00:14,375 --> 00:00:19,354
+Poi ho girato il mio codice ai colleghi: cinquanta euro per ognuno che si iscrive.
 
 5
-00:00:17,676 --> 00:00:21,645
+00:00:19,704 --> 00:00:23,673
 Dieci colleghi: cinquecento euro. Adesso il capo non ride più.
 
 6
-00:00:21,995 --> 00:00:25,209
+00:00:24,023 --> 00:00:25,793
+La banca? Si chiama Buddy.
+
+7
+00:00:26,143 --> 00:00:29,358
 Il codice è sullo schermo, condizioni nel link in bio.
 
