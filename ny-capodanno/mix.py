@@ -98,7 +98,12 @@ v = np.frombuffer(raw, dtype=np.float32).astype(float)
 v = compress(hp(v, 80), thr=.18, ratio=3); v = v / (np.sqrt(np.mean(v[np.abs(v) > .01] ** 2)) + 1e-9) * .22
 vb = np.zeros((N, 2)); add(vb, v, 0.0, 1.0, 0.0)
 venv = uniform_filter1d(np.abs(vb[:, 0]), int(.08 * SR)); duck = 1 - .5 * np.clip(venv / .05, 0, 1)
-mix = vb + fx * duck[:, None]; mix = np.stack([limit(mix[:, c], .9) for c in range(2)], 1)
+mix = vb + fx * duck[:, None]
+bp_ = os.path.join(HERE, 'audio/bgm.wav')   # original music + ambience (shared-music/bgm.py), ducked under the voice
+if os.path.exists(bp_):
+    import soundfile as sf; bg, bsr = sf.read(bp_, always_2d=True); bg = bg[:N]; bg = np.pad(bg, ((0, N - len(bg)), (0, 0)))
+    mix = mix + bg * .8 * (1 - .45 * np.clip(venv / .05, 0, 1))[:, None]
+mix = np.stack([limit(mix[:, c], .9) for c in range(2)], 1)
 os.makedirs(os.path.join(HERE, 'out'), exist_ok=True)
 with wave.open(os.path.join(HERE, 'out/mix.wav'), 'wb') as w:
     w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(mix, -1, 1) * 32767).astype(np.int16).tobytes())
