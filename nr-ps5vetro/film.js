@@ -46,10 +46,10 @@ const ARC = (a, b, u, h) => a.clone().lerp(b, u).add(V(0, Math.sin(Math.PI * u) 
 
 fetch('timeline.json').then(r => r.json()).then(TL => {
   const L = TL.lines, CH = chunks(L);
-  const T = { mia: wt(L[0], /mia/i), vet: wt(L[0], /vetro/i), not: wt(L[1], /notifiche/i), q4: wt(L[1], /quattrocento/i),
+  const T = { not: wt(L[1], /notifiche/i), q4: wt(L[1], /quattrocento/i),
     ven: wt(L[2], /vendo/i), b: wt(L[2], /come/i), tc: wt(L[3], /codice/i), tt: wt(L[3], /transazione/i), t50: wt(L[3], /cinquanta/i), cod3: wt(L[4], /codice/i), lui: wt(L[4], /lui/i), me: wt(L[4], /me\./i),
     c500: wt(L[5], /cinquecento/i), miei: wt(L[5], /cinquanta/i), alt: wt(L[5], /altro/i), rev: wt(L[6], /buddy/i), cod: wt(L[7], /codice/i) };
-  const SHOTS = [[0, 0, 'hook'], [T.mia - .1, 1.6, 'two'], [L[3].t0 - .15, .5, 'ui'], [L[4].t0 - .15, .6, 'wide'], [L[7].t0 - .15, .6, 'two']];
+  const SHOTS = [[0, 0, 'hook'], [L[0].t1 - .2, 1.4, 'two'], [L[3].t0 - .15, .5, 'ui'], [L[4].t0 - .15, .6, 'wide'], [L[7].t0 - .15, .6, 'two']];
   function cam(t) { let p = SHOT.hook[0].clone(), q = SHOT.hook[1].clone(), f = SHOT.hook[2]; for (const [t0, d, n] of SHOTS) { if (t < t0) break; const u = d ? eo(clamp((t - t0) / d)) : 1; p.lerp(SHOT[n][0], u); q.lerp(SHOT[n][1], u); f = lerp(f, SHOT[n][2], u); } setCam(camM, [p, q, f], 1, t); }
   const meChest = V(-.45, 1.15, -2.0), GC = V(CX, 1.0, CZ + .25);
   function render(t) {
@@ -64,7 +64,7 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
       if (u < .45) m.position.copy(from.clone().lerp(hit, eo(u / .45))); else { const v = u - .45; m.position.copy(hit).add(V((k - 1) * .4 * v, .6 * v - 2.2 * v * v, .5 * v)); }
       m.quaternion.copy(camM.quaternion); m.rotateZ(u < .45 ? Math.sin(t * 6 + k) * .2 : (u - .45) * 6 * (k % 2 ? 1 : -1)); });
     const cheer = (i === 5 && t > T.alt - .1) || i === 6 ? 1 : i === 4 ? eo(A(t, T.me - .2, .3)) : 0;
-    const shock = i === 1 && t > T.q4 ? 1 : 0, proud = i === 0 && t > T.mia - .2;
+    const shock = i === 1 && t > T.q4 ? 1 : 0, proud = false;
     ME.pose(t, { cheer, jump: cheer * Math.abs(Math.sin(t * 7)) * .05, sad: 0, happy: !shock ? 1 : 0, shock, look: i <= 2 ? .8 : .55, turn: i <= 2 || i === 7 ? -.6 : 0 }); ME.pad.visible = false;
     FR.forEach((f, k) => { const a = A(t, T.cod3 + .2 + k * .25, .4); f.g.visible = i >= 4 && i <= 6 && a > 0; if (!f.g.visible) return; f.g.scale.setScalar(back(clamp(a), 2.2));
       const ch = i >= 5 ? 1 : eo(A(t, T.lui - .1, .3)); f.pose(t, { cheer: ch, jump: ch * Math.abs(Math.sin(t * 7 + k)) * .05, happy: 1, look: .5, turn: k ? -.3 : .3 }); f.pad.visible = false; });
@@ -80,7 +80,7 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
 
     // ---------- overlay ----------
     X.setTransform(SC, 0, 0, SC, 0, 0); X.globalAlpha = 1; X.clearRect(0, 0, W, H);
-    if (i === 0) { tag('PS5: INTROVABILE', 540, 1640, A(t, .1, .3), RED, 64); if (t > T.vet - .1) tag('SOTTO VETRO', 540, 1760, A(t, T.vet, .3), OUT, 60, GOLD); }
+    if (i === 0) { tag('PS5: INTROVABILE', 540, 1640, A(t, .1, .3), RED, 64); }
     if (i === 1) { notif(t, Math.min(T.not - .2, L[1].t0)); if (t > T.q4 - .1) tag('FINO A 400 $ · USA', 540, 1660, A(t, T.q4 - .1, .3), GREEN, 60); }
     if (i === 2) { if (t < T.b - .1) stamp('NON IN VENDITA', 540, 1560, A(t, T.ven, .25), RED); else neon('COME?', 540, 1560, 130, '#ffffff', A(t, T.b - .1, .3)); }
     if (i === 3) { neon('MI ISCRIVO', 540, 470, 64, GREEN, A(t, l.t0, .3)); if (t > T.t50) confetti(t, T.t50, 30); codeCard(560, 345, .5, 1, t); }
@@ -107,7 +107,7 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
     if (t > T.alt - .1) { stamp('ALTRO CHE VENDERLA', 540, 1250, A(t, T.alt, .25), GREEN); confetti(t, T.alt, 40); } }
   const EV = [{ t: 0, type: 'whoosh' }]; L.forEach((l, k) => { if (k) EV.push({ t: l.t0 - .15, type: 'whoosh' }); });
   const at = (t, type) => EV.push({ t, type });
-  at(.1, 'boing'); at(T.vet, 'ding'); at(Math.min(T.not - .2, L[1].t0), 'ding'); for (let k = 0; k < 3; k++) at(T.q4 - .2 + k * .3 + .45, 'boing'); at(T.q4 - .1, 'cash'); at(T.ven, 'snap'); at(T.b - .1, 'pop');
+  at(.1, 'boing'); at(Math.min(T.not - .2, L[1].t0), 'ding'); for (let k = 0; k < 3; k++) at(T.q4 - .2 + k * .3 + .45, 'boing'); at(T.q4 - .1, 'cash'); at(T.ven, 'snap'); at(T.b - .1, 'pop');
   at(T.tc + 1.1, 'ding'); at(T.tt, 'pop'); at(T.t50, 'cash'); at(T.cod3 + .2, 'pop'); at(T.cod3 + .45, 'pop'); for (let j = 0; j < 2; j++) { at(T.lui - .2 + j * .15 + .55, 'coin'); at(T.me - .15 + j * .15 + .55, 'coin'); }
   at(T.c500, 'cash'); at(T.miei, 'coin'); at(T.alt, 'snap'); at(T.alt + .05, 'ding'); at(T.rev - .4, 'whoosh'); at(T.rev, 'cash'); at(T.rev + .05, 'ding'); at(wt(L[7], /link/i), 'ding');
   EV.sort((a, b) => a.t - b.t);
