@@ -46,7 +46,7 @@ const ARC = (a, b, u, h) => a.clone().lerp(b, u).add(V(0, Math.sin(Math.PI * u) 
 
 fetch('timeline.json').then(r => r.json()).then(TL => {
   const L = TL.lines, CH = chunks(L);
-  const T = { mia: wt(L[0], /mia/i), vet: wt(L[0], /vetro/i), pre: wt(L[1], /preordine/i), use: wt(L[1], /usate/i), not: wt(L[1], /notifiche/i), q4: wt(L[1], /quattrocento/i),
+  const T = { mia: wt(L[0], /mia/i), vet: wt(L[0], /vetro/i), not: wt(L[1], /notifiche/i), q4: wt(L[1], /quattrocento/i),
     ven: wt(L[2], /vendo/i), b: wt(L[2], /come/i), tc: wt(L[3], /codice/i), tt: wt(L[3], /transazione/i), t50: wt(L[3], /cinquanta/i), cod3: wt(L[4], /codice/i), lui: wt(L[4], /lui/i), me: wt(L[4], /me\./i),
     c500: wt(L[5], /cinquecento/i), miei: wt(L[5], /cinquanta/i), alt: wt(L[5], /altro/i), rev: wt(L[6], /buddy/i), cod: wt(L[7], /codice/i) };
   const SHOTS = [[0, 0, 'hook'], [T.mia - .1, 1.6, 'two'], [L[3].t0 - .15, .5, 'ui'], [L[4].t0 - .15, .6, 'wide'], [L[7].t0 - .15, .6, 'two']];
@@ -81,7 +81,7 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
     // ---------- overlay ----------
     X.setTransform(SC, 0, 0, SC, 0, 0); X.globalAlpha = 1; X.clearRect(0, 0, W, H);
     if (i === 0) { tag('PS5: INTROVABILE', 540, 1640, A(t, .1, .3), RED, 64); if (t > T.vet - .1) tag('SOTTO VETRO', 540, 1760, A(t, T.vet, .3), OUT, 60, GOLD); }
-    if (i === 1) { if (t < T.not - .2) ticket(t, T.pre - .1); else notif(t, T.not - .2); if (t > T.q4 - .1) tag('FINO A 400 $ · USA', 540, 1660, A(t, T.q4 - .1, .3), GREEN, 60); }
+    if (i === 1) { notif(t, Math.min(T.not - .2, L[1].t0)); if (t > T.q4 - .1) tag('FINO A 400 $ · USA', 540, 1660, A(t, T.q4 - .1, .3), GREEN, 60); }
     if (i === 2) { if (t < T.b - .1) stamp('NON IN VENDITA', 540, 1560, A(t, T.ven, .25), RED); else neon('COME?', 540, 1560, 130, '#ffffff', A(t, T.b - .1, .3)); }
     if (i === 3) { neon('MI ISCRIVO', 540, 470, 64, GREEN, A(t, l.t0, .3)); if (t > T.t50) confetti(t, T.t50, 30); codeCard(560, 345, .5, 1, t); }
     if (i === 4) { codeCard(560, 345, .5, 1, t); if (t > T.lui - .1) tag('+50 € A LORO', 540, 1560, A(t, T.lui + .3, .3), GREEN, 60); if (t > T.me - .1) tag('+50 € A ME', 540, 1680, A(t, T.me + .3, .3), GOLD, 66, OUT); }
@@ -96,7 +96,7 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
     X.fillStyle = '#fff'; X.beginPath(); X.roundRect(-385, -30, 80, 40, 20); X.arc(-370, 6, 17, 0, TAU); X.arc(-320, 6, 17, 0, TAU); X.fill(); X.fillStyle = '#2b5bd7'; X.fillRect(-372, -16, 16, 5); X.fillRect(-366, -22, 5, 16); X.beginPath(); X.arc(-326, -12, 5, 0, TAU); X.fill();
     X.textAlign = 'left'; X.textBaseline = 'middle'; X.fillStyle = '#6a6a80'; X.font = "34px 'Lilita One'"; X.fillText('NOTIFICA · ora', -262, -48); X.fillStyle = OUT; X.font = "46px 'Lilita One'"; X.fillText('Vendi la tua PS5 usata', -262, 4); X.fillStyle = '#22b462'; X.fillText('fino a 400 $', -262, 54); }); }
   function ticket(t, t0) { card(t, t0, () => { X.fillStyle = '#e8384f'; X.beginPath(); X.roundRect(-400, -66, 110, 110, 26); X.fill(); X.font = "40px 'Lilita One'"; X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillStyle = '#fff'; X.fillText('N°', -345, -10);
-    X.textAlign = 'left'; X.fillStyle = '#6a6a80'; X.font = "34px 'Lilita One'"; X.fillText('PREORDINE', -262, -48); X.fillStyle = OUT; X.font = "46px 'Lilita One'"; X.fillText('PS5 ricondizionata', -262, 4); X.fillStyle = '#e8384f'; X.fillText(t > T.use - .1 ? 'anche le USATE' : 'in attesa…', -262, 54); }); }
+    X.textAlign = 'left'; X.fillStyle = '#6a6a80'; X.font = "34px 'Lilita One'"; X.fillText('PREORDINE', -262, -48); X.fillStyle = OUT; X.font = "46px 'Lilita One'"; X.fillText('PS5 ricondizionata', -262, 4); X.fillStyle = '#e8384f'; X.fillText(t > T.not - .1 ? 'anche le USATE' : 'in attesa…', -262, 54); }); }
   function stamp(s, x, y, a, col) { if (a <= 0) return; const k = lerp(2.2, 1, eo(clamp(a))); X.save(); X.translate(x, y); X.rotate(-.1); X.scale(k, k); X.globalAlpha = clamp(a * 2); X.font = "84px 'Lilita One'"; X.textAlign = 'center'; X.textBaseline = 'middle';
     const w = X.measureText(s).width + 70; X.strokeStyle = col; X.lineWidth = 12; X.beginPath(); X.roundRect(-w / 2, -70, w, 140, 20); X.stroke(); X.fillStyle = col; X.fillText(s, 0, 6); X.restore(); }
   function bars(t) { const a = A(t, L[5].t0 - .1, .35); if (a <= 0) return; const v = t < T.c500 ? 0 : t < T.miei ? 500 * eo(clamp((t - T.c500) / .7)) : 500 + 50 * eo(clamp((t - T.miei) / .5));
@@ -107,7 +107,7 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
     if (t > T.alt - .1) { stamp('ALTRO CHE VENDERLA', 540, 1250, A(t, T.alt, .25), GREEN); confetti(t, T.alt, 40); } }
   const EV = [{ t: 0, type: 'whoosh' }]; L.forEach((l, k) => { if (k) EV.push({ t: l.t0 - .15, type: 'whoosh' }); });
   const at = (t, type) => EV.push({ t, type });
-  at(.1, 'boing'); at(T.vet, 'ding'); at(T.pre - .1, 'pop'); at(T.not - .2, 'ding'); for (let k = 0; k < 3; k++) at(T.q4 - .2 + k * .3 + .45, 'boing'); at(T.q4 - .1, 'cash'); at(T.ven, 'snap'); at(T.b - .1, 'pop');
+  at(.1, 'boing'); at(T.vet, 'ding'); at(Math.min(T.not - .2, L[1].t0), 'ding'); for (let k = 0; k < 3; k++) at(T.q4 - .2 + k * .3 + .45, 'boing'); at(T.q4 - .1, 'cash'); at(T.ven, 'snap'); at(T.b - .1, 'pop');
   at(T.tc + 1.1, 'ding'); at(T.tt, 'pop'); at(T.t50, 'cash'); at(T.cod3 + .2, 'pop'); at(T.cod3 + .45, 'pop'); for (let j = 0; j < 2; j++) { at(T.lui - .2 + j * .15 + .55, 'coin'); at(T.me - .15 + j * .15 + .55, 'coin'); }
   at(T.c500, 'cash'); at(T.miei, 'coin'); at(T.alt, 'snap'); at(T.alt + .05, 'ding'); at(T.rev - .4, 'whoosh'); at(T.rev, 'cash'); at(T.rev + .05, 'ding'); at(wt(L[7], /link/i), 'ding');
   EV.sort((a, b) => a.t - b.t);
