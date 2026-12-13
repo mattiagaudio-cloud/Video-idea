@@ -102,7 +102,11 @@ mix = vb + fx * duck[:, None]
 bp_ = os.path.join(HERE, 'audio/bgm.wav')   # original music + ambience (shared-music/bgm.py), ducked under the voice
 if os.path.exists(bp_):
     import soundfile as sf; bg, bsr = sf.read(bp_, always_2d=True); bg = bg[:N]; bg = np.pad(bg, ((0, N - len(bg)), (0, 0)))
-    mix = mix + bg * .8 * (1 - .45 * np.clip(venv / .05, 0, 1))[:, None]
+    mix = mix + bg * .65 * (1 - .45 * np.clip(venv / .05, 0, 1))[:, None]
+fp_ = os.path.join(HERE, 'audio/foley.wav')  # theme foley (shared-music/foley.py), only lightly ducked
+if os.path.exists(fp_):
+    import soundfile as sf; fo, _ = sf.read(fp_, always_2d=True); fo = fo[:N]; fo = np.pad(fo, ((0, N - len(fo)), (0, 0)))
+    mix = mix + fo * (1 - .25 * np.clip(venv / .05, 0, 1))[:, None]
 mix = np.stack([limit(mix[:, c], .9) for c in range(2)], 1)
 os.makedirs(os.path.join(HERE, 'out'), exist_ok=True)
 with wave.open(os.path.join(HERE, 'out/mix.wav'), 'wb') as w:
