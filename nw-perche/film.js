@@ -36,7 +36,7 @@ const ARC = (a, b, u, h) => a.clone().lerp(b, u).add(V(0, Math.sin(Math.PI * u) 
 fetch('timeline.json').then(r => r.json()).then(TL => {
   const L = TL.lines, CH = chunks(L);
   const T = { c50: wt(L[0], /cinquanta/i), reg: wt(L[0], /registri/i), con: wt(L[1], /conviene/i), pub: wt(L[1], /pubblicità/i), mol: wt(L[1], /molto/i),
-    ami: wt(L[2], /amico/i), div: wt(L[2], /divide/i), te: wt(L[2], /te\b/i), inv: wt(L[2], /invitato/i), tc: wt(L[3], /codice/i), tt: wt(L[3], /transazione/i),
+    ami: wt(L[2], /amico/i), div: wt(L[2], /divide/i), te: wt(L[2], /te\b/i), inv: wt(L[2], /invitato/i), tc: wt(L[3], /codice/i), tt: wt(L[3], /acquisto/i),
     tu: wt(L[4], /tu:/i), ogn: wt(L[4], /ogni/i), cen: wt(L[4], /cento/i), reg5: wt(L[5], /regalo/i), bud: wt(L[5], /budget/i), tas: wt(L[5], /tasca/i), rev: wt(L[6], /buddy/i), cod: wt(L[7], /codice/i) };
   T.t50 = L[3].t1 - .2;
   const PH0 = L[0].t1 - .3; // big article phone leaves

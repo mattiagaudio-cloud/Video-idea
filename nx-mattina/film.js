@@ -53,7 +53,7 @@ const SHOT = { clock: [V(-.75, .72, -1.9), V(NX + .08, .56, -2.45), 46], bed: [V
 fetch('timeline.json').then(r => r.json()).then(TL => {
   const L = TL.lines, CH = chunks(L);
   const T = { sve: wt(L[0], /sveglio/i), pre: wt(L[0], /prendo/i), leg: wt(L[0], /leggo/i), ban: wt(L[0], /banca/i), c50: wt(L[0], /cinquanta/i), fre: wt(L[1], /fregatura/i), inv: wt(L[1], /invece/i), pro: wt(L[1], /provato/i),
-    tc: wt(L[2], /codice/i), tt: wt(L[2], /transazione/i), t50: wt(L[2], /cinquanta/i), gru: wt(L[3], /gruppo/i), ogn: wt(L[3], /ogni/i), me: wt(L[3], /me\./i),
+    tc: wt(L[2], /codice/i), tt: wt(L[2], /acquisto/i), t50: wt(L[2], /cinquanta/i), gru: wt(L[3], /gruppo/i), ogn: wt(L[3], /ogni/i), me: wt(L[3], /me\./i),
     pra: wt(L[4], /pranzo/i), c300: wt(L[4], /trecento/i), pig: wt(L[4], /pigiama/i), rev: wt(L[5], /buddy/i), cod: wt(L[6], /codice/i) };
   const PH0 = T.leg - .25, PH1 = L[0].t1 + .1;
   const SHOTS = [[0, 0, 'clock'], [T.sve - .2, .9, 'bed'], [L[2].t0 - .15, .5, 'ui'], [L[3].t0 - .15, .6, 'wide']];

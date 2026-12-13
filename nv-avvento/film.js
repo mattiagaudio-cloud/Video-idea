@@ -34,7 +34,7 @@ const ARC = (a, b, u, h) => a.clone().lerp(b, u).add(V(0, Math.sin(Math.PI * u) 
 fetch('timeline.json').then(r => r.json()).then(TL => {
   const L = TL.lines, CH = chunks(L);
   const T = { cal: wt(L[0], /calendario/i), pag: wt(L[0], /paga/i), cio: wt(L[1], /cioccolatini/i), cas: wt(L[1], /casella/i), ami: wt(L[1], /amico/i), c50: wt(L[1], /cinquanta/i), b: wt(L[1], /come/i),
-    tc: wt(L[2], /codice/i), tt: wt(L[2], /transazione/i), t50: wt(L[2], /cinquanta/i), mio: wt(L[3], /codice/i), lui: wt(L[3], /lui/i), me: wt(L[3], /me\./i),
+    tc: wt(L[2], /codice/i), tt: wt(L[2], /acquisto/i), t50: wt(L[2], /cinquanta/i), mio: wt(L[3], /codice/i), lui: wt(L[3], /lui/i), me: wt(L[3], /me\./i),
     dod: wt(L[4], /dodici/i), c600: wt(L[4], /seicento/i), man: wt(L[4], /mancano/i), gio: wt(L[4], /giorni/i), rev: wt(L[5], /buddy/i), cod: wt(L[6], /codice/i) };
   // door k opens at OPEN[k]
   const OPEN = DOORS.map((d, k) => k === 0 ? T.pag - .2 : k === 1 ? T.ami - .1 : k < 12 ? T.mio + (k - 2) * ((T.me - T.mio + .3) / 10) : 1e9);

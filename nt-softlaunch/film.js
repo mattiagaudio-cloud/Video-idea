@@ -25,7 +25,7 @@ const rose = new THREE.Group(); scene.add(rose); rose.position.set(.12, .52, TZ 
 // my "partner": a phone standing on the sofa
 const pT = canvasTex(256, 460), partner = new THREE.Group(); scene.add(partner); partner.position.set(.5, .58, -2.25); partner.rotation.x = -.25; partner.visible = false;
 mesh(new RoundedBoxGeometry(.26, .46, .03, 3, .03), M('#1d1a26', { roughness: .3, metalness: .3 }), V(0, .23, 0), partner); mesh(new THREE.PlaneGeometry(.23, .41), new THREE.MeshBasicMaterial({ map: pT.tx, color: '#e8e8e8' }), V(0, .23, .016), partner, false);
-function drawPartner() { const g = pT.g; rrect(g, 0, 0, 256, 460, 20, '#ffffff'); rrect(g, 0, 0, 256, 120, 20, '#ffd23a'); g.fillStyle = '#fff'; g.beginPath(); g.arc(60, 60, 30, 0, TAU); g.fill(); g.strokeStyle = OUT; g.lineWidth = 5; g.stroke(); T2(g, '€', 60, 62, 36, OUT); T2(g, 'Conto', 160, 46, 34, OUT); T2(g, 'online', 160, 82, 34, OUT);
+function drawPartner() { const g = pT.g; rrect(g, 0, 0, 256, 460, 20, '#ffffff'); rrect(g, 0, 0, 256, 120, 20, '#ffd23a'); g.fillStyle = '#fff'; g.beginPath(); g.arc(60, 60, 30, 0, TAU); g.fill(); g.strokeStyle = OUT; g.lineWidth = 5; g.stroke(); T2(g, '€', 60, 62, 36, OUT); T2(g, 'La mia', 160, 46, 34, OUT); T2(g, 'banca', 160, 82, 34, OUT);
   heart(g, 128, 240, 70, PINK); T2(g, '+50 €', 128, 380, 52, '#22b462'); pT.tx.needsUpdate = true; }
 function heart(g, x, y, s, c) { g.save(); g.translate(x, y); g.scale(s / 100, s / 100); g.fillStyle = c; g.beginPath(); g.moveTo(0, 35); g.bezierCurveTo(-110, -30, -50, -100, 0, -45); g.bezierCurveTo(50, -100, 110, -30, 0, 35); g.fill(); g.strokeStyle = OUT; g.lineWidth = 8; g.stroke(); g.restore(); }
 const COINS = [...Array(5)].map(() => { const c = new THREE.Mesh(new THREE.CylinderGeometry(.08, .08, .018, 32), EMAT); c.visible = false; scene.add(c); return c; });
@@ -35,7 +35,7 @@ const ARC = (a, b, u, h) => a.clone().lerp(b, u).add(V(0, Math.sin(Math.PI * u) 
 
 fetch('timeline.json').then(r => r.json()).then(TL => {
   const L = TL.lines, CH = chunks(L);
-  const T = { qua: wt(L[0], /qualcuno/i), chi: wt(L[1], /chi/i), app: wt(L[1], /appuntamento/i), c50: wt(L[1], /cinquanta/i), si: wt(L[2], /sì/i), con: wt(L[2], /conto/i), tc: wt(L[2], /codice/i), tt: wt(L[2], /transazione/i),
+  const T = { qua: wt(L[0], /qualcuno/i), chi: wt(L[1], /chi/i), app: wt(L[1], /appuntamento/i), c50: wt(L[1], /cinquanta/i), si: wt(L[2], /sì/i), con: wt(L[2], /conto/i), tc: wt(L[2], /codice/i), tt: wt(L[2], /acquisto/i),
     gel: wt(L[3], /geloso/i), cod3: wt(L[3], /codice/i), lui: wt(L[3], /lui/i), me: wt(L[3], /me\./i), die: wt(L[4], /dieci/i), c500: wt(L[4], /cinquecento/i), sta: wt(L[4], /stabile/i),
     hard: wt(L[5], /hard/i), rev: wt(L[5], /buddy/i), cod: wt(L[6], /codice/i) };
   T.t50 = Math.min(T.tt + 1.4, L[2].t1 - .3);
@@ -73,7 +73,7 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
     if (i <= 1) hearts(t, .3, 10);
     if (i === 0) tag('SOFT LAUNCH 🤍'.replace(' 🤍', ''), 540, 1640, A(t, .1, .3), PINK, 70);
     if (i === 1) { if (t < T.c50 - .2) { const s = SIL.g.position; neon('?', 640, 900, 230, '#ffffff', A(t, T.chi - .1, .3)); tag('CHI SARÀ?', 540, 1640, A(t, T.chi - .1, .3), OUT, 60); } else tag('1° APPUNTAMENTO: +50 €', 540, 1640, A(t, T.c50 - .1, .3), GREEN, 56); }
-    if (i === 2) { if (t < T.si) tag('1° APPUNTAMENTO: +50 €', 540, 1640, 1, GREEN, 56); else { neon('È UN CONTO ONLINE', 540, 470, 60, GREEN, A(t, T.si, .3)); codeCard(560, 345, .5, 1, t); if (t > T.t50) confetti(t, T.t50, 30); } }
+    if (i === 2) { if (t < T.si) tag('1° APPUNTAMENTO: +50 €', 540, 1640, 1, GREEN, 56); else { neon('È UNA BANCA', 540, 470, 60, GREEN, A(t, T.si, .3)); codeCard(560, 345, .5, 1, t); if (t > T.t50) confetti(t, T.t50, 30); } }
     if (i === 3) { codeCard(560, 345, .5, 1, t); if (t < T.lui - .1) tag('NON È GELOSO', 540, 1600, A(t, T.gel - .1, .3), PINK, 66); else { tag('+50 € A LORO', 540, 1560, A(t, T.lui + .3, .3), GREEN, 60); if (t > T.me - .1) tag('+50 € A ME', 540, 1680, A(t, T.me + .3, .3), GOLD, 66, OUT); } }
     if (i === 4) { status(t); if (t > T.sta - .1) { hearts(t, T.sta - .1, 14); confetti(t, T.sta, 40); } }
     if (i === 5) { if (t > T.rev - .1) { tag('BUDDY', 540, 1330, A(t, T.rev - .1, .3), OUT, 140, GOLD); confetti(t, T.rev, 50); } else neon('HARD LAUNCH', 540, 960, 120, PINK, A(t, T.hard - .1, .3)); }

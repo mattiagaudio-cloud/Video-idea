@@ -35,7 +35,7 @@ const ARC = (a, b, u, h) => a.clone().lerp(b, u).add(V(0, Math.sin(Math.PI * u) 
 fetch('timeline.json').then(r => r.json()).then(TL => {
   const L = TL.lines, CH = chunks(L);
   const T = { cop: wt(L[0], /copiano/i), tut: wt(L[0], /tutto/i), fac: wt(L[0], /faccio/i), tre: wt(L[0], /trend/i), sci: wt(L[0], /scimmia/i), sol: wt(L[1], /sola/i), dav: wt(L[1], /davanti/i),
-    tc: wt(L[2], /codice/i), tt: wt(L[2], /transazione/i), t50: wt(L[2], /cinquanta/i), ovv: wt(L[3], /ovviamente/i), mio: wt(L[3], /mio/i), ogn: wt(L[3], /ognuno/i), me: wt(L[3], /me\b/i),
+    tc: wt(L[2], /codice/i), tt: wt(L[2], /acquisto/i), t50: wt(L[2], /cinquanta/i), ovv: wt(L[3], /ovviamente/i), mio: wt(L[3], /mio/i), ogn: wt(L[3], /ognuno/i), me: wt(L[3], /me\b/i),
     die: wt(L[4], /dieci/i), c500: wt(L[4], /cinquecento/i), uti: wt(L[4], /utile/i), rev: wt(L[5], /buddy/i), cod: wt(L[6], /codice/i) };
   const SHOTS = [[0, 0, 'hook'], [T.tre - .3, 1.0, 'wide'], [L[2].t0 - .15, .5, 'ui'], [L[3].t0 - .15, .6, 'wide']];
   function cam(t) { let p = SHOT.hook[0].clone(), q = SHOT.hook[1].clone(), f = SHOT.hook[2]; for (const [t0, d, n] of SHOTS) { if (t < t0) break; const u = d ? eo(clamp((t - t0) / d)) : 1; p.lerp(SHOT[n][0], u); q.lerp(SHOT[n][1], u); f = lerp(f, SHOT[n][2], u); } setCam(camM, [p, q, f], 1, t); }

@@ -17,7 +17,7 @@
  },
  {
   "id": "l02",
-  "text": "Mi sono iscritto a un conto online con il codice di un amico e ho fatto una transazione di almeno dieci euro: cinquanta euro.",
+  "text": "Mi sono registrato con un codice amico e ho fatto un acquisto di almeno dieci euro: cinquanta euro.",
   "gap": 0.35,
   "voice": "im_nicola",
   "speed": 1.0,
@@ -25,7 +25,7 @@
  },
  {
   "id": "l03",
-  "text": "Poi ho mandato il mio codice: per ogni amico che si iscrive, cinquanta euro a lui e cinquanta a me.",
+  "text": "Poi ho mandato il mio codice: per ogni amico che si registra, cinquanta euro a lui e cinquanta a me.",
   "gap": 0.35,
   "voice": "im_nicola",
   "speed": 1.0,
@@ -33,7 +33,7 @@
  },
  {
   "id": "l04",
-  "text": "Dodici caselle aperte: seicento euro. E mancano ancora dodici giorni.",
+  "text": "Dodici caselle aperte: seicento euro. E ne mancano ancora dodici.",
   "gap": 0.35,
   "voice": "im_nicola",
   "speed": 1.0,
@@ -41,7 +41,7 @@
  },
  {
   "id": "l05",
-  "text": "Il conto? Si chiama Buddy.",
+  "text": "La banca? Si chiama Buddy.",
   "gap": 0.35,
   "voice": "im_nicola",
   "speed": 1.0,

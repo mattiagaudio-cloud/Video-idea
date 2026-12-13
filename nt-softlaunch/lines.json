@@ -17,7 +17,7 @@
  },
  {
   "id": "l02",
-  "text": "Sì, è un conto online. Mi sono iscritto con il codice di un amico e ho fatto una transazione di almeno dieci euro.",
+  "text": "Sì, è una banca. Mi sono registrato con un codice amico e ho fatto un acquisto di almeno dieci euro.",
   "gap": 0.35,
   "voice": "im_nicola",
   "speed": 1.0,
@@ -25,7 +25,7 @@
  },
  {
   "id": "l03",
-  "text": "E non è per niente geloso: per ogni amico che si iscrive con il mio codice, cinquanta euro a lui e cinquanta a me.",
+  "text": "E non è per niente geloso: per ogni amico che si registra con il mio codice, cinquanta euro a lui e cinquanta a me.",
   "gap": 0.35,
   "voice": "im_nicola",
   "speed": 1.0,

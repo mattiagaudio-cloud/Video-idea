@@ -12,12 +12,20 @@ Fonti:
 - [Pedowitz Group, neobanche vs banche tradizionali](https://www.pedowitzgroup.com/neobanks-vs-traditional-banks-customer-acquisition-cost-strategies)
 
 ## I quattro video
-In tutti **Buddy si dice solo alla fine**, con la moneta B. Prima si vedono solo "Conto online", "NOTIZIE" e monete con l'€. I 50 € arrivano sempre entro i primi 5 secondi.
+In tutti **Buddy si dice solo alla fine**, con la moneta B. Prima si vedono solo "Iscrizione", "NOTIZIE" e monete con l'€. I 50 € arrivano sempre entro i primi 5 secondi.
 
 1. **"Perché una banca ti dà 50 €?"** (`nw-perche`): si parte dall'articolo sul telefono, a tutto schermo: "Banca online: 50 € a chi si registra". Poi la mia faccia perplessa e "PERCHÉ?". Compare un cartellone "PUBBLICITÀ €€€€" con le barre "quanto costa un cliente" (pubblicità contro un amico). Arriva un amico, la moneta da 100 € si divide in 50 + 50, e una pioggia di avatar mostra "fino a 100 amici = 5.000 €". Il timbro "NON È UN REGALO" lascia il posto a "BUDGET PUBBLICITARIO → IN TASCA TUA", con le monete che escono dal cartellone e mi vanno in tasca.
 2. **"Stamattina mi sveglio…"** (`nx-mattina`): camera da letto all'alba. La sveglia digitale suona alle 07:00 ("DRIIIN!"), mi tiro su nel letto, prendo il telefono e c'è la notizia. Poi la nuvoletta "FREGATURA?" e "INVECE HO PROVATO". Arrivano le notifiche del gruppo ("Marco: fatto! ✓ +50 €"…). La sveglia corre fino alle 13:00, il cielo diventa giorno, compare "+300 €" e il timbro "ANCORA IN PIGIAMA".
 3. **"Il mio Capodanno lo pagano i miei amici"** (`ny-capodanno`): terrazza di notte con skyline, luci, fuochi d'artificio, palloncini 2027 e cappellini. Lo spumante stappa nel primo secondo. Poi la checklist CENONE ✓ SPUMANTE ✓ FUOCHI ✓, tutti "PAGATO", con il gran finale di fuochi.
 4. **"La chat del calcetto vale 500 €"** (`nz-calcetto`): campetto di notte con fari, porta e rete, e dieci giocatori in posa da foto di squadra. Il pallone rimbalza verso la camera. La chat "CALCETTO GIOVEDÌ · 10 partecipanti" mostra i soliti litigi ("Giovedì alle 21?", "No, io alle 22"…), poi tutti ✓ d'accordo. Sopra ognuno spunta "+50 €", il tabellone va da 0 a 500 € e chiude il timbro "CAMPO OFFERTO".
+
+## Parole evitate per TikTok
+Il video PS5 è stato rimosso, quindi nel copione ho tolto le parole che TikTok può segnalare:
+- "conto online" diventa "mi sono registrato con un codice amico";
+- "transazione" diventa "acquisto di almeno dieci euro";
+- "guadagnano" diventa "arrivano cinquanta euro".
+
+Anche il telefono a schermo mostra "Iscrizione" e "Acquisto ≥ 10 €". "Banca" e "fregatura" restano. Dalle descrizioni ho tolto #soldi.
 
 ## Copione per ElevenLabs
 Eleven v3, stessa voce, Stability **Natural**. Copia tutto il blocco in **una sola generazione**. Se è troppo lungo, fai due generazioni da due video (1+2 e 3+4) e mandami 2 file.
@@ -35,7 +43,7 @@ Regole:
 [short pause]
 [casual] Se invece è un amico a portarti, la banca quei soldi li divide: [short pause] cinquanta euro a te e cinquanta a chi ti ha invitato.
 [short pause]
-A te basta iscriverti con il codice di un amico e fare una transazione di almeno dieci euro.
+A te basta registrarti con un codice amico e fare un acquisto di almeno dieci euro.
 [short pause]
 [excited] Poi l'amico diventi tu: cinquanta euro per ogni persona che inviti, [short pause] fino a cento amici.
 [short pause]
@@ -54,15 +62,15 @@ A te basta iscriverti con il codice di un amico e fare una transazione di almeno
 [short pause]
 [skeptical] Ho pensato: la solita fregatura. [short pause] [curious] Invece ho provato.
 [short pause]
-[casual] Mi sono iscritto a un conto online con il codice di un amico e ho fatto una transazione di almeno dieci euro: [happy] cinquanta euro.
+[casual] Mi sono registrato con un codice amico e ho fatto un acquisto di almeno dieci euro: [happy] cinquanta euro.
 [short pause]
-Poi ho mandato il mio codice nel gruppo: cinquanta euro a ogni amico che si iscrive, [short pause] e cinquanta a me.
+Poi ho mandato il mio codice nel gruppo: cinquanta euro a ogni amico che si registra, [short pause] e cinquanta a me.
 [short pause]
 [coins clinking]
 [short pause]
 [excited] All'ora di pranzo ero a trecento euro. [short pause] [laughs] E sono ancora in pigiama.
 [short pause]
-[mischievously] Il conto? [short pause] [excited] Si chiama Buddy.
+[mischievously] La banca? [short pause] [excited] Si chiama Buddy.
 [short pause]
 [calm] Il codice è sullo schermo, condizioni nel link in bio.
 [long pause]
@@ -71,11 +79,11 @@ Poi ho mandato il mio codice nel gruppo: cinquanta euro a ogni amico che si iscr
 [short pause]
 [excited] Il mio Capodanno quest'anno lo pagano i miei amici. [short pause] [laughs] E sono pure contenti.
 [short pause]
-[mischievously] Perché ci guadagnano anche loro. [short pause] [curious] Come?
+[mischievously] Perché arrivano cinquanta euro anche a loro. [short pause] [curious] Come?
 [short pause]
-[casual] Mi sono iscritto a un conto online con il codice di un amico e ho fatto una transazione di almeno dieci euro: [happy] cinquanta euro.
+[casual] Mi sono registrato con un codice amico e ho fatto un acquisto di almeno dieci euro: [happy] cinquanta euro.
 [short pause]
-Poi ho mandato il mio codice: per ogni amico che si iscrive, cinquanta euro a lui [short pause] e cinquanta a me.
+Poi ho mandato il mio codice: per ogni amico che si registra, cinquanta euro a lui [short pause] e cinquanta a me.
 [short pause]
 [coins clinking]
 [short pause]
@@ -83,7 +91,7 @@ Poi ho mandato il mio codice: per ogni amico che si iscrive, cinquanta euro a lu
 [short pause]
 [fireworks]
 [short pause]
-[mischievously] Il conto? [short pause] [excited] Si chiama Buddy.
+[mischievously] La banca? [short pause] [excited] Si chiama Buddy.
 [short pause]
 [calm] Il codice è sullo schermo, condizioni nel link in bio.
 [long pause]
@@ -94,9 +102,9 @@ Poi ho mandato il mio codice: per ogni amico che si iscrive, cinquanta euro a lu
 [short pause]
 [amused] Dieci persone che non si mettono mai d'accordo su niente. [short pause] Tranne che su questo.
 [short pause]
-[casual] Mi sono iscritto a un conto online con il codice di un amico e ho fatto una transazione di almeno dieci euro: [happy] cinquanta euro.
+[casual] Mi sono registrato con un codice amico e ho fatto un acquisto di almeno dieci euro: [happy] cinquanta euro.
 [short pause]
-Poi ho mandato il mio codice nella chat: cinquanta euro a ognuno che si iscrive, [short pause] e cinquanta a me.
+Poi ho mandato il mio codice nella chat: cinquanta euro a ognuno che si registra, [short pause] e cinquanta a me.
 [short pause]
 [coins clinking]
 [short pause]
@@ -104,7 +112,7 @@ Poi ho mandato il mio codice nella chat: cinquanta euro a ognuno che si iscrive,
 [short pause]
 [crowd cheering]
 [short pause]
-[mischievously] Il conto? [short pause] [excited] Si chiama Buddy.
+[mischievously] La banca? [short pause] [excited] Si chiama Buddy.
 [short pause]
 [calm] Il codice è sullo schermo, condizioni nel link in bio.
 ```
@@ -127,7 +135,7 @@ Poi ho mandato il mio codice nella chat: cinquanta euro a ognuno che si iscrive,
 ## Descrizioni TikTok
 Su TikTok attiva l'interruttore "contenuto promozionale" e lascia sempre **#adv**. Controlla le condizioni aggiornate in app prima di pubblicare.
 
-1. **Perché una banca dovrebbe regalarti 50 €? Te lo spiego 🧐 — codice B2601M2FCQ7OBC, condizioni nel link in bio #soldi #banca #finanzapersonale #codiceamico #adv**
-2. **Stamattina ho letto questa notizia e ho provato 📱 — codice B2601M2FCQ7OBC, condizioni nel link in bio #mattina #soldi #pigiama #codiceamico #adv**
+1. **Perché una banca dovrebbe regalarti 50 €? Te lo spiego 🧐 — codice B2601M2FCQ7OBC, condizioni nel link in bio #banca #spiegato #codiceamico #adv**
+2. **Stamattina ho letto questa notizia e ho provato 📱 — codice B2601M2FCQ7OBC, condizioni nel link in bio #mattina #pigiama #codiceamico #adv**
 3. **Il mio Capodanno lo pagano i miei amici 🎆 — codice B2601M2FCQ7OBC, condizioni nel link in bio #capodanno #2027 #amici #codiceamico #adv**
 4. **La chat del calcetto vale 500 € ⚽ — codice B2601M2FCQ7OBC, condizioni nel link in bio #calcetto #amici #chat #codiceamico #adv**

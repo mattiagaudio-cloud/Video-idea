@@ -64,8 +64,8 @@ const ARC = (a, b, u, h) => a.clone().lerp(b, u).add(V(0, Math.sin(Math.PI * u) 
 
 fetch('timeline.json').then(r => r.json()).then(TL => {
   const L = TL.lines, CH = chunks(L);
-  const T = { cap: wt(L[0], /capodanno/i), pag: wt(L[0], /pagano/i), ami: wt(L[0], /amici/i), con: wt(L[0], /contenti/i), gua: wt(L[1], /guadagnano/i), b: wt(L[1], /come/i),
-    tc: wt(L[2], /codice/i), tt: wt(L[2], /transazione/i), t50: wt(L[2], /cinquanta/i), cod3: wt(L[3], /codice/i), lui: wt(L[3], /lui/i), me: wt(L[3], /me\./i),
+  const T = { cap: wt(L[0], /capodanno/i), pag: wt(L[0], /pagano/i), ami: wt(L[0], /amici/i), con: wt(L[0], /contenti/i), gua: wt(L[1], /arrivano/i), b: wt(L[1], /come/i),
+    tc: wt(L[2], /codice/i), tt: wt(L[2], /acquisto/i), t50: wt(L[2], /cinquanta/i), cod3: wt(L[3], /codice/i), lui: wt(L[3], /lui/i), me: wt(L[3], /me\./i),
     ott: wt(L[4], /otto/i), c400: wt(L[4], /quattrocento/i), cen: wt(L[4], /cenone/i), spu: wt(L[4], /spumante/i), fuo: wt(L[4], /fuochi/i), pagt: wt(L[4], /pagati/i), rev: wt(L[5], /buddy/i), cod: wt(L[6], /codice/i) };
   const SHOTS = [[0, 0, 'hook'], [T.pag - .2, 1.3, 'wide'], [L[2].t0 - .15, .5, 'ui'], [L[3].t0 - .15, .6, 'wide']];
   function cam(t) { let p = SHOT.hook[0].clone(), q = SHOT.hook[1].clone(), f = SHOT.hook[2]; for (const [t0, d, n] of SHOTS) { if (t < t0) break; const u = d ? eo(clamp((t - t0) / d)) : 1; p.lerp(SHOT[n][0], u); q.lerp(SHOT[n][1], u); f = lerp(f, SHOT[n][2], u); } setCam(camM, [p, q, f], 1, t); }
