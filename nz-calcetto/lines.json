@@ -1,0 +1,58 @@
+[
+ {
+  "id": "l00",
+  "text": "Ho fatto i conti: la chat del calcetto vale cinquecento euro.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Dieci persone che non si mettono mai d'accordo su niente. Tranne che su questo.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Mi sono iscritto a un conto online con il codice di un amico e ho fatto una transazione di almeno dieci euro: cinquanta euro.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Poi ho mandato il mio codice nella chat: cinquanta euro a ognuno che si iscrive, e cinquanta a me.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Dieci iscritti: cinquecento euro. Stavolta il campo lo offro io.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Il conto? Si chiama Buddy.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Il codice è sullo schermo, condizioni nel link in bio.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ }
+]

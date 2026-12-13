@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l00",
+  "text": "Perché una banca dovrebbe darti cinquanta euro solo perché ti registri?",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Perché le conviene. Trovare un cliente con la pubblicità le costa molto di più.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Se invece è un amico a portarti, la banca quei soldi li divide: cinquanta euro a te e cinquanta a chi ti ha invitato.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "A te basta iscriverti con il codice di un amico e fare una transazione di almeno dieci euro.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Poi l'amico diventi tu: cinquanta euro per ogni persona che inviti, fino a cento amici.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Non è un regalo: è il loro budget pubblicitario. Solo che finisce in tasca tua.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "La banca? Si chiama Buddy.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l07",
+  "text": "Il codice è sullo schermo, condizioni nel link in bio.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ }
+]
