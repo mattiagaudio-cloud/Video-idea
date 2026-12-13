@@ -1,28 +1,28 @@
 1
-00:00:00,350 --> 00:00:04,907
+00:00:00,632 --> 00:00:05,342
 Il mio Capodanno quest'anno lo pagano i miei amici. E sono pure contenti.
 
 2
-00:00:05,157 --> 00:00:07,261
-Perché ci guadagnano anche loro. Come?
+00:00:05,613 --> 00:00:08,463
+Perché arrivano cinquanta euro anche a loro. Come?
 
 3
-00:00:07,611 --> 00:00:15,404
-Mi sono iscritto a un conto online con il codice di un amico e ho fatto una transazione di almeno dieci euro: cinquanta euro.
+00:00:08,837 --> 00:00:14,239
+Mi sono registrato con un codice amico e ho fatto un acquisto di almeno dieci euro: cinquanta euro.
 
 4
-00:00:15,754 --> 00:00:21,702
-Poi ho mandato il mio codice: per ogni amico che si iscrive, cinquanta euro a lui e cinquanta a me.
+00:00:14,613 --> 00:00:20,482
+Poi ho mandato il mio codice: per ogni amico che si registra, cinquanta euro a lui e cinquanta a me.
 
 5
-00:00:22,052 --> 00:00:26,008
+00:00:21,625 --> 00:00:25,868
 Otto amici: quattrocento euro. Cenone, spumante e fuochi: pagati.
 
 6
-00:00:26,358 --> 00:00:28,176
-Il conto? Si chiama Buddy.
+00:00:27,650 --> 00:00:29,890
+La banca? Si chiama Buddy.
 
 7
-00:00:28,526 --> 00:00:31,741
+00:00:30,270 --> 00:00:33,466
 Il codice è sullo schermo, condizioni nel link in bio.
 

@@ -1,28 +1,28 @@
 1
-00:00:00,350 --> 00:00:06,305
+00:00:01,062 --> 00:00:07,604
 Stamattina mi sveglio, prendo il telefono e leggo: banca che ti dà cinquanta euro se ti registri.
 
 2
-00:00:06,555 --> 00:00:09,956
+00:00:07,984 --> 00:00:11,803
 Ho pensato: la solita fregatura. Invece ho provato.
 
 3
-00:00:10,306 --> 00:00:18,098
-Mi sono iscritto a un conto online con il codice di un amico e ho fatto una transazione di almeno dieci euro: cinquanta euro.
+00:00:12,149 --> 00:00:17,560
+Mi sono registrato con un codice amico e ho fatto un acquisto di almeno dieci euro: cinquanta euro.
 
 4
-00:00:18,448 --> 00:00:24,575
-Poi ho mandato il mio codice nel gruppo: cinquanta euro a ogni amico che si iscrive, e cinquanta a me.
+00:00:17,924 --> 00:00:23,831
+Poi ho mandato il mio codice nel gruppo: cinquanta euro a ogni amico che si registra, e cinquanta a me.
 
 5
-00:00:24,925 --> 00:00:28,823
+00:00:25,040 --> 00:00:29,292
 All'ora di pranzo ero a trecento euro. E sono ancora in pigiama.
 
 6
-00:00:29,173 --> 00:00:30,992
-Il conto? Si chiama Buddy.
+00:00:29,672 --> 00:00:31,653
+La banca? Si chiama Buddy.
 
 7
-00:00:31,342 --> 00:00:34,556
+00:00:32,018 --> 00:00:35,186
 Il codice è sullo schermo, condizioni nel link in bio.
 
