@@ -117,7 +117,7 @@ nL = len(L); rev = wt(nL - 2, r'buddy'); cod = L[nL - 1]['t0']
 q(rev - 1.4, riser(1.4), .35); q(rev, impact(), .55)
 q(cod + .15, typing(10, .07), .3, .2); q(L[-1]['t1'] - .2, notif(), .3)
 # the phone steps (sign-up line): tap on code, card tap on purchase, ka-ching on the 50
-sign = 3 if THEME == 'perche' else 2
+sign = 3 if THEME == 'perche' else 1 if THEME == 'natale3d' else 2
 q(wt(sign, r'codice') - .05, tap(), .45, .1); q(wt(sign, r'codice') + .15, typing(6, .06), .25, .1)
 q(wt(sign, r'acquisto'), mixl(tap(), at(bloop(), .12)), .45, -.1)
 t50 = L[sign]['t1'] - .2 if THEME == 'perche' else wt(sign, r'cinquanta')
@@ -174,6 +174,34 @@ if THEME == 'mezzanotte':
     q(wt(4, r'una') - .3, ticks(1.0, 16), .3); q(wt(4, r'trecento'), kaching(), .45)
     for k in range(6): q(wt(4, r'presi') - .5 + k * .16, mixl(pop(), at(S.note('kalimba', 72 + [0, 4, 7, 12, 16, 19][k], .3, .7), .01)), .3, (k - 2.5) * .15)
     q(wt(4, r'babbo') - .5, swipe(.4), .3); q(wt(4, r'babbo') - .1, stamp(), .45); q(wt(4, r'babbo'), cheer(1.8), .2)
+
+def bigbell():       # tower bell: inharmonic partials, long tail
+    d = 3.0; tt = t_(d); f = 196
+    return norm(sum(a * np.sin(2 * np.pi * f * m * tt) * env_exp(d, tau) for m, a, tau in [(1, 1, 1.4), (2.0, .6, .9), (2.4, .45, .7), (3.0, .3, .5), (4.2, .2, .3), (5.4, .12, .2)]) + lp(noise(d), 800) * env_exp(d, .02) * .3)
+def sparkle(n=10):
+    y = np.zeros(int((n * .05 + .6) * SR))
+    for k in range(n): c = S.note('kalimba', 84 + [0, 4, 7, 11, 12, 16, 19, 23, 24, 28][k % 10], .25, .6); s_ = int(k * .05 * SR); y[s_:s_ + len(c)] += c[:len(y) - s_]
+    return norm(mixl(y, hp(noise(len(y) / SR), 6000) * np.exp(-np.arange(len(y)) / SR / .3) * .15))
+def zing(): return norm(sine(400, 2400, .55) * np.sin(np.pi * t_(.55) / .55) ** .5 * .7 + bp(noise(.55), 2000, 8000) * np.sin(np.pi * t_(.55) / .55) * .3)
+def jingle(d=1.2):
+    y = np.zeros(int(d * SR))
+    for k in range(int(d * 30)): c = sine(R.uniform(5000, 8000), R.uniform(5000, 8000), .08, .02) + hp(noise(.08), 6000) * env_exp(.08, .01) * .4; s_ = int(R.uniform(0, d - .1) * SR); y[s_:s_ + len(c)] += c * (.5 + .5 * np.sin(np.pi * s_ / len(y)))
+    return norm(y)
+if THEME == 'natale3d':
+    strike = wt(0, r'mezzanotte') + .15; cut1 = wt(0, r'^io') + .25; cut2 = L[2]['t0'] - .1; cut3 = wt(3, r'due') - .15
+    q(0, lp(noise(2.0), 900) * np.sin(np.pi * t_(2.0) / 2.0), .12); q(strike, bigbell(), .55); q(strike, thump(1, 50), .4); q(strike + 1.3, bigbell(), .25, .3)
+    q(wt(0, r'dicembre') + .05, whoosh(.6), .35); q(cut1 - .2, swipe(.3), .3); q(cut1, thump(.7, 90), .3)
+    q(wt(0, r'regali') - .2, wahwah(), .25)
+    q(wt(1, r'amico') - .1, sparkle(10), .4, -.3); q(wt(1, r'amico'), whoosh(.9), .25, -.2); q(wt(1, r'registro') - .3, tap(), .4)
+    q(wt(1, r'cinquanta') - .45, riser(.45), .3)
+    q(cut2 - .3, riser(.35), .3); q(cut2, whoosh(.5), .35)
+    for k in range(5):
+        t0 = wt(2, r'quartiere') + .3 + k * .45; q(t0, zing(), .28, (k - 2) * .3); q(t0 + .6, notif(), .3, (k - 2) * .3)
+        q(wt(2, r'ognuno') + k * .3 + .9, coin1(R.uniform(.9, 1.2)), .35, (k - 2) * .2)
+    q(wt(2, r'me\.'), coins(6, .4), .4)
+    q(cut3 - .2, swipe(.3), .3); q(cut3, jingle(1.4), .25, .3)
+    for k in range(9): q(wt(3, r'trecento') - .3 + k * .14 + .4, thump(.6, 120 + k * 8), .3, (k - 4) * .1)
+    q(wt(3, r'babbo') - .5, swipe(.4), .3); q(wt(3, r'babbo') - .1, jingle(1.6), .3, -.3); q(wt(3, r'scansati') - .2, stamp(), .45); q(wt(3, r'scansati'), cheer(1.8), .2)
 
 for i, (t, x, g, pan) in enumerate(cues): add(out, np.asarray(x, float), max(0, t), g, pan)
 out[:, :] = np.clip(out, -1, 1)
