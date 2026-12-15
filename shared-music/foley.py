@@ -203,6 +203,39 @@ if THEME == 'natale3d':
     for k in range(9): q(wt(3, r'trecento') - .3 + k * .14 + .4, thump(.6, 120 + k * 8), .3, (k - 4) * .1)
     q(wt(3, r'babbo') - .5, swipe(.4), .3); q(wt(3, r'babbo') - .1, jingle(1.6), .3, -.3); q(wt(3, r'scansati') - .2, stamp(), .45); q(wt(3, r'scansati'), cheer(1.8), .2)
 
+def clank(): return norm(mixl(*[at(sine(f, f * .98, .5, .12) * .5 + hp(noise(.5), 3000) * env_exp(.5, .02) * .6, k * .05) for k, f in enumerate([1900, 2600, 1500])]))
+def shatter(): return norm(mixl(hp(noise(.9), 2500) * env_exp(.9, .15), *[at(sine(f, f, .4, .08) * .3, R.uniform(0, .3)) for f in R.uniform(2500, 6000, 10)]))
+def siren2(n=3): return norm(cat(*[cat(sine(880, 880, .14, .2), np.zeros(int(.1 * SR)), sine(660, 660, .14, .2), np.zeros(int(.1 * SR))) for _ in range(n)]))
+def subdrop(): d = 1.6; tt = t_(d); return norm(np.sin(2 * np.pi * np.cumsum(np.linspace(120, 35, len(tt))) / SR) * env_exp(d, .6))
+def tornado(d=1.8):
+    y = bp(noise(d), 300, 3000) * np.sin(np.pi * t_(d) / d) ** .7 * (1 + .5 * np.sin(2 * np.pi * 7 * t_(d))); return norm(mixl(y * .6, coins(18, d - .3) * .7))
+if THEME == 'iphone':
+    cut1 = L[1]['t0'] - .12
+    q(wt(0, r'persone') - .1, subdrop(), .5); q(wt(0, r'persone'), kaching(), .25, .3)
+    q(wt(0, r'indebitano'), mixl(whoosh(1.0), page() * .6), .4); q(wt(0, r'indebitano') + .4, page(), .3, -.3)
+    q(wt(0, r'iphone') + .2, whoosh(.3), .3); q(wt(0, r'iphone') + .45, mixl(thump(1, 45), clank()), .55); q(wt(0, r'iphone') + .5, siren2(3), .22)
+    q(cut1 - .25, riser(.3), .3); q(cut1, sparkle(10), .4); q(wt(1, r'intelligenti'), S.note('glass', 'C6', 1.0, .7), .3)
+    q(wt(1, r'buddy') - .35, sparkle(8), .35, .3); q(wt(1, r'buddy'), coin1(.9), .45)
+    q(L[3]['t0'] - .1, whoosh(.6), .35)
+    for k in range(0, 20, 2): q(wt(3, r'girano') + .1 + k * .06, pop(), .2, (k - 10) * .05)
+    for k in range(0, 20, 2): q(wt(3, r'ogni') + k * .07 + .7, coin1(R.uniform(.9, 1.3)), .3, (k - 10) * .06)
+    q(wt(3, r'cento') - .3, tick_up(8, .06), .35); q(wt(3, r'cento') - .3, zing(), .3)
+    q(L[4]['t0'] - .2, tornado(1.9), .5); q(wt(4, r'mille'), kaching(), .5)
+    q(wt(4, r'telefono') - .2, sparkle(10), .35); q(wt(4, r'senza'), mixl(shatter(), clank()), .5); q(wt(4, r'rate'), stamp(), .5); q(wt(4, r'rate') + .1, cheer(1.8), .25)
+
+if THEME == 'settimana':
+    for k in range(4): q(.15 + k * .17, page(), .35, -.4)
+    q(wt(0, r'settimana'), mixl(thump(1, 50), subdrop()), .45); q(wt(0, r'settimana') + .05, S.note('glass', 'G5', .8, .6), .25)
+    q(wt(0, r'regali'), wahwah(), .4); q(wt(0, r'regali') + .1, jingle(), .15)
+    q(wt(1, r'tranquillo') - .1, sparkle(10), .4); q(wt(1, r'buddy'), coin1(.9), .4)
+    q(wt(2, r'arrivano') - .2, whoosh(.5), .35); q(wt(2, r'cinquanta'), mixl(clank(), coin1(1.1)), .45); q(wt(2, r'cinquanta') + .35, mixl(pop(), sparkle(6)), .35)
+    q(wt(3, r'mandi'), whoosh(.6), .3)
+    for k in range(6): q(wt(3, r'amici') + k * .22, pop(), .3, (k - 2.5) * .25)
+    for k in range(6): q(wt(3, r'ognuno') + k * .2, coin1(R.uniform(.95, 1.3)), .3, (k - 2.5) * .25)
+    q(L[4]['t0'] - .1, mixl(rustle(), jingle()), .35); q(L[4]['t0'], tornado(1.4), .35)
+    q(wt(4, r'trecentocinquanta'), kaching(), .5); q(wt(4, r'fatti'), stamp(), .5); q(wt(4, r'fatti') + .1, cheer(1.6), .22)
+    q(wt(4, r'sette'), S.note('glass', 'D6', 1.0, .7), .3)
+
 for i, (t, x, g, pan) in enumerate(cues): add(out, np.asarray(x, float), max(0, t), g, pan)
 out[:, :] = np.clip(out, -1, 1)
 sf.write(os.path.join(HERE, 'audio/foley.wav'), out.astype(np.float32), SR)

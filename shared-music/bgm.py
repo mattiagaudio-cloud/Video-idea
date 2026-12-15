@@ -19,6 +19,7 @@ T_REV = L[-2]['t0'] - .15                              # breath before "La banca
 w = L[-2].get('words') or []
 T_HIT = next((x['t0'] for x in w if 'Buddy' in x.get('w', x.get('text', ''))), L[-2]['t1'] - .45)
 T_BACK = L[-2]['t1'] + .1
+if not any('Buddy' in x.get('w', '') for x in w): T_HIT = L[-2]['t1'] - .4; T_REV = T_HIT - .55; T_BACK = T_HIT   # no reveal line: short breath + hit on the payoff
 
 THEMES = {
   # bpm, chords (root midi + quality per bar), lead instrument, chord instrument, bass, drum feel
@@ -26,6 +27,8 @@ THEMES = {
   'mattina':   dict(bpm=100, key=[(55, 'M'), (52, 'm'), (48, 'M'), (50, 'M')], chord='ukulele', lead='kalimba', bass='electric_bass', feel='light'),
   'capodanno': dict(bpm=120, key=[(57, 'm'), (53, 'M'), (48, 'M'), (55, 'M')], chord='piano', lead='piano', bass='electric_bass', feel='house'),
   'mezzanotte': dict(bpm=104, key=[(48, 'M'), (57, 'm'), (53, 'M'), (55, 'M')], chord='piano', lead='kalimba', bass='electric_bass', feel='light'),
+  'iphone':    dict(bpm=122, key=[(50, 'm'), (46, 'M'), (53, 'M'), (48, 'M')], chord='piano', lead='piano', bass='electric_bass', feel='house'),
+  'settimana': dict(bpm=106, key=[(55, 'M'), (52, 'm'), (48, 'M'), (50, 'M')], chord='piano', lead='kalimba', bass='electric_bass', feel='light'),
   'calcetto':  dict(bpm=110, key=[(52, 'm'), (48, 'M'), (55, 'M'), (50, 'M')], chord='electric_guitar', lead='piano', bass='electric_bass', feel='rock'),
 }
 C = THEMES['mezzanotte' if THEME == 'natale3d' else THEME]; BEAT = 60 / C['bpm']; BAR = 4 * BEAT
@@ -104,7 +107,7 @@ if THEME == 'capodanno':                                         # party next do
     c = lp(crowd(N / SR, 200, 1800), 1400); amb[:, 0] += c * .035; amb[:, 1] += np.roll(c, 3000) * .035
     for t in np.arange(1.5, DUR - 1, 2.3):
         for k in range(R.integers(4, 9)): add(amb, hp(noise(.02), 2000) * np.exp(-np.arange(int(.02 * SR)) / 200), t + R.uniform(0, .5), .05, pan=R.uniform(-.8, .8))
-if THEME in ('mezzanotte', 'natale3d'):                                       # sleigh-bell jingles on the groove + soft winter wind
+if THEME in ('mezzanotte', 'natale3d', 'settimana'):                                       # sleigh-bell jingles on the groove + soft winter wind
     def jingle():
         d = .18; y = np.zeros(int(d * SR))
         for k in range(6): c = np.sin(2 * np.pi * R.uniform(5200, 7800) * t_(.08)) * env_exp(.08, .02) + hp(noise(.08), 6000) * env_exp(.08, .01) * .5; s_ = int(R.uniform(0, .05) * SR); y[s_:s_ + len(c)] += c[:len(y) - s_]

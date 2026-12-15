@@ -1,0 +1,8 @@
+[
+ {"id": "l00", "text": "Le persone si indebitano per un iPhone nuovo.", "gap": 0, "voice": "im_nicola", "speed": 1.0, "lang": "it"},
+ {"id": "l01", "text": "Le persone intelligenti, invece, aprono un conto Buddy.", "gap": 0.3, "voice": "im_nicola", "speed": 1.0, "lang": "it"},
+ {"id": "l02", "text": "Si registrano con un codice amico, fanno un acquisto di almeno dieci euro e ricevono cinquanta euro.", "gap": 0.3, "voice": "im_nicola", "speed": 1.0, "lang": "it"},
+ {"id": "l03", "text": "Poi girano il loro codice: cinquanta euro per ogni amico che si registra, fino a cento amici.", "gap": 0.35, "voice": "im_nicola", "speed": 1.0, "lang": "it"},
+ {"id": "l04", "text": "Venti amici: mille euro. E il telefono nuovo se lo pagano senza rate.", "gap": 0.35, "voice": "im_nicola", "speed": 1.0, "lang": "it"},
+ {"id": "l05", "text": "Il codice è sullo schermo, condizioni nel link in bio.", "gap": 0.35, "voice": "im_nicola", "speed": 1.0, "lang": "it"}
+]
