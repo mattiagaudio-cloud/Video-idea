@@ -78,7 +78,7 @@ scene.add(new THREE.HemisphereLight('#c8c0ff', '#3a2a24', .4)); const fill = new
 // the guy
 const ME = human({ skin: '#e8b896', hair: '#3a2416', top: '#b8303a', pants: '#3a4a68', shoes: '#e8e4dc', sole: '#ffffff' }); scene.add(ME.root);
 const ph = phoneProp('#2b3a55', '#ffe3a0'); ME.handR.add(ph); ph.position.set(0, -.03, .02);
-const hatG = new THREE.Group(); hatG.position.y = .3; hatG.scale.setScalar(1.35); ME.head.add(hatG); const hat = new THREE.Group(); hatG.add(hat); hat.visible = false;
+const hatG = new THREE.Group(); hatG.position.y = .2; hatG.scale.setScalar(1.9); ME.head.add(hatG); const hat = new THREE.Group(); hatG.add(hat); hat.visible = false;
 mesh(new THREE.ConeGeometry(.11, .24, 24), M('#c81e2e', { roughness: .85 }), V(0, .19, -.02), hat).rotation.x = -.4; mesh(new THREE.TorusGeometry(.1, .028, 12, 32), M('#ffffff', { roughness: 1 }), V(0, .1, 0), hat).rotation.x = Math.PI / 2;
 mesh(new THREE.SphereGeometry(.035, 14, 12), M('#ffffff', { roughness: 1 }), V(0, .28, -.1), hat);
 const FLY = new THREE.InstancedMesh(new THREE.CylinderGeometry(.06, .06, .012, 24), EMAT, 12); FLY.frustumCulled = false; scene.add(FLY);
