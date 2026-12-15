@@ -1,8 +1,50 @@
 [
- {"id": "l00", "text": "Manca una settimana a Natale e tu non hai ancora fatto i regali?", "gap": 0, "voice": "im_nicola", "speed": 1.0, "lang": "it"},
- {"id": "l01", "text": "Tranquillo. Apri un conto Buddy di UniCredit e inserisci un codice amico.", "gap": 0.25, "voice": "im_nicola", "speed": 1.0, "lang": "it"},
- {"id": "l02", "text": "Fai un acquisto di almeno dieci euro: ti arrivano cinquanta euro.", "gap": 0.3, "voice": "im_nicola", "speed": 1.0, "lang": "it"},
- {"id": "l03", "text": "Poi mandi il tuo codice agli amici: cinquanta euro per ognuno che si registra.", "gap": 0.35, "voice": "im_nicola", "speed": 1.0, "lang": "it"},
- {"id": "l04", "text": "Sei amici: trecentocinquanta euro. Regali fatti, e mancano ancora sette giorni.", "gap": 0.35, "voice": "im_nicola", "speed": 1.0, "lang": "it"},
- {"id": "l05", "text": "Il codice è sullo schermo, condizioni nel link in bio.", "gap": 0.35, "voice": "im_nicola", "speed": 1.0, "lang": "it"}
+ {
+  "id": "l00",
+  "text": "Manca una settimana a Natale e tu non hai ancora fatto i regali?",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Il conto è vuoto... ma se apri un conto Buddy di UniCredit e inserisci un codice amico,",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "e fai un acquisto di almeno dieci euro, ti arrivano cinquanta euro.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Poi mandi il tuo codice agli amici: cinquanta euro per ognuno che si registra.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Sei amici: trecentocinquanta euro. Regali fatti, e mancano ancora sette giorni.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Il codice è sullo schermo, condizioni nel link in bio.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ }
 ]

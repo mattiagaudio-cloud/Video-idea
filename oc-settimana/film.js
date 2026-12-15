@@ -78,7 +78,7 @@ scene.add(new THREE.HemisphereLight('#c8c0ff', '#3a2a24', .4)); const fill = new
 // the guy
 const ME = human({ skin: '#e8b896', hair: '#3a2416', top: '#b8303a', pants: '#3a4a68', shoes: '#e8e4dc', sole: '#ffffff' }); scene.add(ME.root);
 const ph = phoneProp('#2b3a55', '#ffe3a0'); ME.handR.add(ph); ph.position.set(0, -.03, .02);
-const hat = new THREE.Group(); ME.head.add(hat); hat.visible = false;
+const hatG = new THREE.Group(); hatG.position.y = .3; hatG.scale.setScalar(1.35); ME.head.add(hatG); const hat = new THREE.Group(); hatG.add(hat); hat.visible = false;
 mesh(new THREE.ConeGeometry(.11, .24, 24), M('#c81e2e', { roughness: .85 }), V(0, .19, -.02), hat).rotation.x = -.4; mesh(new THREE.TorusGeometry(.1, .028, 12, 32), M('#ffffff', { roughness: 1 }), V(0, .1, 0), hat).rotation.x = Math.PI / 2;
 mesh(new THREE.SphereGeometry(.035, 14, 12), M('#ffffff', { roughness: 1 }), V(0, .28, -.1), hat);
 const FLY = new THREE.InstancedMesh(new THREE.CylinderGeometry(.06, .06, .012, 24), EMAT, 12); FLY.frustumCulled = false; scene.add(FLY);
@@ -89,7 +89,7 @@ bigPh.traverse(o => { if (o.material) { o.material.depthTest = false; o.renderOr
 
 fetch('timeline.json').then(r => r.json()).then(TL => {
   const L = TL.lines, CH = chunks(L);
-  const T = { man: wt(L[0], /manca/i), set: wt(L[0], /settimana/i), nat: wt(L[0], /natale/i), tu: wt(L[0], /^tu/i), reg: wt(L[0], /regali/i), tra: wt(L[1], /tranquillo/i), apr: wt(L[1], /apri/i), bud: wt(L[1], /buddy/i), cod: wt(L[1], /codice/i),
+  const T = { man: wt(L[0], /manca/i), set: wt(L[0], /settimana/i), nat: wt(L[0], /natale/i), tu: wt(L[0], /^tu/i), reg: wt(L[0], /regali/i), tra: wt(L[1], /^ma/i), vuo: wt(L[1], /vuoto/i), apr: wt(L[1], /apri/i), bud: wt(L[1], /buddy/i), cod: wt(L[1], /codice/i),
     acq: wt(L[2], /acquisto/i), arr: wt(L[2], /arrivano/i), c50: wt(L[2], /cinquanta/i), ami: wt(L[3], /amici/i), c50b: wt(L[3], /cinquanta/i), ogn: wt(L[3], /ognuno/i),
     sei: wt(L[4], /sei/i), c350: wt(L[4], /trecentocinquanta/i), regf: wt(L[4], /regali/i), fat: wt(L[4], /fatti/i), sette: wt(L[4], /sette/i), code: wt(L[5], /codice/i) };
   const SEQ = [[0, 0, 'cal'], [T.set + .2, 1.1, 'room'], [T.reg - .25, .6, 'tree'], [L[1].t0 - .1, .7, 'me'], [T.c50 - .1, .6, 'tree'], [L[3].t0 - .15, .9, 'wide'], [L[4].t0 - .1, .6, 'up'], [T.sette - .3, .8, 'end']];
@@ -110,7 +110,7 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
     const stand = i >= 4 ? ease(clamp((t - T.c350 + .2) / .45)) : 0;
     ME.root.position.set(SX + .05, 0, -2.42 + stand * .5); ME.root.rotation.y = 0; ME.sit(1 - stand, .5);
     if (i === 0) { const shock = t > T.tu - .1; ME.face({ shock: shock ? 1 : 0, sad: shock ? 0 : 1 }); ME.head.rotation.y = t > T.reg - .3 ? .55 : 0; if (shock) { ME.AR.sh.rotation.set(-2.6, 0, .3); ME.AR.el.rotation.x = -1.4; } }
-    else if (i <= 2) { ph.visible = true; holdPhone(ME, ease(clamp((t - T.tra) / .5))); ME.head.rotation.x = .3; ME.face({ happy: 1 }); if (i === 2 && t > T.c50) ME.head.rotation.set(.05, .6, 0); }
+    else if (i <= 2) { ph.visible = true; holdPhone(ME, ease(clamp((t - L[1].t0 + .1) / .5))); ME.head.rotation.x = .3; ME.face(i === 1 && t < T.tra ? { sad: 1 } : { happy: 1 }); if (i === 2 && t > T.c50) ME.head.rotation.set(.05, .6, 0); }
     else if (i === 3) { ph.visible = true; holdPhone(ME, 1); ME.head.rotation.x = .25; ME.face({ happy: 1 }); if (t > coinT(0)) ME.head.rotation.y = .4 * Math.sin(t * 2); }
     else { ME.face({ happy: 1, shock: t < T.c350 + .2 ? 1 : 0 }); const up = stand; [ME.AL, ME.AR].forEach((a, k) => { a.sh.rotation.x = lerp(a.sh.rotation.x, -2.7 + Math.sin(t * 8 + k) * .15, up); a.sh.rotation.z = (k ? 1 : -1) * -.35 * up; a.el.rotation.x = -.3 * up; });
       ME.root.position.y = up * Math.abs(Math.sin(t * 6)) * .08 * (t < T.fat + .6 ? 1 : 0); hat.visible = t > T.fat - .5; if (hat.visible) { const a = clamp((t - T.fat + .5) / .4); hat.position.y = (1 - eo(a)) * .6; hat.rotation.z = (1 - a) * .6 - .12; } }
@@ -131,7 +131,7 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
     if (i === 0) { if (t > T.set - .1 && t < T.reg - .15) { const s = back(A(t, T.set - .1, .3), 2.4); X.save(); X.translate(540, 1420); X.scale(s, s); neon('-7', 0, 0, 260, '#ff4a4a', 1); X.restore(); }
       tag('18 DICEMBRE', 540, 1640, A(t, T.set, .3), OUT, 60, GOLD);
       if (t > T.reg - .15) { const a = A(t, T.reg - .15, .3), s2 = back(clamp(a), 2.2); X.save(); X.translate(540, 1500); X.rotate(-.05); X.scale(s2, s2); X.font = "120px 'Lilita One'"; X.textAlign = 'center'; X.textBaseline = 'middle'; X.lineWidth = 18; X.strokeStyle = OUT; X.strokeText('0 REGALI', 0, 0); X.fillStyle = RED; X.fillText('0 REGALI', 0, 0); X.restore(); } }
-    if (i === 1 && t < T.apr - .1) neon('TRANQUILLO', 540, 1500, 110, GOLD, A(t, T.tra, .3));
+    if (i === 1 && t < T.apr - .1) { tag('SALDO: 0,00 €', 540, 1480, A(t, T.vuo - .15, .3), RED, 84); neon('MA...', 540, 1660, 110, GOLD, A(t, T.tra, .3)); }
     if (i === 2 && t > T.c50 - .1) { tag('+50 €', 540, 1420, A(t, T.c50, .3), GREEN, 120); confetti(t, T.c50, 40); tag('= 1 REGALO', 540, 1580, A(t, giftT[0], .3), OUT, 58, GOLD); }
     if (i === 3) { codeCard(560, 345, .5, 1, t); notes(t); const n = FRN.filter((f, k) => t > giftT[k + 1]).length; tag('REGALI: ' + (1 + n), 540, 1760, A(t, frT(0), .3), OUT, 60, GOLD); }
     if (i === 4) { const v = t < T.c350 ? 0 : 350 * eo(clamp((t - T.c350) / .6)); tag('6 AMICI', 540, 470, A(t, T.sei - .1, .3), OUT, 60, GOLD); if (t > T.c350 - .1) tag(Math.round(v / 10) * 10 + ' €', 540, 600, A(t, T.c350 - .1, .3), GREEN, 104);
@@ -146,7 +146,7 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
   function stamp(s, x, y, a, col) { if (a <= 0) return; const k = lerp(2.2, 1, eo(clamp(a))); X.save(); X.translate(x, y); X.rotate(-.08); X.scale(k, k); X.globalAlpha = clamp(a * 2); X.font = "90px 'Lilita One'"; X.textAlign = 'center'; X.textBaseline = 'middle';
     const w = X.measureText(s).width + 80; X.fillStyle = 'rgba(255,255,255,.92)'; X.beginPath(); X.roundRect(-w / 2, -76, w, 152, 24); X.fill(); X.strokeStyle = col; X.lineWidth = 14; X.stroke(); X.fillStyle = col; X.fillText(s, 0, 8); X.restore(); }
   const EV = [{ t: 0, type: 'whoosh' }]; const at = (t, type) => EV.push({ t, type });
-  for (let k = 0; k < 4; k++) at(flipT(k), 'click'); at(T.set - .1, 'pop'); at(T.set + .2, 'whoosh'); at(T.reg - .15, 'thud'); at(T.tra, 'ding'); at(T.apr - .2, 'whoosh'); at(T.cod, 'click'); at(T.acq, 'pop'); at(T.c50, 'cash'); at(giftT[0], 'pop');
+  for (let k = 0; k < 4; k++) at(flipT(k), 'click'); at(T.set - .1, 'pop'); at(T.set + .2, 'whoosh'); at(T.reg - .15, 'thud'); at(T.vuo - .15, 'thud'); at(T.tra, 'ding'); at(T.apr - .2, 'whoosh'); at(T.cod, 'click'); at(T.acq, 'pop'); at(T.c50, 'cash'); at(giftT[0], 'pop');
   at(L[3].t0 - .1, 'whoosh'); FRN.forEach((f, k) => { at(frT(k), 'ding'); at(giftT[k + 1], 'pop'); }); at(T.c350, 'cash'); at(T.fat - .2, 'snap'); at(T.sette, 'boing'); at(wt(L[5], /link/i), 'ding');
   EV.sort((a, b) => a.t - b.t);
   Object.assign(window, { DUR: TL.dur, render, EV, TEXTS: () => [] });

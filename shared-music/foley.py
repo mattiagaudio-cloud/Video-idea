@@ -228,7 +228,7 @@ if THEME == 'settimana':
     for k in range(4): q(.15 + k * .17, page(), .35, -.4)
     q(wt(0, r'settimana'), mixl(thump(1, 50), subdrop()), .45); q(wt(0, r'settimana') + .05, S.note('glass', 'G5', .8, .6), .25)
     q(wt(0, r'regali'), wahwah(), .4); q(wt(0, r'regali') + .1, jingle(), .15)
-    q(wt(1, r'tranquillo') - .1, sparkle(10), .4); q(wt(1, r'buddy'), coin1(.9), .4)
+    q(wt(1, r'vuoto'), wahwah(), .35); q(wt(1, r'^ma'), sparkle(10), .4); q(wt(1, r'buddy'), coin1(.9), .4)
     q(wt(2, r'arrivano') - .2, whoosh(.5), .35); q(wt(2, r'cinquanta'), mixl(clank(), coin1(1.1)), .45); q(wt(2, r'cinquanta') + .35, mixl(pop(), sparkle(6)), .35)
     q(wt(3, r'mandi'), whoosh(.6), .3)
     for k in range(6): q(wt(3, r'amici') + k * .22, pop(), .3, (k - 2.5) * .25)

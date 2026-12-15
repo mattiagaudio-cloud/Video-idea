@@ -1,4 +1,4 @@
-# Due video 3D: "Manca una settimana a Natale" (`oc-settimana`) e "iPhone a rate" (`od-iphone`)
+# Due video 3D con personaggi a blocchi: "Manca una settimana a Natale" (`oc-settimana`) e "iPhone a rate" (`od-iphone`)
 
 Qui "conto Buddy (UniCredit)" si dice subito, come hai chiesto. Attenzione: il video sulla PS5 era stato rimosso da TikTok. Se vuoi ridurre il rischio, puoi dire solo "Buddy" e lasciare "UniCredit" alla descrizione.
 
@@ -10,7 +10,7 @@ In entrambi i testi c'è la condizione "acquisto di almeno dieci euro". Senza qu
 
 ### Il video
 - **Gancio (0–4 s):** primo piano del calendario da muro in salotto. I fogli si strappano (14, 15, 16, 17) e si fermano su **18 dicembre, venerdì**, con un "-7" rosso. La camera si allarga: un ragazzo sul divano accanto all'albero acceso, e sotto l'albero non c'è niente. Lui si spaventa. Scritta "0 REGALI".
-- **"Tranquillo":** prende il telefono e sullo schermo si vedono Buddy, il codice amico e l'acquisto da 10 €.
+- **"Il conto è vuoto…":** prende il telefono, è triste e compare "SALDO: 0,00 €". Su "ma" compare "MA…" e lui sorride; sullo schermo si vedono Buddy, il codice amico e l'acquisto da 10 €.
 - **50 €:** una moneta vola dal telefono sotto l'albero e diventa il primo regalo ("+50 € = 1 REGALO").
 - **Gli amici:** arrivano i messaggi di sei amici (Anna, Luca, Giulia, Marco, Sara, Fede: "iscritto/a! +50 €"). Le monete entrano dalla finestra e per ognuno compare un regalo.
 - **Finale:** "350 €". Lui salta in piedi esultando, gli cade in testa il cappello di Babbo Natale, piovono monete, timbro "REGALI FATTI". Il calendario dice ancora 18: "E MANCANO ANCORA 7 GIORNI". Poi il codice.
@@ -25,9 +25,9 @@ Eleven v3, stessa voce, Stability **Natural**. Una sola generazione. Gli effetti
 [short pause]
 [magical chime]
 [short pause]
-[reassuring] Tranquillo. [short pause] Apri un conto Buddy di UniCredit [short pause] e inserisci un codice amico.
+[sighs] Il conto è vuoto... [short pause] [mischievously] ma se apri un conto Buddy di UniCredit [short pause] e inserisci un codice amico,
 [short pause]
-[excited] Fai un acquisto di almeno dieci euro: [short pause] ti arrivano cinquanta euro.
+[excited] e fai un acquisto di almeno dieci euro, [short pause] ti arrivano cinquanta euro.
 [short pause]
 [coin drop]
 [short pause]
