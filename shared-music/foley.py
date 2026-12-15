@@ -155,6 +155,26 @@ if THEME == 'calcetto':
     q(wt(4, r'iscritti'), tick_up(8, .07), .35); q(wt(4, r'cinquecento'), kaching(), .45)
     q(L[4]['t1'] - .3, cheer(2.4), .45); q(wt(4, r'campo'), kick(), .45); q(wt(4, r'offro'), whistle(), .25)
 
+def chime(n=3):      # wall clock striking (real glass samples, low)
+    y = np.zeros(int((n * .55 + 1.5) * SR))
+    for k in range(n): c = mixl(S.note('glass', 'C5', 1.4, .8), S.note('glass', 'G5', 1.2, .5) * .5); s_ = int(k * .55 * SR); y[s_:s_ + len(c)] += c[:len(y) - s_]
+    return norm(y)
+def shutter():       # metal shop shutter rolling down
+    d = .9; tt = t_(d); x = bp(noise(d), 300, 4000) * (.5 + .5 * np.abs(np.sin(2 * np.pi * 22 * tt))) * np.minimum(1, tt / .05)
+    return norm(mixl(x * .7, at(thump(.9, 80), d - .05)))
+def wahwah():        # sad descending "womp womp"
+    return norm(cat(sine(392, 370, .35, .5), sine(370, 349, .35, .5), sine(349, 311, .8, .6)) * .9)
+if THEME == 'mezzanotte':
+    q(0, ticks(.9, 2), .35); q(.9, chime(3), .3); q(wt(0, r'non'), heartbeat(), .35); q(wt(0, r'regali') - .1, thump(.9, 60), .45)
+    q(wt(1, r'negozi') - .1, shutter(), .4); q(wt(1, r'zero'), wahwah(), .25)
+    q(wt(1, r'scrive') - .15, buzz(), .4); q(wt(1, r'scrive') + .1, notif(), .4); q(wt(1, r'tieni') - .1, bloop(), .35); q(wt(1, r'tieni') + .5, mixl(bloop(), at(coin1(1.2), .05)), .35)
+    q(wt(3, r'parenti') - .1, send(), .45, .2)
+    for k in range(5): q(wt(3, r'parenti') + k * .4, notif(), .26, (-1) ** k * .4)
+    q(wt(3, r'me\.'), coins(6, .4), .45)
+    q(wt(4, r'una') - .3, ticks(1.0, 16), .3); q(wt(4, r'trecento'), kaching(), .45)
+    for k in range(6): q(wt(4, r'presi') - .5 + k * .16, mixl(pop(), at(S.note('kalimba', 72 + [0, 4, 7, 12, 16, 19][k], .3, .7), .01)), .3, (k - 2.5) * .15)
+    q(wt(4, r'babbo') - .5, swipe(.4), .3); q(wt(4, r'babbo') - .1, stamp(), .45); q(wt(4, r'babbo'), cheer(1.8), .2)
+
 for i, (t, x, g, pan) in enumerate(cues): add(out, np.asarray(x, float), max(0, t), g, pan)
 out[:, :] = np.clip(out, -1, 1)
 sf.write(os.path.join(HERE, 'audio/foley.wav'), out.astype(np.float32), SR)

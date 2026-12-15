@@ -7,7 +7,7 @@ import json, os, sys
 import numpy as np, soundfile as sf
 LIB = os.environ.get('LIB', '/root/lemo-opuscar'); sys.path.insert(0, LIB); sys.path.insert(0, os.path.join(LIB, 'core/audio'))
 from core.audio import sampler as S
-from sfx import SR, noise, lp, hp, bp, add, t_
+from sfx import SR, noise, lp, hp, bp, add, t_, env_exp
 S.seed(7); R = np.random.default_rng(5)
 
 PROJ, THEME = sys.argv[1], sys.argv[2]
@@ -25,6 +25,7 @@ THEMES = {
   'perche':    dict(bpm=96,  key=[(53, 'M'), (57, 'm'), (58, 'M'), (60, 'M')], chord='piano', lead='kalimba', bass='electric_bass', feel='lofi'),
   'mattina':   dict(bpm=100, key=[(55, 'M'), (52, 'm'), (48, 'M'), (50, 'M')], chord='ukulele', lead='kalimba', bass='electric_bass', feel='light'),
   'capodanno': dict(bpm=120, key=[(57, 'm'), (53, 'M'), (48, 'M'), (55, 'M')], chord='piano', lead='piano', bass='electric_bass', feel='house'),
+  'mezzanotte': dict(bpm=104, key=[(48, 'M'), (57, 'm'), (53, 'M'), (55, 'M')], chord='piano', lead='kalimba', bass='electric_bass', feel='light'),
   'calcetto':  dict(bpm=110, key=[(52, 'm'), (48, 'M'), (55, 'M'), (50, 'M')], chord='electric_guitar', lead='piano', bass='electric_bass', feel='rock'),
 }
 C = THEMES[THEME]; BEAT = 60 / C['bpm']; BAR = 4 * BEAT
@@ -103,6 +104,14 @@ if THEME == 'capodanno':                                         # party next do
     c = lp(crowd(N / SR, 200, 1800), 1400); amb[:, 0] += c * .035; amb[:, 1] += np.roll(c, 3000) * .035
     for t in np.arange(1.5, DUR - 1, 2.3):
         for k in range(R.integers(4, 9)): add(amb, hp(noise(.02), 2000) * np.exp(-np.arange(int(.02 * SR)) / 200), t + R.uniform(0, .5), .05, pan=R.uniform(-.8, .8))
+if THEME == 'mezzanotte':                                       # sleigh-bell jingles on the groove + soft winter wind
+    def jingle():
+        d = .18; y = np.zeros(int(d * SR))
+        for k in range(6): c = np.sin(2 * np.pi * R.uniform(5200, 7800) * t_(.08)) * env_exp(.08, .02) + hp(noise(.08), 6000) * env_exp(.08, .01) * .5; s_ = int(R.uniform(0, .05) * SR); y[s_:s_ + len(c)] += c[:len(y) - s_]
+        return y
+    for t in np.arange(T_FULL, DUR - .5, BEAT / 2):
+        if not (T_REV <= t < T_BACK): add(amb, jingle(), t, .05 if (t - T_FULL) % BEAT < .01 else .03, pan=.3)
+    wd = lp(noise(N / SR), 500) * (.6 + .4 * np.sin(2 * np.pi * .13 * tt)); amb[:, 0] += wd * .02; amb[:, 1] += np.roll(wd, 5000) * .02
 amb = amb * fade[:, None]
 sf.write(os.path.join(HERE, 'audio/bgm.wav'), (music + amb).astype(np.float32), SR)
 print(PROJ, THEME, 'bgm', round(N / SR, 2), 's', 'hit', round(T_HIT, 2))
