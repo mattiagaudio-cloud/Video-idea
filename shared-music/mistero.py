@@ -10,12 +10,13 @@ from sfx import SR, noise, lp, bp, t_, env_exp
 S.seed(11)
 PROJ = sys.argv[1]; HERE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', PROJ)
 TL = json.load(open(os.path.join(HERE, 'timeline.json'))); L = TL['lines']; DUR = json.load(open(os.path.join(HERE, 'events.json')))['dur']
-def wt(rx):
+def wt(rx, after=0):
     for l in L:
+        if l['t0'] < after: continue
         for w in l['words']:
             if re.search(rx, w['w'], re.I): return w['t0']
     return None
-T_BEAT = wt(r'^furba') or L[3]['t0']; T_STOP = (wt(r'^sai$') or L[4]['t0']) - .35; T_BACK = wt(r'^(riceve|arrivano)$') or L[4]['t0'] + 1.2
+T_BEAT = wt(r'^furba') or L[3]['t0']; T_STOP = (wt(r'^sai$', T_BEAT) or L[4]['t0']) - .35; T_BACK = wt(r'^(riceve|arrivano)$', T_BEAT) or L[4]['t0'] + 1.2
 BPM = 104; BEAT = 60 / BPM; BAR = 4 * BEAT
 bass = [[48, None, 51, None, 55, None, 54, 55], [48, None, 51, None, 55, 56, 55, None], [44, None, 48, None, 51, None, 50, 51], [43, None, 47, None, 50, 49, 50, None]]
 mel = [[(1, 67), (1.5, 68), (2.5, 67), (3.5, 63)], [(1, 63), (1.5, 62), (2.5, 63), (3, 67)], [(1, 68), (1.5, 67), (2.5, 65), (3.5, 63)], [(1, 62), (2, 63), (2.5, 65), (3, 67)]]
