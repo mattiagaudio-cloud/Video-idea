@@ -85,7 +85,7 @@ const FLY = new THREE.InstancedMesh(new THREE.CylinderGeometry(.06, .06, .012, 2
 const rain = rainMesh(camM), dm = new THREE.Object3D();
 const SHOT = { cal: [V(.95, 1.58, -1.95), V(.95, 1.53, -2.96), 50], room: [V(.4, 1.55, 2.4), V(.4, 1.0, -2.3), 56], tree: [V(.7, .95, .2), V(1.8, .35, -2.0), 52], me: [V(.35, 1.35, .3), V(-.35, .95, -2.4), 44],
   wide: [V(.5, 1.6, 2.6), V(.7, .8, -2.2), 60], up: [V(.2, 1.5, 1.7), V(.3, 1.45, -2.0), 58], end: [V(.4, 1.5, 2.5), V(.6, 1.25, -2.2), 58] };
-bigPh.traverse(o => { if (o.material) { o.material.depthTest = false; o.renderOrder = 999; } }); dim.material.depthTest = false; dim.renderOrder = 998;
+bigPh.traverse(o => { if (o.material) { o.material.depthTest = false; o.material.transparent = true; o.renderOrder = 999; } }); dim.material.depthTest = false; dim.renderOrder = 998;
 
 fetch('timeline.json').then(r => r.json()).then(TL => {
   const L = TL.lines, CH = chunks(L);
