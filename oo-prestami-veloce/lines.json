@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l00",
+  "text": "Il tuo amico ti scrive: mi presti cinquanta euro? Te li ridò venerdì.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Era venerdì... di tre mesi fa.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "La persona normale aspetta, e intanto gli offre pure la pizza.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "La persona furba, invece, apre un conto Buddy con un codice amico, e fa un acquisto di almeno dieci euro con la carta Buddy.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "E sai cosa succede dopo? Gli arrivano cinquanta euro di bonus.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Ecco i cinquanta euro che l'amico non gli ha mai ridato.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Poi gli manda il suo codice: l'amico si registra, prende i suoi cinquanta... e finalmente glieli ridà.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l07",
+  "text": "Il codice è sullo schermo, e lo trovi anche nel link in bio.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ }
+]
