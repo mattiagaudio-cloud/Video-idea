@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l00",
+  "text": "Ti cade il telefono... e lo schermo si rompe in mille pezzi.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Il preventivo: centoventi euro. E il telefono non l'hai ancora finito di pagare.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "La persona normale si tiene lo schermo rotto, e ogni volta che scrive si taglia un dito.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "La persona furba, invece, apre un conto Buddy con un codice amico, e fa un acquisto di almeno dieci euro con la carta Buddy.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "E sai cosa succede dopo? Gli arrivano cinquanta euro di bonus.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Poi gira il suo codice: cinquanta euro per ogni amico che si registra. Bastano due amici, e lo schermo è nuovo.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Il telefono cade a tutti. Ma non a tutti costa.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l07",
+  "text": "Il codice è sullo schermo, e lo trovi anche nel link in bio.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ }
+]
