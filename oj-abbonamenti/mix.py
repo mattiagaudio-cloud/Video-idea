@@ -97,7 +97,9 @@ raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', os.path.join(HERE, 'audio/v
 v = np.frombuffer(raw, dtype=np.float32).astype(float)
 v = compress(hp(v, 80), thr=.18, ratio=3); v = v / (np.sqrt(np.mean(v[np.abs(v) > .01] ** 2)) + 1e-9) * .22
 vb = np.zeros((N, 2)); add(vb, v, 0.0, 1.0, 0.0)
-venv = uniform_filter1d(np.abs(vb[:, 0]), int(.08 * SR)); duck = 1 - .5 * np.clip(venv / .05, 0, 1)
+VU = bool(os.environ.get('VOICEUP'))  # voice forward: harder compression, effects lower and ducked more
+if VU: vb = np.stack([compress(vb[:, c], thr=.12, ratio=4) for c in range(2)], 1) * 1.35
+venv = uniform_filter1d(np.abs(vb[:, 0]), int(.08 * SR)); duck = (1 - (.72 if VU else .5) * np.clip(venv / .05, 0, 1)) * (.6 if VU else 1)
 mix = vb + fx * duck[:, None]
 bp_ = os.path.join(HERE, 'audio/bgm.wav')   # original music + ambience (shared-music/bgm.py), ducked under the voice
 if os.path.exists(bp_) and not os.environ.get('NOBGM'):
