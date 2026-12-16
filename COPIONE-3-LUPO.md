@@ -79,3 +79,33 @@ Incolla tutto in una volta (~2.700 caratteri). Se ElevenLabs lo taglia, dividilo
 **Regalo:** "Venti euro a testa" ed è il terzo compleanno del mese 🎂 La persona furba fa così 🐺 Codice amico Buddy: B2601M2FCQ7OBC (dopo il 7 c'è la lettera O): 50 € di bonus dopo un acquisto di almeno 10 € entro 30 giorni. Condizioni nell'app, valido fino al 20/01/2027, maggiorenni residenti in Italia. #adv #compleanno #regalo #codiceamico #buddy
 
 Prima di pubblicare, attiva "Contenuto promozionale" su TikTok.
+
+---
+
+# 4° video: iPhone 18 Pro a rate (`ol-iphone`)
+
+```
+[confident] È uscito l'iPhone diciotto Pro... [short pause] e i tuoi amici ce l'hanno già tutti.
+[short pause]
+[phone notification]
+[short pause]
+[serious] Milleduecento euro. [short pause] Trentasei rate. [short pause] E quando finisci di pagarlo, [short pause] è già uscito il ventuno.
+[short pause]
+[matter-of-fact] La persona normale firma il finanziamento, [short pause] e per tre anni lavora per un telefono.
+[short pause]
+[chain rattling]
+[short pause]
+[confident] La persona furba, invece, [short pause] apre un conto Buddy con un codice amico, [short pause] e fa un acquisto di almeno dieci euro con la carta Buddy.
+[short pause]
+[slowly] E sai cosa succede dopo? [short pause] [assertive] Gli arrivano cinquanta euro di bonus.
+[short pause]
+[cash register]
+[short pause]
+[confident] E ogni amico che si registra col suo codice? [short pause] Una rata in meno.
+[short pause]
+[confident] Stesso iPhone. [short pause] Ma il debito... [short pause] ce l'ha l'altro.
+[short pause]
+[calm] Il codice è sullo schermo, e lo trovi anche nel link in bio.
+```
+
+**Descrizione TikTok:** 1.239 € in 36 rate per un telefono che tra un anno è vecchio 📱⛓️ La persona furba fa così 🐺 Codice amico Buddy: B2601M2FCQ7OBC (dopo il 7 c'è la lettera O): 50 € di bonus dopo un acquisto di almeno 10 € entro 30 giorni. Condizioni nell'app, valido fino al 20/01/2027, maggiorenni residenti in Italia. #adv #iphone #rate #codiceamico #buddy
