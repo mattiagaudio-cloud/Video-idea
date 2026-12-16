@@ -1,0 +1,50 @@
+[
+ {
+  "id": "l00",
+  "text": "Sono le tre di notte. Ti arriva un messaggio...",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "da te stesso. Inviato nel duemilatrentuno.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Dice: non fare il mio errore. Io ho aspettato troppo.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Apri un conto Buddy con un codice amico, e fai un acquisto di almeno dieci euro con la carta Buddy. Ti arrivano cinquanta euro di bonus.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Poi l'ultimo messaggio. Una foto... del codice.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Il codice è sullo schermo, e lo trovi anche nel link in bio.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ }
+]

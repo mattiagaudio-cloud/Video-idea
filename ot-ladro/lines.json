@@ -1,0 +1,50 @@
+[
+ {
+  "id": "l00",
+  "text": "Sono le tre di notte. L'app delle telecamere ti avvisa: movimento in soggiorno.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Apri la diretta... c'è un uomo incappucciato. E ti sta fissando.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Non ruba niente. Alza un cartello.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "C'è scritto: apri un conto Buddy con un codice amico, e fai un acquisto di almeno dieci euro con la carta Buddy.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Cinquanta euro di bonus. Poi lascia un biglietto sul tavolo... col suo codice. E sparisce.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Il codice è sullo schermo, e lo trovi anche nel link in bio.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ }
+]

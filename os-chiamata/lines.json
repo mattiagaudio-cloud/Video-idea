@@ -1,0 +1,50 @@
+[
+ {
+  "id": "l00",
+  "text": "Sono le tre di notte.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Ti chiama un numero sconosciuto... rispondi. È la finanza.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Ti chiedono: da dove arrivano quei cinquanta euro in più sul tuo conto?",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "E tu, mezzo addormentato, spieghi: ho aperto un conto Buddy con un codice amico, e ho fatto un acquisto di almeno dieci euro con la carta Buddy.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Silenzio. Poi ti chiedono: e il codice amico... ce lo dai?",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Il codice è sullo schermo, e lo trovi anche nel link in bio.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ }
+]
