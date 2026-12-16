@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l00",
+  "text": "È il ventisette del mese... e sul conto ti sono rimasti dieci euro.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "E lo stipendio arriva tra quattro giorni.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "La persona normale si chiude in casa e conta gli spiccioli.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "La persona furba, invece, apre un conto Buddy di UniCredit con un codice amico, e con quei dieci euro si ordina una pizza, pagando con la carta Buddy.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "E sai cosa succede dopo? Gli arrivano cinquanta euro di bonus.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Poi gira il suo codice agli amici: cinquanta euro per ognuno che si registra.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Lo stipendio? Ora può aspettare.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l07",
+  "text": "Il codice è sullo schermo, condizioni nel link in bio.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ }
+]

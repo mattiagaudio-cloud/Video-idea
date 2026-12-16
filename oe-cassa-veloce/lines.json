@@ -1,0 +1,58 @@
+[
+ {
+  "id": "l00",
+  "text": "Sei alla cassa del supermercato... e la carta viene rifiutata.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Apri il portafoglio e hai soltanto dieci euro.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "La persona normale lascia metà della spesa sul nastro e se ne va.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "La persona furba, invece, apre un conto Buddy di UniCredit con un codice amico, e paga quei dieci euro di spesa direttamente con la carta Buddy.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "E sai cosa succede dopo? Riceve cinquanta euro di bonus di benvenuto.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Praticamente fa la spesa... e ci guadagna pure.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Il codice è sullo schermo, condizioni nel link in bio.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ }
+]
