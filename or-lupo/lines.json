@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l00",
+  "text": "Come mai il lupo non è mai a corto di soldi?",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Stesso stipendio, stesse bollette, stesso affitto... eppure a fine mese, lui sorride.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Tu invece conti gli spiccioli, e dal venti del mese mangi pasta in bianco.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Il suo segreto? Semplice: apre un conto Buddy con un codice amico, e fa un acquisto di almeno dieci euro con la carta Buddy.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "E sai cosa succede dopo? Gli arrivano cinquanta euro di bonus.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Poi gira il suo codice: e per ogni amico che si registra, altri cinquanta.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Perché il lupo non caccia mai da solo. Caccia con il branco.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ },
+ {
+  "id": "l07",
+  "text": "Il codice è sullo schermo, e lo trovi anche nel link in bio.",
+  "gap": 0.3,
+  "voice": "im_nicola",
+  "speed": 1.05,
+  "lang": "it"
+ }
+]
