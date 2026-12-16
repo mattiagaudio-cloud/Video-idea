@@ -1,8 +1,58 @@
 [
- {"id": "l00", "text": "Le persone si indebitano per un iPhone 18 Pro.", "gap": 0.1, "voice": "im_nicola", "speed": 1.0, "lang": "it"},
- {"id": "l01", "text": "Le persone intelligenti, invece, aprono un conto Buddy.", "gap": 0.3, "voice": "im_nicola", "speed": 1.0, "lang": "it"},
- {"id": "l02", "text": "Si registrano con un codice amico, fanno un acquisto di almeno dieci euro e ricevono cinquanta euro.", "gap": 0.3, "voice": "im_nicola", "speed": 1.0, "lang": "it"},
- {"id": "l03", "text": "Poi girano il loro codice: cinquanta euro per ogni amico che si registra, fino a cento amici.", "gap": 0.35, "voice": "im_nicola", "speed": 1.0, "lang": "it"},
- {"id": "l04", "text": "Trenta amici: millecinquecento euro. E l'iPhone se lo pagano senza rate.", "gap": 0.35, "voice": "im_nicola", "speed": 1.0, "lang": "it"},
- {"id": "l05", "text": "Il codice è sullo schermo, condizioni nel link in bio.", "gap": 0.35, "voice": "im_nicola", "speed": 1.0, "lang": "it"}
+ {
+  "id": "l00",
+  "text": "Entro in negozio per l'iPhone 18 Pro. Il commesso sorride: millequattrocentonovantanove euro. Oppure trentasei comode rate.",
+  "gap": 0.1,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Sto per firmare. Poi faccio due conti: trentasei mesi. Quando avrò finito di pagarlo, sarà già uscito l'iPhone 21.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Allora poso il telefono, esco, e apro un conto Buddy con il codice di un amico.",
+  "gap": 0.45,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Faccio un acquisto di almeno dieci euro, e mi arrivano cinquanta euro.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Poi giro il mio codice: cinquanta euro per ogni amico che si registra, fino a cento amici.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Un mese dopo torno in quel negozio. Quante rate? Nessuna.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Il codice è sullo schermo, condizioni nel link in bio.",
+  "gap": 0.35,
+  "voice": "im_nicola",
+  "speed": 1.0,
+  "lang": "it"
+ }
 ]

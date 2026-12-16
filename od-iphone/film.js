@@ -32,11 +32,11 @@ const wallIn = M('#ebe7df', { roughness: .85 });
 mesh(new THREE.PlaneGeometry(14, 6.2), wallIn, V(0, 3.1, -12.5), scene, false); [-7, 7].forEach(x => { const w = mesh(new THREE.PlaneGeometry(12.5, 6.2), wallIn, V(x, 3.1, -6.25), scene, false); w.rotation.y = x < 0 ? Math.PI / 2 : -Math.PI / 2; });
 const ceil = mesh(new THREE.PlaneGeometry(14, 12.5), new THREE.MeshStandardMaterial({ color: '#fbfaf6', emissive: '#fff9ee', emissiveIntensity: .32 }), V(0, 6.2, -6.25), scene, false); ceil.rotation.x = Math.PI / 2;
 const wallScr = canvasTex(1400, 600);
-function drawWallScr(t, mode = 0) { const g = wallScr.g, gr = g.createLinearGradient(0, 0, 1400, 600); gr.addColorStop(0, '#0a0a12'); gr.addColorStop(1, mode ? '#0e3a22' : '#3a1a10'); g.fillStyle = gr; g.fillRect(0, 0, 1400, 600);
-  const rg = g.createRadialGradient(1000, 300, 0, 1000, 300, 380); rg.addColorStop(0, mode ? 'rgba(80,255,150,.35)' : 'rgba(255,140,60,.45)'); rg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = rg; g.fillRect(0, 0, 1400, 600);
+function drawWallScr(t, mode = 0) { const g = wallScr.g, gr = g.createLinearGradient(0, 0, 1400, 600); gr.addColorStop(0, '#0a0a12'); gr.addColorStop(1, mode === 1 ? '#0e3a22' : mode === 2 ? '#1a1446' : '#3a1a10'); g.fillStyle = gr; g.fillRect(0, 0, 1400, 600);
+  const rg = g.createRadialGradient(1000, 300, 0, 1000, 300, 380); rg.addColorStop(0, mode === 1 ? 'rgba(80,255,150,.35)' : mode === 2 ? 'rgba(140,120,255,.5)' : 'rgba(255,140,60,.45)'); rg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = rg; g.fillRect(0, 0, 1400, 600);
   g.save(); g.translate(1000, 300); g.rotate(-.18 + Math.sin(t * .6) * .05); g.fillStyle = '#c8632a'; g.beginPath(); g.roundRect(-110, -230, 220, 460, 40); g.fill(); g.fillStyle = '#2a1a14'; g.beginPath(); g.roundRect(-90, -205, 110, 110, 30); g.fill();
   g.fillStyle = '#05060a'; [[-58, -175], [-58, -125], [-8, -150]].forEach(([x, y]) => { g.beginPath(); g.arc(x, y, 20, 0, TAU); g.fill(); }); g.restore();
-  g.fillStyle = '#ffffff'; g.textAlign = 'left'; g.textBaseline = 'middle'; g.font = "150px 'Lilita One'"; g.fillText('18 Pro', 110, 240); g.font = "56px 'Lilita One'"; g.fillStyle = mode ? '#7dffb0' : '#ffb27a'; g.fillText(mode ? 'pagato. senza rate.' : 'da 1.499 €', 116, 360); wallScr.tx.needsUpdate = true; }
+  g.fillStyle = '#ffffff'; g.textAlign = 'left'; g.textBaseline = 'middle'; g.font = "150px 'Lilita One'"; g.fillText(mode === 2 ? '21 Pro' : '18 Pro', 110, 240); g.font = "56px 'Lilita One'"; g.fillStyle = mode ? '#7dffb0' : '#ffb27a'; g.fillText(mode === 2 ? 'il nuovo modello' : mode ? 'pagato. senza rate.' : 'da 1.499 €', 116, 360); wallScr.tx.needsUpdate = true; }
 mesh(new THREE.PlaneGeometry(8, 3.43), new THREE.MeshBasicMaterial({ map: wallScr.tx, toneMapped: false, color: '#b8b8b8' }), V(0, 3.3, -12.45), scene, false);
 const oakT = canvasTex(512, 128); { const g = oakT.g; g.fillStyle = '#c9a27a'; g.fillRect(0, 0, 512, 128); for (let k = 0; k < 60; k++) { g.strokeStyle = `rgba(110,70,35,${.06 + hash(k) * .1})`; g.lineWidth = 1 + hash(k + 3) * 2; g.beginPath(); const y = hash(k + 9) * 128; g.moveTo(0, y); for (let x = 0; x <= 512; x += 32) g.lineTo(x, y + Math.sin(x * .02 + k) * 3); g.stroke(); } }
 const oakM = new THREE.MeshPhysicalMaterial({ map: oakT.tx, roughness: .45, clearcoat: .3 });
@@ -81,8 +81,8 @@ const spill = new THREE.PointLight('#ffe6c4', 12, 10, 1.8); spill.position.set(0
 const alarm = new THREE.PointLight('#ff1a2a', 0, 7, 1.6); alarm.position.set(3.2, 2.6, -1.2); scene.add(alarm);
 
 // =================== people ===================
-const D = human({ skin: '#e6b591', hair: '#3a2618', top: '#7d828c', pants: '#3a4a68', shoes: '#f2f2f2', hood: true }); scene.add(D.root);
-const S = human({ skin: '#d9a27c', hair: '#1e1410', top: '#d9d2c4', coat: '#2b3a55', scarf: '#c08a2e', pants: '#2c2c33', jeans: false, shoes: '#5a3a24', sole: '#3a2a20', glasses: true }); scene.add(S.root);
+const ME_O = { skin: '#e6b591', hair: '#3a2618', top: '#2fb8a0', pants: '#2d3b66', shoes: '#f2f2f2', hood: true }; const D = human(ME_O); scene.add(D.root);
+const S = human(ME_O); scene.add(S.root);
 const CL = human({ skin: '#b98060', hair: '#121010', top: '#2f6b58', pants: '#2b2b30', jeans: false, shoes: '#222', sole: '#eee', hairStyle: 'curly', short: true }); scene.add(CL.root);
 const NPCP = [['#f0c7a4', '#8a5a33', '#b04a5a', '#33384a', 'long'], ['#8d5b3e', '#16110e', '#e0b040', '#2d3550', 'curly'], ['#f5cfae', '#c2662d', '#4a6a9a', '#3a3a4a', 'long'], ['#e8b48c', '#6b4a2a', '#5a7a4a', '#333', 'short'],
   ['#c98e64', '#1e1612', '#9a4ad0', '#2d2a3a', 'short'], ['#f2c29b', '#2a1a12', '#d0603a', '#404a5a', 'short'], ['#a8704e', '#0e0a08', '#3aa0b0', '#2a2a2a', 'curly'], ['#f0d0b0', '#d8b070', '#e0e0e0', '#3a4a68', 'long']];
@@ -122,108 +122,117 @@ function along(pts, d) { let acc = 0; for (let k = 0; k < pts.length - 1; k++) {
 const plen = pts => pts.slice(1).reduce((s, p, k) => s + p.distanceTo(pts[k]), 0);
 function walkPath(h, pts, t, t0, v = 1.3) { const tot = plen(pts), d = clamp((t - t0) * v, 0, tot), r = along(pts, d); h.root.position.copy(r.p); const moving = t > t0 && d < tot;
   h.root.rotation.y = Math.atan2(r.dir.x, r.dir.z); h.rest(); if (moving) h.walk(d / 1.5 * TAU, clamp(Math.min((t - t0) / .25, (tot - d) / .3))); return moving; }
+// contract on the table + the phone he puts down
+const conT = canvasTex(256, 340); function drawCon() { const g = conT.g; g.fillStyle = '#fbfaf6'; g.fillRect(0, 0, 256, 340); g.fillStyle = '#1a1a22'; g.textAlign = 'left'; g.font = "26px 'Lilita One'"; g.fillText('CONTRATTO', 20, 40);
+  g.font = "700 15px 'JB Mono'"; ['Finanziamento', '36 rate mensili', 'da 41,64 € al mese', 'TAN / TAEG ...'].forEach((s, k) => g.fillText(s, 20, 80 + k * 26)); g.fillStyle = '#c8c4bc'; for (let k = 0; k < 6; k++) g.fillRect(20, 190 + k * 14, 200 - (k % 3) * 30, 5);
+  g.fillStyle = '#1a1a22'; g.fillText('Firma: ____________', 20, 310); conT.tx.needsUpdate = true; }
+const con = mesh(new THREE.PlaneGeometry(.26, .34), new THREE.MeshStandardMaterial({ map: conT.tx, roughness: .9 }), V(3.15, .888, -2.65), scene, false); con.rotation.set(-Math.PI / 2, 0, .15);
+const pen = mesh(new THREE.CylinderGeometry(.006, .006, .14, 8), M('#1a1a2a', { metalness: .4 }), V(3.3, .893, -2.6), scene, false); pen.rotation.set(0, 0, Math.PI / 2); pen.rotation.y = .6;
+const tabPh = phoneProp('#c8632a', '#ffb080'); scene.add(tabPh); tabPh.position.set(3.0, .895, -2.45); tabPh.rotation.set(-Math.PI / 2, 0, .4); tabPh.visible = false;
 const SHOT = {
-  ext: [V(1.4, 1.45, 7.6), V(-.9, 1.15, 2.2), 48], extIn: [V(1.0, 1.55, 4.4), V(-.1, 1.3, 0), 50],
-  inA: [V(2.2, 1.6, -5.6), V(3.4, 1.2, -1.9), 40], inB: [V(2.5, 1.45, -4.4), V(3.35, 1.25, -1.9), 40], inC: [V(1.5, 1.35, -4.6), V(3.1, .85, -1.7), 50],
-  bench: [V(3.4, 1.35, 6.0), V(4.5, 1.05, 2.8), 44], ui: [V(6.0, 1.6, 6.8), V(4.6, 1.0, 2.9), 46],
-  up1: [V(5.2, 2.4, 8.5), V(4.6, 1.0, 3.2), 50], up2: [V(3, 13, 26), V(4, 0, 8), 52],
-  wh: [V(4.6, 1.7, 7.2), V(4.6, 1.3, 2.8), 48], pay: [V(2.5, 1.62, -4.7), V(3.35, 1.3, -1.9), 42], end: [V(1.0, 1.5, 6.4), V(.3, 1.2, 1), 46] };
+  inA: [V(2.2, 1.6, -5.6), V(3.4, 1.2, -1.9), 40], inB: [V(2.6, 1.5, -4.4), V(3.3, 1.3, -1.9), 38], sign: [V(2.3, 1.75, -4.5), V(3.25, 1.15, -2.0), 44], ball: [V(1.6, 1.3, -4.4), V(3.1, .8, -1.8), 50],
+  wall: [V(1.9, 2.0, -.5), V(-1.2, 3.2, -12.4), 42], out: [V(2.6, 1.45, 5.6), V(.9, 1.0, .6), 48], bench: [V(3.4, 1.35, 6.0), V(4.5, 1.05, 2.8), 44], ui: [V(6.0, 1.6, 6.8), V(4.6, 1.0, 2.9), 46],
+  up1: [V(5.2, 2.4, 8.5), V(4.6, 1.0, 3.2), 50], up2: [V(3, 13, 26), V(4, 0, 8), 52], pay: [V(2.5, 1.62, -4.7), V(3.35, 1.3, -1.9), 42], end: [V(1.0, 1.5, 6.4), V(.3, 1.2, 1), 46] };
 
 fetch('timeline.json').then(r => r.json()).then(TL => {
   const L = TL.lines, CH = chunks(L);
-  const T = { per: wt(L[0], /persone/i), ind: wt(L[0], /indebitano/i), iph: wt(L[0], /iphone/i), pro: wt(L[0], /pro/i), int: wt(L[1], /intelligenti/i), inv: wt(L[1], /invece/i), apr: wt(L[1], /aprono/i), bud: wt(L[1], /buddy/i),
-    cod: wt(L[2], /codice/i), acq: wt(L[2], /acquisto/i), ric: wt(L[2], /ricevono/i), c50: wt(L[2], /cinquanta/i), gir: wt(L[3], /girano/i), c50b: wt(L[3], /cinquanta/i), ogn: wt(L[3], /ogni/i), fin: wt(L[3], /fino/i), cen: wt(L[3], /cento/i),
-    tre: wt(L[4], /trenta/i), mil: wt(L[4], /millecinquecento/i), iph2: wt(L[4], /iphone/i), pag: wt(L[4], /pagano/i), sen: wt(L[4], /senza/i), rat: wt(L[4], /rate/i), code: wt(L[5], /codice/i) };
-  const CUT_IN = .95, CUT_S = L[1].t0 - .12, CUT_PAY = T.iph2 - .3, CUT_END = L[5].t0 - .15;
-  const SEQ = [[0, 0, 'ext'], [.15, .9, 'extIn'], [CUT_IN, 0, 'inA'], [T.ind + .5, .7, 'inB'], [T.pro - .15, .35, 'inC'],
-    [CUT_S, 0, 'bench'], [L[2].t0 - .15, .7, 'ui'], [L[3].t0 - .2, 1.0, 'up1'], [T.fin - .6, 1.5, 'up2'], [L[4].t0 - .15, 0, 'wh'], [CUT_PAY, 0, 'pay'], [CUT_END, 0, 'end']];
-  function cam(t) { let p = SHOT.ext[0].clone(), q = SHOT.ext[1].clone(), f = SHOT.ext[2]; for (const [t0, d, n] of SEQ) { if (t < t0) break; const u = d ? ease(clamp((t - t0) / d)) : 1; p.lerp(SHOT[n][0], u); q.lerp(SHOT[n][1], u); f = lerp(f, SHOT[n][2], u); }
-    if (t > L[4].t0 - .15 && t < CUT_PAY) { const a = (t - L[4].t0) * .5; p.x = 4.6 + Math.sin(a) * 4.2; p.z = 2.8 + Math.cos(a) * 4.4; }
-    if (t > CUT_END) p.z -= (t - CUT_END) * .25;
-    if (t < CUT_IN) { const dp = D.root.position; p = dp.clone().add(V(2.0 - t * .5, 1.5, 3.9 - t * .9)); q = dp.clone().add(V(-.6, 1.0, -2.2)); f = 50; }
-    const sh = t > T.pro && t < T.pro + .5 ? (1 - (t - T.pro) / .5) * .04 : 0; p.x += Math.sin(t * 80) * sh; p.y += Math.cos(t * 70) * sh;
-    setCam(camM, [p, q, f], 1, t); }
+  const T = { neg0: wt(L[0], /negozio/i), mil: wt(L[0], /millequattro/i), opp: wt(L[0], /oppure/i), com: wt(L[0], /comode/i),
+    fir: wt(L[1], /firmare/i), con: wt(L[1], /conti/i), tre: wt(L[1], /trentasei/i), mes: wt(L[1], /mesi/i), qua0: wt(L[1], /quando/i), sar: wt(L[1], /sarà/i), i21: wt(L[1], /^21/i),
+    pos: wt(L[2], /poso/i), esc: wt(L[2], /esco/i), apr: wt(L[2], /apro/i), bud: wt(L[2], /buddy/i), cod: wt(L[2], /codice/i),
+    acq: wt(L[3], /acquisto/i), c50: wt(L[3], /cinquanta/i), gir: wt(L[4], /giro/i), c50b: wt(L[4], /cinquanta/i), fin: wt(L[4], /fino/i), cen: wt(L[4], /cento/i),
+    mese: wt(L[5], /mese/i), neg: wt(L[5], /negozio/i), qua: wt(L[5], /quante/i), nes: wt(L[5], /nessuna/i), code: wt(L[6], /codice/i) };
+  const CUT_IN = .95, FF0 = T.con - .1, FF1 = L[2].t0 - .15, CUT_WALL = T.sar - .25, CUT_OUT = T.esc - .1, CUT_BENCH = T.apr - .15, CUT_BACK = L[5].t0 - .15, CUT_PAY = T.neg + .25, CUT_END = L[6].t0 - .15;
+  const SEQ = [[CUT_IN, 0, 'inA'], [T.opp - .3, 1.6, 'inB'], [T.fir - .2, .5, 'sign'], [T.mes - .35, .5, 'ball'], [CUT_WALL, 0, 'wall'], [FF1, 0, 'inB'], [CUT_OUT, 0, 'out'], [CUT_BENCH, 0, 'bench'],
+    [L[3].t0 - .15, .7, 'ui'], [L[4].t0 - .2, 1.0, 'up1'], [T.fin - .6, 1.5, 'up2'], [CUT_PAY, 0, 'pay'], [CUT_END, 0, 'end']];
   const DEBT_IN = [V(-2.4, 0, 4.2), V(-.2, 0, 1.4), V(0, 0, -.6)], DTAB = V(3.25, 0, -1.85);
-  const NPCW = NPC.map((h, k) => { const z = 1.6 + (k % 4) * 1.6 + hash(k) * .5, dir = k % 2 ? -1 : 1, x0 = dir > 0 ? -8 - hash(k + 3) * 4 : 16 + hash(k + 5) * 4; return { h, pts: [V(x0, 0, z), V(x0 + dir * 26, 0, z + (hash(k + 9) - .5) * 2)], v: 1.1 + hash(k + 2) * .4, t0: L[3].t0 - 2.5 - k * .3 }; });
+  function cam(t) { let p = SHOT.inA[0].clone(), q = SHOT.inA[1].clone(), f = 40; for (const [t0, d, n] of SEQ) { if (t < t0) break; const u = d ? ease(clamp((t - t0) / d)) : 1; p.lerp(SHOT[n][0], u); q.lerp(SHOT[n][1], u); f = lerp(f, SHOT[n][2], u); }
+    if (t < CUT_IN || (t >= CUT_BACK && t < CUT_PAY)) { const H = t < CUT_IN ? D : S, tt = t < CUT_IN ? t : t - CUT_BACK, dp = H.root.position; p = dp.clone().add(V(2.0 - tt * .5, 1.5, 3.9 - tt * .9)); q = dp.clone().add(V(-.6, 1.0, -2.2)); f = 50; }
+    if (t >= CUT_OUT && t < CUT_BENCH) { const dp = S.root.position; q = dp.clone().add(V(0, 1.0, 0)); }
+    if (t > CUT_END) p.z -= (t - CUT_END) * .25;
+    const sh = t > T.mes && t < T.mes + .5 ? (1 - (t - T.mes) / .5) * .04 : 0; p.x += Math.sin(t * 80) * sh; p.y += Math.cos(t * 70) * sh;
+    setCam(camM, [p, q, f], 1, t); }
+  const NPCW = NPC.map((h, k) => { const z = 1.6 + (k % 4) * 1.6 + hash(k) * .5, dir = k % 2 ? -1 : 1, x0 = dir > 0 ? -8 - hash(k + 3) * 4 : 16 + hash(k + 5) * 4; return { h, pts: [V(x0, 0, z), V(x0 + dir * 26, 0, z + (hash(k + 9) - .5) * 2)], v: 1.1 + hash(k + 2) * .4, t0: L[4].t0 - 2.5 - k * .3 }; });
   const FR_T = k => T.c50b + .1 + k * .32;
   let lastScr = -1;
   function render(t) {
     let i = 0; for (let k = 0; k < L.length; k++) if (t >= L[k].t0 - .15) i = k; const l = L[i];
-    const inStore = (t >= CUT_IN && t < CUT_S) || (t >= CUT_PAY && t < CUT_END);
-    const scrMode = t >= CUT_PAY && t > T.pag ? 1 : 0; if (Math.floor(t * 8) !== lastScr) { drawWallScr(t, scrMode); lastScr = Math.floor(t * 8); }
-    DOORS.forEach(({ g, d }) => { const open = t < CUT_IN ? ease(clamp((t - .25) / .5)) : (t > CUT_S && t < L[2].t0) || t > CUT_END ? 1 : 0; g.position.x = d * (.75 + open * 1.35); });
-    // ---- debtor
+    const ff = t >= FF0 && t < FF1; // flash-forward (36 months later)
+    const inStore = (t >= CUT_IN && t < CUT_OUT) || (t >= CUT_PAY && t < CUT_END);
+    const scrMode = ff && t > T.i21 - .3 ? 2 : t >= CUT_PAY && t > T.nes ? 1 : 0; const sk = Math.floor(t * 8) + scrMode * 1000; if (sk !== lastScr) { drawWallScr(t, scrMode); lastScr = sk; }
+    DOORS.forEach(({ g, d }) => { const open = t < CUT_IN ? ease(clamp((t - .25) / .5)) : (t > CUT_OUT - .3 && t < CUT_BENCH) || (t > CUT_BACK && t < CUT_PAY) || t > CUT_END ? 1 : 0; g.position.x = d * (.75 + open * 1.35); });
+    // ---- me, first visit (D)
+    D.root.visible = t < CUT_OUT; con.visible = pen.visible = t > CUT_IN && t < CUT_OUT; tabPh.visible = t > T.pos + .2 && t < CUT_OUT;
     if (t < CUT_IN) { walkPath(D, DEBT_IN, t, -.2, 1.45); D.face({ happy: 1 }); dPh.visible = false; }
-    else if (t < CUT_S) { D.root.position.copy(DTAB); D.root.rotation.y = Math.PI; D.rest(); const hold = ease(clamp((t - CUT_IN) / .4)); holdPhone(D, hold); D.head.rotation.x = .35 * hold; dPh.visible = true;
-      const shock = t > T.pro - .05; D.face({ happy: shock ? 0 : 1, shock: shock ? 1 : 0 }); if (shock) { D.head.rotation.x = .3; D.spine.rotation.x = .12; } }
-    else if (t < CUT_PAY) { walkPath(D, [V(.2, 0, -.6), V(.6, 0, 1.2), V(8, 0, 1.4)], t, CUT_S - .6, .55); D.spine.rotation.x = .18; D.head.rotation.x = .25; D.face({ sad: 1 }); dPh.visible = false; }
-    else { D.rest(); D.face({ sad: 1 }); dPh.visible = false; if (t < CUT_END) { D.root.position.set(1.35, 0, -2.9); D.root.rotation.y = .9; D.head.rotation.set(.2, .5, 0); D.spine.rotation.x = .1; } else { walkPath(D, [V(-.6, 0, -1.6), V(-.9, 0, 3.0)], t, CUT_END + .3, .5); D.spine.rotation.x = .18; D.head.rotation.x = .25; } }
-    BC.g.visible = t > T.pro - .25; if (BC.g.visible) { D.root.updateMatrixWorld(true); const ank = new THREE.Vector3(); D.LR.an.getWorldPosition(ank); ank.y = Math.max(ank.y, .1); BC.cuff.position.copy(ank); BC.cuff.rotation.set(Math.PI / 2, 0, 0);
-      let bp; if (t < CUT_S) { const u = clamp((t - T.pro + .25) / .3); bp = ank.clone().add(V(-.5, 0, -.15)); bp.y = u < 1 ? lerp(2.4, .17, u * u) : .17 + Math.abs(Math.sin((t - T.pro - .05) * 10)) * .1 * Math.exp(-(t - T.pro) * 6); }
-      else { const bk = V(0, 0, -1).applyAxisAngle(V(0, 1, 0), D.root.rotation.y); bp = ank.clone().addScaledVector(bk, .7); bp.y = .17; }
-      BC.ball.position.copy(bp); BC.ball.rotation.x = -t * 2; layChain(BC, ank, bp.clone().add(V(0, .05, 0)), .02); }
-    alarm.intensity = t > T.pro && t < CUT_S ? (.5 + .5 * Math.sin((t - T.pro) * 12)) * 40 : 0;
-    // ---- clerk + customers
+    else if (t < CUT_OUT) { D.root.position.copy(DTAB); D.root.rotation.y = Math.PI; D.rest(); dPh.visible = t < T.pos + .2;
+      if (t < T.fir - .2) { holdPhone(D, ease(clamp((t - CUT_IN) / .4))); D.head.rotation.x = .3; D.face({ happy: 1 }); if (t > T.opp) { D.head.rotation.x = .05; D.head.rotation.y = .35; } }
+      else if (!ff && t < FF1) { holdPhone(D, 1, 'L'); D.AR.sh.rotation.x = -.7; D.AR.el.rotation.x = -.5; D.head.rotation.x = .45; D.face({}); }
+      else if (ff) { const k = clamp((t - FF0) / .4); D.head.rotation.x = .25; D.spine.rotation.x = .1 * k; D.face({ shock: t > T.mes - .05 && t < T.qua0 ? 1 : 0, sad: 1 }); D.AL.sh.rotation.x = -.2; if (t > CUT_WALL) { D.head.rotation.set(-.15, 0, 0); } }
+      else { D.face({ happy: 1 }); if (t < T.pos + .2) { holdPhone(D, 1 - ease(clamp((t - T.pos) / .3))); } D.head.rotation.y = t > T.pos ? -.4 : 0; } }
+    BC.g.visible = ff && t > T.mes - .25; if (BC.g.visible) { D.root.updateMatrixWorld(true); const ank = new THREE.Vector3(); D.LR.an.getWorldPosition(ank); ank.y = Math.max(ank.y, .1); BC.cuff.position.copy(ank); BC.cuff.rotation.set(Math.PI / 2, 0, 0);
+      const u = clamp((t - T.mes + .25) / .3), bp = ank.clone().add(V(-.5, 0, -.15)); bp.y = u < 1 ? lerp(2.4, .17, u * u) : .17 + Math.abs(Math.sin((t - T.mes - .05) * 10)) * .1 * Math.exp(-(t - T.mes) * 6);
+      BC.ball.position.copy(bp); layChain(BC, ank, bp.clone().add(V(0, .05, 0)), .02); }
+    alarm.intensity = ff && t > T.mes ? (.5 + .5 * Math.sin((t - T.mes) * 9)) * 30 : 0;
+    // ---- clerk
     CL.root.visible = inStore; CL.root.position.set(3.95, 0, -2.55); CL.root.rotation.y = -.8; CL.rest(); holdPhone(CL, 1); CL.face({ happy: 1 });
-    drawTerm(t >= CUT_PAY ? (t > T.pag - .1 ? 2 : 0) : (t > T.ind ? 1 : 0));
-    rib.visible = t > T.ind && t < CUT_S; if (rib.visible) { CL.root.updateMatrixWorld(true); const s0 = new THREE.Vector3(); term.getWorldPosition(s0); layRib(s0, ease(clamp((t - T.ind) / 1.6))); }
+    drawTerm(t >= CUT_PAY ? (t > T.nes - .05 ? 2 : 0) : (t > T.opp ? 1 : 0));
+    rib.visible = ff && t > T.tre; if (rib.visible) { CL.root.updateMatrixWorld(true); const s0 = new THREE.Vector3(); term.getWorldPosition(s0); layRib(s0, ease(clamp((t - T.tre) / 2.2))); }
     CU[0].root.position.set(-3.0, 0, -3.6); CU[0].root.rotation.y = 1.6; CU[0].rest(); holdPhone(CU[0], .8); CU[1].root.position.set(2.7, 0, -6.4); CU[1].root.rotation.y = 1.4; CU[1].rest(); CU[1].AR.sh.rotation.x = -.5; CU[1].AR.el.rotation.x = -.6;
-    // ---- smart guy
-    S.rest(); sPh.visible = true; box.visible = false;
-    if (t < CUT_PAY) { const up = i >= 4 ? ease(clamp((t - L[4].t0 + .1) / .5)) : 0; S.root.position.set(BX, 0, BZ + .05 + up * .25); S.root.rotation.y = 0; S.sit(1 - up, .47); holdPhone(S, i >= 1 && t > T.inv - .3 ? 1 : .5); S.head.rotation.x = .3;
-      S.face({ happy: t > T.bud - .2 ? 1 : 0 }); if (i >= 3) { S.head.rotation.x = .05; S.face({ happy: 1 }); } if (i >= 4) { S.AL.sh.rotation.z = -.7 * up; S.AL.sh.rotation.x = -.6 * up; S.head.rotation.x = -.15; } }
-    else if (t < CUT_END) { S.root.position.copy(DTAB); S.root.rotation.y = Math.PI; holdPhone(S, 1); S.face({ happy: 1 }); const tap = ease(clamp((t - T.pag + .5) / .3)) * (1 - ease(clamp((t - T.pag) / .3))); S.AR.sh.rotation.x -= tap * .25;
-      if (t > T.sen - .2) { sPh.visible = false; box.visible = true; S.AL.sh.rotation.x = -.9; S.AL.el.rotation.x = -.6; box.rotation.set(-Math.PI / 2 + .5, 0, 0); } }
-    else { walkPath(S, [V(.3, 0, -1.0), V(.6, 0, 5.2)], t, CUT_END - .2, 1.0); S.face({ happy: 1 }); sPh.visible = false; box.visible = true; S.AL.sh.rotation.x = -.5; S.AL.el.rotation.x = -.9; box.rotation.set(-Math.PI / 2 + .3, 0, 0); }
-    // ---- passers-by (line 3) + crowd
-    NPCW.forEach(({ h, pts, v, t0 }, k) => { h.root.visible = i === 3 || (i === 2 && t > L[3].t0 - 1); if (!h.root.visible) return; walkPath(h, pts, t, t0, v); const lit = t > FR_T(k); h.face({ happy: lit ? 1 : 0 }); if (lit && t < FR_T(k) + 1.2) holdPhone(h, ease(clamp((t - FR_T(k)) / .3))); });
+    // ---- me, from the door to the bench, then back to the store (S)
+    S.root.visible = t >= CUT_OUT; S.rest(); sPh.visible = false; box.visible = false;
+    if (t >= CUT_OUT && t < CUT_BENCH) { walkPath(S, [V(.2, 0, -.4), V(.8, 0, 1.4), V(3.6, 0, 2.6)], t, CUT_OUT - .1, 1.6); S.face({ happy: 1 }); }
+    else if (t >= CUT_BENCH && t < CUT_BACK) { const up = 0; S.root.position.set(BX, 0, BZ + .05); S.root.rotation.y = 0; S.sit(1, .47); sPh.visible = true; holdPhone(S, 1); S.head.rotation.x = .3; S.face({ happy: 1 }); if (i >= 4) { S.head.rotation.x = .05; } }
+    else if (t >= CUT_BACK && t < CUT_PAY) { walkPath(S, DEBT_IN, t, CUT_BACK - .2, 1.45); S.face({ happy: 1 }); }
+    else if (t >= CUT_PAY && t < CUT_END) { S.root.position.copy(DTAB); S.root.rotation.y = Math.PI; sPh.visible = true; holdPhone(S, 1); S.face({ happy: 1 }); const tap = ease(clamp((t - T.nes + .4) / .3)) * (1 - ease(clamp((t - T.nes) / .3))); S.AR.sh.rotation.x -= tap * .25;
+      if (t > T.nes + .2) { sPh.visible = false; box.visible = true; S.AL.sh.rotation.x = -.9; S.AL.el.rotation.x = -.6; box.rotation.set(-Math.PI / 2 + .5, 0, 0); } }
+    else if (t >= CUT_END) { walkPath(S, [V(.3, 0, -1.0), V(.6, 0, 5.2)], t, CUT_END - .2, 1.0); S.face({ happy: 1 }); box.visible = true; S.AL.sh.rotation.x = -.5; S.AL.el.rotation.x = -.9; box.rotation.set(-Math.PI / 2 + .3, 0, 0); }
+    // ---- passers-by (line 4) + crowd
+    NPCW.forEach(({ h, pts, v, t0 }, k) => { h.root.visible = i === 4 || (i === 3 && t > L[4].t0 - 1); if (!h.root.visible) return; walkPath(h, pts, t, t0, v); const lit = t > FR_T(k); h.face({ happy: lit ? 1 : 0 }); if (lit && t < FR_T(k) + 1.2) holdPhone(h, ease(clamp((t - FR_T(k)) / .3))); });
     let nRing = 0; NPCW.forEach(({ h }, k) => { if (!h.root.visible || t < FR_T(k)) return; dm.position.set(h.root.position.x, .03, h.root.position.z); dm.rotation.set(-Math.PI / 2, 0, 0); dm.scale.setScalar(back(clamp((t - FR_T(k)) / .35), 2)); dm.updateMatrix(); rings.setMatrixAt(nRing++, dm.matrix); });
-    const crowdOn = i === 3 && t > T.fin - .8; crowdB.visible = crowdH.visible = crowdOn;
+    const crowdOn = i === 4 && t > T.fin - .8; crowdB.visible = crowdH.visible = crowdOn;
     if (crowdOn) { CRP.forEach((p, k) => { const a = clamp((t - (T.fin - .8) - k * .006) / .4), ph = t * 1.3 + k, x = p.x + Math.sin(ph) * .3; dm.position.set(x, .62 * a, p.z); dm.rotation.set(0, 0, 0); dm.scale.set(1, Math.max(.01, a), 1); dm.updateMatrix(); crowdB.setMatrixAt(k, dm.matrix);
         dm.position.y = 1.32 * a + .15; dm.scale.setScalar(Math.max(.01, a)); dm.updateMatrix(); crowdH.setMatrixAt(k, dm.matrix);
         if (t > T.fin + k * .012) { dm.position.set(x, .04, p.z); dm.rotation.set(-Math.PI / 2, 0, 0); dm.scale.setScalar(back(clamp((t - T.fin - k * .012) / .3), 2) * 1.2); dm.updateMatrix(); if (nRing < NCR + 10) rings.setMatrixAt(nRing++, dm.matrix); } });
       crowdB.instanceMatrix.needsUpdate = true; crowdH.instanceMatrix.needsUpdate = true; }
     rings.count = nRing; rings.instanceMatrix.needsUpdate = true;
-    // ---- flying coins
     let nf = 0; const sChest = V(BX, 1.0, BZ + .2);
-    if (i === 3) NPCW.forEach(({ h }, k) => { const t0 = FR_T(k) + .3, u = clamp((t - t0) / .8); if (t < t0 || u >= 1) return; const p = h.root.position.clone().add(V(0, 1.3, 0)).lerp(sChest, ease(u)); p.y += Math.sin(Math.PI * u) * 1.2; dm.position.copy(p); dm.rotation.set(t * 6 + k, t * 4, 0); dm.scale.setScalar(1); dm.updateMatrix(); FLY.setMatrixAt(nf++, dm.matrix); });
+    if (i === 4) NPCW.forEach(({ h }, k) => { const t0 = FR_T(k) + .3, u = clamp((t - t0) / .8); if (t < t0 || u >= 1) return; const p = h.root.position.clone().add(V(0, 1.3, 0)).lerp(sChest, ease(u)); p.y += Math.sin(Math.PI * u) * 1.2; dm.position.copy(p); dm.rotation.set(t * 6 + k, t * 4, 0); dm.scale.setScalar(1); dm.updateMatrix(); FLY.setMatrixAt(nf++, dm.matrix); });
     if (crowdOn) for (let k = 0; k < 60; k++) { const p0 = CRP[k], t0 = T.fin + k * .02, u = clamp((t - t0) / 1.0); if (t < t0 || u >= 1) continue; const p = V(p0.x, 1.5, p0.z).lerp(sChest, ease(u)); p.y += Math.sin(Math.PI * u) * 2.5; dm.position.copy(p); dm.rotation.set(t * 6 + k, t * 4, 0); dm.scale.setScalar(1.6); dm.updateMatrix(); FLY.setMatrixAt(nf++, dm.matrix); }
-    if (i === 4 && t < CUT_PAY) for (let k = 0; k < 110 && nf < 120; k++) { const a0 = clamp((t - T.tre - k * .006) / .4); if (a0 <= 0) continue; const ang = hash(k) * TAU + (t - T.tre) * (2.2 + hash(k + 1)), r = .55 + hash(k + 2) * .5, y = .2 + ((hash(k + 3) * 2.4 + (t - T.tre) * .9) % 2.4);
-      dm.position.set(BX + Math.cos(ang) * r, y, BZ + .3 + Math.sin(ang) * r); dm.rotation.set(t * 5 + k, ang, 0); dm.scale.setScalar(a0); dm.updateMatrix(); FLY.setMatrixAt(nf++, dm.matrix); }
-    FLY.count = nf; FLY.instanceMatrix.needsUpdate = true;
-    glow.visible = i === 4 && t < CUT_PAY; if (glow.visible) { glow.position.set(BX, 1.2, BZ + .3); glow.scale.setScalar(3.4); glow.material.opacity = .45 * ease(clamp((t - T.tre) / .5)); }
-    bCoin.material = BMAT; bCoin.visible = i === 1 && t > T.bud - .35; if (bCoin.visible) { const a = back(clamp((t - T.bud + .35) / .45), 2); bCoin.position.set(BX + .05, 1.55 + Math.sin(t * 2) * .02, BZ + .35); bCoin.scale.setScalar(.75 * a); bCoin.rotation.set(Math.PI / 2, 0, (t - T.bud) * 3); }
-    const pa = i === 2 ? A(t, L[2].t0 - .1, .4) * (1 - clamp((t - L[3].t0 + .4) / .3)) : 0; bigPh.visible = pa > 0; dim.visible = pa > 0; dim.material.opacity = .55 * clamp(pa);
-    if (bigPh.visible) { const k = back(clamp(pa), 1.8); bigPh.position.set(0, -.11, -1.7); bigPh.scale.setScalar(.84 * k); bigPh.rotation.set(Math.sin(t * 1.1) * .04, (1 - clamp(pa)) * -.9 + Math.sin(t * .8) * .06, (1 - clamp(pa)) * .2); scrSteps(bScr.g, t, T.cod, T.acq, T.c50, true); bScr.tx.needsUpdate = true; }
+    FLY.count = nf; FLY.instanceMatrix.needsUpdate = true; glow.visible = false;
+    bCoin.material = BMAT; bCoin.visible = i === 2 && t > T.bud - .35; if (bCoin.visible) { const a = back(clamp((t - T.bud + .35) / .45), 2); bCoin.position.set(BX + .05, 1.6 + Math.sin(t * 2) * .02, BZ + .35); bCoin.scale.setScalar(.75 * a); bCoin.rotation.set(Math.PI / 2, 0, (t - T.bud) * 3); }
+    const pa = i === 3 ? A(t, L[3].t0 - .1, .4) * (1 - clamp((t - L[4].t0 + .4) / .3)) : 0; bigPh.visible = pa > 0; dim.visible = pa > 0; dim.material.opacity = .55 * clamp(pa);
+    if (bigPh.visible) { const k = back(clamp(pa), 1.8); bigPh.position.set(0, -.11, -1.7); bigPh.scale.setScalar(.84 * k); bigPh.rotation.set(Math.sin(t * 1.1) * .04, (1 - clamp(pa)) * -.9 + Math.sin(t * .8) * .06, (1 - clamp(pa)) * .2); scrSteps(bScr.g, t, L[3].t0 + .05, T.acq, T.c50, true); bScr.tx.needsUpdate = true; }
     cam(t); setViews([{ cam: camM, ...FULL }]);
-    if (i === 4 && t > T.sen) coinRain(rain, t, T.sen - .2, A(t, T.sen, .3), W / H); else rain.visible = false;
+    if (i === 5 && t > T.nes) coinRain(rain, t, T.nes - .2, A(t, T.nes, .3), W / H); else rain.visible = false;
     draw();
 
     // ---------- overlay ----------
     X.setTransform(SC, 0, 0, SC, 0, 0); X.globalAlpha = 1; X.clearRect(0, 0, W, H);
-    if (i === 0) { if (t > T.ind - .1) tag('36 RATE DA 41,64 €', 540, 1560, A(t, T.ind - .05, .3), RED, 62);
-      if (t > T.iph - .15) { const a = A(t, T.iph - .15, .3), s2 = back(clamp(a), 2.2); X.save(); X.translate(540, 1400); X.rotate(-.04); X.scale(s2, s2); X.font = "150px 'Lilita One'"; X.textAlign = 'center'; X.textBaseline = 'middle'; X.lineWidth = 20; X.strokeStyle = OUT; X.strokeText('1.499 €', 0, 0); X.fillStyle = '#ffffff'; X.fillText('1.499 €', 0, 0); X.restore(); }
-      if (t > T.pro) stamp('DEBITO', 540, 1720, A(t, T.pro, .25), '#d32f2f'); }
-    if (i === 1) { neon('PERSONE INTELLIGENTI', 540, 1450, 82, GOLD, A(t, T.int - .1, .3)); if (t > T.bud - .2) tag('CONTO BUDDY', 540, 1610, A(t, T.bud - .15, .3), OUT, 78, GOLD); }
-    if (i === 2 && t > T.c50) confetti(t, T.c50, 40);
-    if (i === 3) { codeCard(560, 345, .5, 1, t); const n = t < T.fin ? NPCW.filter((w, k) => t > FR_T(k) + .9).length : Math.min(100, 8 + Math.floor(92 * ease(clamp((t - T.fin) / (T.cen + .4 - T.fin))))); if (t > T.c50b - .1) tag('+50 € PER OGNI AMICO', 540, 1500, A(t, T.c50b - .1, .3), GREEN, 58);
+    if (ff) { const a = clamp((t - FF0) / .3) * (1 - clamp((t - FF1 + .2) / .2)); X.fillStyle = `rgba(60,30,10,${.28 * a})`; X.fillRect(0, 0, W, H); const g = X.createRadialGradient(540, 960, 300, 540, 960, 1100); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, `rgba(0,0,0,${.55 * a})`); X.fillStyle = g; X.fillRect(0, 0, W, H); }
+    if (t >= FF1 && t < FF1 + .35) { X.fillStyle = `rgba(255,255,255,${1 - (t - FF1) / .35})`; X.fillRect(0, 0, W, H); }
+    if (i === 0) { if (t > T.mil - .1) { const a = A(t, T.mil - .1, .3), s2 = back(clamp(a), 2.2); X.save(); X.translate(540, 1400); X.rotate(-.04); X.scale(s2, s2); X.font = "150px 'Lilita One'"; X.textAlign = 'center'; X.textBaseline = 'middle'; X.lineWidth = 20; X.strokeStyle = OUT; X.strokeText('1.499 €', 0, 0); X.fillStyle = '#ffffff'; X.fillText('1.499 €', 0, 0); X.restore(); }
+      if (t > T.opp - .1) tag('OPPURE 36 RATE', 540, 1580, A(t, T.opp - .1, .3), RED, 66); if (t > T.com - .1) tag('"COMODE"', 540, 1720, A(t, T.com - .1, .3), OUT, 54, GOLD); }
+    if (i === 1) { if (t < FF0) tag('FIRMA QUI?', 540, 1560, A(t, T.fir - .1, .3), OUT, 66, GOLD);
+      if (ff) { tag('TRA 36 MESI...', 540, 470, A(t, FF0, .3), OUT, 60, '#fff'); if (t > T.mes - .1 && t < CUT_WALL) { const n = Math.min(36, 1 + Math.floor(35 * clamp((t - T.mes) / (CUT_WALL - T.mes)))); tag('RATA ' + n + '/36', 540, 1500, A(t, T.mes - .1, .3), RED, 84); tag(String(2027 + Math.floor((n - 1) / 12)), 540, 1660, A(t, T.mes, .3), OUT, 60, GOLD); }
+        if (t > CUT_WALL) { tag('RATA 36/36', 540, 1500, 1, RED, 70); if (t > T.i21 - .2) stamp('È USCITO IL 21', 540, 1680, A(t, T.i21 - .2, .25), '#7a5cff'); } } }
+    if (i === 2) { if (t > T.pos - .1 && t < CUT_OUT) neon('NO, ASPETTA.', 540, 1500, 100, GOLD, A(t, T.pos - .1, .3)); if (t > T.bud - .2) tag('CONTO BUDDY', 540, 1560, A(t, T.bud - .15, .3), OUT, 78, GOLD); if (t > T.cod - .1) tag('+ CODICE AMICO', 540, 1700, A(t, T.cod - .1, .3), GREEN, 56); }
+    if (i === 3 && t > T.c50) confetti(t, T.c50, 40);
+    if (i === 4) { codeCard(560, 345, .5, 1, t); const n = t < T.fin ? NPCW.filter((w, k) => t > FR_T(k) + .9).length : Math.min(100, 8 + Math.floor(92 * ease(clamp((t - T.fin) / (T.cen + .4 - T.fin))))); if (t > T.c50b - .1) tag('+50 € PER OGNI AMICO', 540, 1500, A(t, T.c50b - .1, .3), GREEN, 58);
       tag('AMICI: ' + n, 540, 1640, A(t, FR_T(0) + .8, .3), OUT, 66, GOLD); if (t > T.cen - .2) tag('FINO A 100 AMICI', 540, 1780, A(t, T.cen - .2, .3), OUT, 54, '#fff'); }
-    if (i === 4 && t >= CUT_PAY) { tag('PAGATO IN UNA VOLTA', 540, 1660, A(t, T.pag - .1, .3), GREEN, 60); }
-    if (i === 4 && t < CUT_PAY) { tag('30 AMICI', 540, 470, A(t, T.tre - .1, .3), OUT, 64, GOLD); if (t > T.mil - .1) { const v = 1500 * eo(clamp((t - T.mil) / .7)); tag(Math.round(v / 10) * 10 + ' €', 540, 610, A(t, T.mil - .1, .3), GREEN, 110); if (t < CUT_PAY) confetti(t, T.mil, 40); }
-    }
-    if (i === 4) { if (t > T.sen - .1) stamp('SENZA RATE', 540, 1500, A(t, T.sen - .1, .25), '#22b462'); }
-    if (i === 5) { confetti(t, l.t0, 30); codeEnd(t, { ...l, t0: T.code - .1 }, codeCard); }
+    if (i === 5) { tag('UN MESE DOPO', 540, 470, A(t, L[5].t0, .3) * (t < CUT_PAY ? 1 : 0), OUT, 64, GOLD); if (t > T.qua - .1) bubble('Quante rate?', 380, 640, A(t, T.qua - .1, .25)); if (t > T.nes - .1) { stamp('NESSUNA', 540, 1500, A(t, T.nes - .1, .25), '#22b462'); tag('PAGATO', 540, 1680, A(t, T.nes + .1, .3), GREEN, 70); } }
+    if (i === 6) { confetti(t, l.t0, 30); codeEnd(t, { ...l, t0: T.code - .1 }, codeCard); }
     vignette(); captions(X, t, CH, { y: 215, stroke: OUT });
   }
+  function bubble(s, x, y, a) { if (a <= 0) return; const k = back(clamp(a), 2.2); X.save(); X.translate(x, y); X.scale(k, k); X.font = "64px 'Lilita One'"; const w = X.measureText(s).width + 70; X.fillStyle = '#fff'; X.strokeStyle = OUT; X.lineWidth = 7;
+    X.beginPath(); X.roundRect(-w / 2, -60, w, 120, 40); X.fill(); X.stroke(); X.beginPath(); X.moveTo(w / 2 - 90, 56); X.lineTo(w / 2 - 30, 110); X.lineTo(w / 2 - 50, 56); X.fill(); X.fillStyle = OUT; X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillText(s, 0, 4); X.restore(); }
   function stamp(s, x, y, a, col) { if (a <= 0) return; const k = lerp(2.2, 1, eo(clamp(a))); X.save(); X.translate(x, y); X.rotate(-.08); X.scale(k, k); X.globalAlpha = clamp(a * 2); X.font = "90px 'Lilita One'"; X.textAlign = 'center'; X.textBaseline = 'middle';
     const w = X.measureText(s).width + 80; X.fillStyle = 'rgba(255,255,255,.92)'; X.beginPath(); X.roundRect(-w / 2, -76, w, 152, 24); X.fill(); X.strokeStyle = col; X.lineWidth = 14; X.stroke(); X.fillStyle = col; X.fillText(s, 0, 8); X.restore(); }
   const EV = [{ t: 0, type: 'whoosh' }]; const at = (t, type) => EV.push({ t, type });
-  at(.25, 'whoosh'); at(CUT_IN, 'whoosh'); at(T.ind - .05, 'pop'); at(T.iph - .15, 'cash'); at(T.pro - .2, 'thud'); at(T.pro, 'snap'); at(CUT_S, 'whoosh'); at(T.int - .1, 'ding'); at(T.bud - .2, 'cash');
-  at(L[2].t0 - .1, 'whoosh'); at(T.cod, 'click'); at(T.acq, 'pop'); at(T.c50, 'cash'); NPCW.forEach((w, k) => { at(FR_T(k), 'pop'); at(FR_T(k) + 1.1, 'coin'); }); at(T.fin, 'whoosh'); at(T.cen, 'ding');
-  at(T.tre, 'whoosh'); at(T.mil, 'cash'); at(CUT_PAY, 'whoosh'); at(T.pag - .1, 'ding'); at(T.sen - .1, 'snap'); at(wt(L[5], /link/i), 'ding');
+  at(.25, 'whoosh'); at(CUT_IN, 'whoosh'); at(T.mil - .1, 'cash'); at(T.opp - .1, 'pop'); at(T.com - .1, 'pop'); at(T.fir - .1, 'pop'); at(FF0, 'whoosh'); at(T.mes - .2, 'thud'); at(T.mes, 'snap'); at(CUT_WALL, 'whoosh'); at(T.i21 - .2, 'snap');
+  at(FF1, 'snap'); at(T.pos - .1, 'ding'); at(CUT_OUT, 'whoosh'); at(T.bud - .2, 'cash'); at(L[3].t0 - .1, 'whoosh'); at(T.acq, 'pop'); at(T.c50, 'cash'); NPCW.forEach((w, k) => { at(FR_T(k), 'pop'); at(FR_T(k) + 1.1, 'coin'); }); at(T.fin, 'whoosh'); at(T.cen, 'ding');
+  at(L[5].t0, 'whoosh'); at(CUT_PAY, 'whoosh'); at(T.qua - .1, 'pop'); at(T.nes - .1, 'snap'); at(T.nes + .1, 'cash'); at(wt(L[6], /link/i), 'ding');
   EV.sort((a, b) => a.t - b.t);
   Object.assign(window, { DUR: TL.dur, render, EV, TEXTS: () => [] });
   Promise.all(["40px 'Lilita One'", "700 40px 'JB Mono'"].map(f => document.fonts.load(f))).then(() => document.fonts.ready).then(() => {
-    drawCoin(); drawBall(); drawRib(); termMode = -1; drawTerm(0); drawWallScr(0, 0); { const g = dispT.g; g.fillStyle = '#fff'; g.font = "40px 'Lilita One'"; g.textAlign = 'center'; g.fillText('12:30', 64, 70); dispT.tx.needsUpdate = true; }
+    drawCoin(); drawBall(); drawRib(); drawCon(); termMode = -1; drawTerm(0); drawWallScr(0, 0); { const g = dispT.g; g.fillStyle = '#fff'; g.font = "40px 'Lilita One'"; g.textAlign = 'center'; g.fillText('12:30', 64, 70); dispT.tx.needsUpdate = true; }
     render(0); window.READY = true; });
 });
