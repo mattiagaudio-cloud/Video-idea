@@ -100,7 +100,7 @@ vb = np.zeros((N, 2)); add(vb, v, 0.0, 1.0, 0.0)
 venv = uniform_filter1d(np.abs(vb[:, 0]), int(.08 * SR)); duck = 1 - .5 * np.clip(venv / .05, 0, 1)
 mix = vb + fx * duck[:, None]
 bp_ = os.path.join(HERE, 'audio/bgm.wav')   # original music + ambience (shared-music/bgm.py), ducked under the voice
-if os.path.exists(bp_):
+if os.path.exists(bp_) and not os.environ.get('NOBGM'):
     import soundfile as sf; bg, bsr = sf.read(bp_, always_2d=True); bg = bg[:N]; bg = np.pad(bg, ((0, N - len(bg)), (0, 0)))
     mix = mix + bg * .65 * (1 - .45 * np.clip(venv / .05, 0, 1))[:, None]
 fp_ = os.path.join(HERE, 'audio/foley.wav')  # theme foley (shared-music/foley.py), only lightly ducked
