@@ -134,7 +134,7 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
     if (i === 1 && t < T.apr - .1) { tag('SALDO: 0,00 €', 540, 1480, A(t, T.vuo - .15, .3), RED, 84); neon('MA...', 540, 1660, 110, GOLD, A(t, T.tra, .3)); }
     if (i === 2 && t > T.c50 - .1) { tag('+50 €', 540, 1420, A(t, T.c50, .3), GREEN, 120); confetti(t, T.c50, 40); tag('= 1 REGALO', 540, 1580, A(t, giftT[0], .3), OUT, 58, GOLD); }
     if (i === 3) { codeCard(560, 345, .5, 1, t); notes(t); const n = FRN.filter((f, k) => t > giftT[k + 1]).length; tag('REGALI: ' + (1 + n), 540, 1760, A(t, frT(0), .3), OUT, 60, GOLD); }
-    if (i === 4) { const v = t < T.c350 ? 0 : 350 * eo(clamp((t - T.c350) / .6)); tag('6 AMICI', 540, 470, A(t, T.sei - .1, .3), OUT, 60, GOLD); if (t > T.c350 - .1) tag(Math.round(v / 10) * 10 + ' €', 540, 600, A(t, T.c350 - .1, .3), GREEN, 104);
+    if (i === 4) { tag('REGALI: 7', 540, 520, A(t, l.t0, .3), OUT, 64, GOLD);
       if (t > T.c350) confetti(t, T.c350, 40); if (t > T.fat - .3) stamp('REGALI FATTI', 540, 1460, A(t, T.fat - .2, .25), '#22b462'); if (t > T.sette - .2) tag('E MANCANO ANCORA 7 GIORNI', 540, 1660, A(t, T.sette - .2, .3), OUT, 50, GOLD); }
     if (i === 5) { confetti(t, l.t0, 30); codeEnd(t, { ...l, t0: T.code - .1 }, codeCard); }
     vignette(); captions(X, t, CH, { y: 215, stroke: OUT });
