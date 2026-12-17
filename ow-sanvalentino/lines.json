@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l00",
+  "text": "A San Valentino quest'anno, la cena romantica te la paga Buddy.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Candele, rose, il ristorante più bello della città... poi arriva il conto.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "La persona normale paga in silenzio, e mangia pasta in bianco per tutto febbraio.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "La persona furba, invece, apre un conto Buddy con un codice amico, e fa un acquisto di almeno dieci euro con la carta Buddy.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "E sai cosa succede dopo? Gli arrivano cinquanta euro di bonus.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Cinquanta euro: la cena è pagata. E se anche la tua dolce metà usa il tuo codice, altri cinquanta.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Però muoviti: la promo vale solo fino al venti gennaio.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l07",
+  "text": "Il codice è sullo schermo, e lo trovi anche nel link in bio.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ }
+]
