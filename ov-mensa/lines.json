@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l00",
+  "text": "Sei alla mensa dell'Unical, col vassoio pieno... e alla cassa, la carta viene rifiutata.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Dietro di te, una fila di studenti che sbuffa.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "La persona normale lascia il vassoio, e pranza con un pacchetto di crackers.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "La persona furba, invece, apre un conto Buddy con un codice amico, e fa un acquisto di almeno dieci euro con la carta Buddy.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "E sai cosa succede dopo? Gli arrivano cinquanta euro di bonus.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Cinquanta euro: pranzi pagati per settimane. E per ogni compagno di corso che usa il suo codice, altri cinquanta.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Stessa mensa, stesso vassoio. Ma lui, alla cassa, non trema più.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l07",
+  "text": "Il codice è sullo schermo, e lo trovi anche nel link in bio.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ }
+]
