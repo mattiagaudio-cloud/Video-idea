@@ -27,7 +27,7 @@ function calendar(t, a, t0) { if (a <= 0) return; const k = back(clamp(a), 1.8);
   X.fillStyle = '#9a7a7a'; X.font = "44px 'Lilita One'"; X.fillText('ultimo giorno', 0, 200); X.restore(); }
 fetch('timeline.json').then(r => r.json()).then(TL => {
   const L = TL.lines, CH = chunks(L);
-  const T = { sv: wt(L[0], /Valentino/), cena: wt(L[0], /cena/), bud: wt(L[0], /Buddy/), can: wt(L[1], /Candele/), ros: wt(L[1], /rose/), ris: wt(L[1], /ristorante/), con: wt(L[1], /conto/),
+  const T = { sv: wt(L[0], /Valentino/), cena: wt(L[0], /cena/), bud: wt(L[0], /Buddy|gratis/), can: wt(L[1], /Candele/), ros: wt(L[1], /rose/), ris: wt(L[1], /ristorante/), con: wt(L[1], /conto/),
     sil: wt(L[2], /silenzio/), pas: wt(L[2], /pasta/), feb: wt(L[2], /febbraio/), apr: wt(L[3], /apre/), cod: wt(L[3], /codice/), acq: wt(L[3], /acquisto/), die: wt(L[3], /dieci/), car: wt(L[3], /carta/, 1),
     sai: wt(L[4], /sai/), arr: wt(L[4], /arrivano/), b50: wt(L[4], /cinquanta/), c5: wt(L[5], /Cinquanta/), pag: wt(L[5], /pagata/), dol: wt(L[5], /dolce/), alt: wt(L[5], /altri/), muo: wt(L[6], /muoviti/), ven: wt(L[6], /venti/) };
   function render(t) {
@@ -57,9 +57,9 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
     draw(t);
     // ---------- overlay ----------
     X.setTransform(SC, 0, 0, SC, 0, 0); X.globalAlpha = 1; X.clearRect(0, 0, W, H);
-    if (i === 0) { bigWord('SAN VALENTINO', 540, 430, A(t, T.sv - .1, .4), PINK, 120); heart2d(540, 590, 70, RUBY, A(t, T.sv + .2, .3)); if (t > T.bud - .1) tag('TE LA PAGA BUDDY', 540, 760, A(t, T.bud - .1, .3), RUBY, 76); }
-    if (i === 1 && t > T.con - .1) tag('IL CONTO: 142 €', 540, 430, A(t, T.con - .1, .3), '#2a1018', 84);
-    if (i === 2 && t > T.sil - .1 && !pasta) bigWord('−142 €', 540, 300, A(t, T.sil - .1, .3), '#ff3b3b', 150);
+    if (i === 0) { bigWord('SAN VALENTINO', 540, 430, A(t, T.sv - .1, .4), PINK, 120); heart2d(540, 590, 70, RUBY, A(t, T.sv + .2, .3)); if (t > T.bud - .1) tag(/gratis/i.test(L[0].text) ? 'LA CENA È GRATIS' : 'TE LA PAGA BUDDY', 540, 760, A(t, T.bud - .1, .3), RUBY, 76); }
+    if (i === 1 && t > T.con - .1) tag('IL CONTO: 98 €', 540, 430, A(t, T.con - .1, .3), '#2a1018', 84);
+    if (i === 2 && t > T.sil - .1 && !pasta) bigWord('−98 €', 540, 300, A(t, T.sil - .1, .3), '#ff3b3b', 150);
     if (i === 2 && pasta) { tag('FEBBRAIO:', 540, 380, A(t, T.pas - .1, .3), '#2a1018', 70); tag('PASTA IN BIANCO', 540, 500, A(t, T.pas + .1, .3), '#ff3b3b', 84); }
     if (i === 3) stepsPanel(t, A(t, L[3].t0 - .05, .35), [[T.apr, 'Conto Buddy', 'con un codice amico'], [T.acq, 'Acquisto ≥ 10 €', 'con la carta Buddy'], [L[3].t1 - .3, '+50 € di bonus', 'la cena è servita']], 330);
     if (i === 4 && t > T.b50 - .1) bigWord('+50 €', 540, 470, A(t, T.b50 - .1, .3), '#4ade80', 190);

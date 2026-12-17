@@ -64,8 +64,8 @@ function carTop(x, y, s, rot) { X.save(); X.translate(x, y); X.rotate(rot); X.sc
   X.restore(); }
 function smoke(t, pts) { pts.forEach(([x, y, t0], k) => { const u = t - t0; if (u < 0 || u > 1.6) return; X.save(); X.globalAlpha = .55 * (1 - u / 1.6); X.fillStyle = '#e8e8ec'; X.beginPath(); X.arc(x + Math.sin(k) * u * 60, y - u * 40, 40 + u * 90, 0, 7); X.fill(); X.restore(); }); }
 // ---------- social comments ----------
-const COM = [['@marco_f1', 'Errore da principiante'], ['@giuly.99', 'Torna ai kart'], ['@ilprofessore', 'Io l\'avrei tenuta'], ['@pitwall_tifoso', 'Sopravvalutato'], ['@luca_gp', 'Che disastro'], ['@sara.box', 'Lo sapevo'],
-  ['@divano_racing', 'Rimandatelo in F2'], ['@ingegnere_da_bar', 'Bastava frenare dopo'], ['@zio_ferruccio', 'Ai miei tempi…'], ['@tifo_ultras', 'Vergogna'], ['@expert2000', 'Troppo giovane'], ['@nonno_gino', 'Io guido meglio']];
+const COM = [['@marco_f1', 'Mi è caduto un mito'], ['@giuly.99', 'Pensa a guidare'], ['@ilprofessore', 'Ma che c\'entra?'], ['@pitwall_tifoso', 'Bravo Kimi!'], ['@luca_gp', 'Unfollow'], ['@sara.box', 'Lasciatelo stare'],
+  ['@divano_racing', 'Delusione totale'], ['@ingegnere_da_bar', 'Io lo sapevo'], ['@zio_ferruccio', 'Ai miei tempi…'], ['@tifo_ultras', 'Vergogna!'], ['@expert2000', 'Ha fatto bene'], ['@nonno_gino', 'Che polemica inutile']];
 function card(x, y, s, rot, k, a) { if (a <= 0) return; const q = back(clamp(a), 2.2); X.save(); X.translate(x, y); X.rotate(rot); X.scale(s * q, s * q); const [u, m] = COM[k % COM.length];
   X.fillStyle = 'rgba(0,0,0,.2)'; X.beginPath(); X.roundRect(-246, -56, 500, 124, 24); X.fill(); X.fillStyle = '#ffffff'; X.strokeStyle = INK; X.lineWidth = 5; X.beginPath(); X.roundRect(-250, -64, 500, 124, 24); X.fill(); X.stroke();
   X.fillStyle = ['#e0533d', '#2f6fed', '#f4c518', '#19c3b1', '#9b7cf0'][k % 5]; X.beginPath(); X.arc(-190, -4, 36, 0, 7); X.fill(); X.textAlign = 'left'; X.textBaseline = 'middle';
@@ -74,32 +74,47 @@ function card(x, y, s, rot, k, a) { if (a <= 0) return; const q = back(clamp(a),
 function flood(t, t0, n, rate = .16, y0 = 260, yh = 1100) { for (let k = 0; k < n; k++) { const tk = t0 + k * rate; if (t < tk) break; card(140 + h1(k * 3) * 800, y0 + h1(k * 7 + 1) * yh, .9 + h1(k) * .25, (h1(k + 5) - .5) * .25, k, (t - tk) / .25); } }
 function counterBadge(t, t0, a) { if (a <= 0) return; const n = Math.floor(Math.min(1, (t - t0) / 2.2) ** 2 * 12483); const q = back(clamp(a), 2); X.save(); X.translate(540, 1650); X.scale(q, q); rr(-280, -60, 560, 120, 60, '#e0353d');
   X.fillStyle = '#fff'; X.font = "64px 'Lilita One'"; X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillText(n.toLocaleString('it-IT') + ' commenti', 0, 4); X.restore(); }
+// ---------- the video message (faceless pilot with cap + trophy, no team marks) ----------
+function cup(x, y, s) { X.save(); X.translate(x, y); X.scale(s, s); X.lineWidth = 5; X.strokeStyle = INK; X.fillStyle = '#f2c230';
+  X.beginPath(); X.moveTo(-60, -120); X.lineTo(60, -120); X.bezierCurveTo(60, -40, 30, -10, 12, 0); X.lineTo(12, 40); X.lineTo(-12, 40); X.lineTo(-12, 0); X.bezierCurveTo(-30, -10, -60, -40, -60, -120); X.closePath(); X.fill(); X.stroke();
+  X.beginPath(); X.arc(-62, -90, 22, 1.2, 4.9); X.stroke(); X.beginPath(); X.arc(62, -90, 22, -1.8, 1.9); X.stroke(); rr(-40, 40, 80, 24, 4, '#3a2a1a', 4); rr(-55, 64, 110, 26, 4, '#3a2a1a', 4);
+  X.fillStyle = 'rgba(255,255,255,.5)'; X.fillRect(-40, -110, 12, 70); X.restore(); }
+function pilotBust(x, y, s, t, wave) { X.save(); X.translate(x, y); X.scale(s, s); X.lineWidth = 6; X.strokeStyle = INK;
+  X.beginPath(); X.moveTo(-230, 300); X.bezierCurveTo(-230, 120, -140, 60, 0, 60); X.bezierCurveTo(140, 60, 230, 120, 230, 300); X.closePath(); X.fillStyle = '#e9ecf0'; X.fill(); X.stroke();
+  X.fillStyle = TEAL; X.fillRect(-12, 70, 24, 230); X.fillStyle = '#2a2d33'; X.beginPath(); X.moveTo(-50, 62); X.lineTo(0, 120); X.lineTo(50, 62); X.closePath(); X.fill();
+  X.beginPath(); X.ellipse(0, -40, 95, 115, 0, 0, 7); X.fillStyle = '#9a9ca2'; X.fill(); X.stroke();
+  X.beginPath(); X.ellipse(0, -110, 102, 60, 0, Math.PI, 0); X.fillStyle = '#f4f4f6'; X.fill(); X.stroke(); X.beginPath(); X.ellipse(70, -112, 80, 18, -.1, 0, 7); X.fillStyle = TEAL; X.fill(); X.stroke();
+  const a = wave ? Math.sin(t * 9) * .35 : 0; X.save(); X.translate(-190, 140); X.rotate(-1.95 + a); X.lineCap = 'round'; X.strokeStyle = INK; X.lineWidth = 64; X.beginPath(); X.moveTo(0, 0); X.lineTo(200, 0); X.stroke(); X.strokeStyle = '#e9ecf0'; X.lineWidth = 50; X.stroke();
+  X.beginPath(); X.arc(220, 0, 36, 0, 7); X.fillStyle = '#9a9ca2'; X.fill(); X.lineWidth = 6; X.strokeStyle = INK; X.stroke(); X.restore(); X.restore(); }
+function videoMsg(t, a, el) { if (a <= 0) return; const k = back(clamp(a), 1.6); X.save(); X.translate(540, 960); X.scale(k, k);
+  rr(-360, -660, 720, 1320, 70, '#111114'); X.save(); X.beginPath(); X.roundRect(-336, -636, 672, 1272, 52); X.clip();
+  const g = X.createLinearGradient(0, -636, 0, 636); g.addColorStop(0, '#1b2a55'); g.addColorStop(1, '#5a2a6a'); X.fillStyle = g; X.fillRect(-336, -636, 672, 1272);
+  for (let k2 = 0; k2 < 14; k2++) { X.fillStyle = `rgba(255,${180 + h1(k2) * 70},120,.35)`; X.beginPath(); X.arc(-320 + h1(k2 * 3) * 640, -560 + h1(k2 * 5) * 500, 14 + h1(k2) * 30, 0, 7); X.fill(); }
+  pilotBust(-60, 230, 1.15, t, true); cup(200, 330, 1.25);
+  X.fillStyle = 'rgba(0,0,0,.45)'; X.fillRect(-336, -636, 672, 110); if (Math.floor(t * 2) % 2) { X.fillStyle = '#ff2a2a'; X.beginPath(); X.arc(-280, -580, 16, 0, 7); X.fill(); }
+  X.fillStyle = '#fff'; X.font = "40px 'Lilita One'"; X.textAlign = 'left'; X.textBaseline = 'middle'; X.fillText('VIDEOMESSAGGIO', -250, -578); X.textAlign = 'right'; X.font = "700 36px 'JB Mono'"; X.fillText('00:' + String(Math.min(32, Math.floor(el * 4))).padStart(2, '0'), 310, -578);
+  X.restore(); X.restore(); }
 // ---------- sofa experts ----------
 const typing = (t, k) => ({ t: t + k, sit: 1, armR: [20 + Math.sin(t * 22 + k) * 6, -70, 'fist'], armL: [20 + Math.cos(t * 19 + k) * 6, -70, 'fist'], tilt: 8, hold: () => { rr(-34, -60, 68, 120, 12, '#18181c', 4); X.fillStyle = '#bcd2ff'; X.fillRect(-26, -50, 52, 96); } });
 function room(night) { X.fillStyle = night ? '#2a2f45' : '#e9dcc8'; X.fillRect(-400, -400, 1900, 2800); X.fillStyle = night ? '#1d2133' : '#c9b79c'; X.fillRect(-400, 1700, 1900, 600); }
 function tvF1(x, y, s, t) { X.save(); X.translate(x, y); X.scale(s, s); rr(-230, -150, 460, 280, 16, '#111114'); X.save(); X.beginPath(); X.rect(-215, -135, 430, 250); X.clip(); X.fillStyle = '#3a3d44'; X.fillRect(-215, -135, 430, 250); X.fillStyle = '#7cc26a'; X.fillRect(-215, -135, 430, 60);
   carTop(-60 + Math.sin(t) * 20, 10, .22, 1.57 + Math.sin(t * 2) * .2); X.restore(); rr(-30, 130, 60, 40, 4, '#111114'); X.restore(); }
 run({
-  KEY: /^(Kimi|Antonelli|blastato|opinione|errore|pista|commenti|esperti|divano|normale|serata|niente|furba|commentare|Buddy|codice|amico|acquisto|dieci|carta|succede|cinquanta|scrivono|risponde|bonus|link)$/i,
-  W: { kim: [0, /Kimi/], bla: [0, /blastato/], opi: [0, /opinione/], err: [1, /errore/], pis: [1, /pista/], mig: [1, /migliaia/], esp: [1, /esperti/], div: [1, /divano/],
-    ser: [2, /serata/], scr: [2, /scrivere/], gua: [2, /guadagna/], nie: [2, /niente/], c50: [5, /Cinquanta/], scri: [5, /scrivono/], ami: [5, /amico/], alt: [5, /altri/], ris: [6, /risponde/], fur: [6, /furbo/], bon: [6, /bonus/] },
+  KEY: /^(Kimi|Antonelli|blastato|videomessaggio|Meloni|commenti|politica|divano|normale|litigare|niente|furba|commentare|Buddy|codice|amico|acquisto|dieci|carta|succede|cinquanta|litigano|campione|incassa|bonus|link)$/i,
+  W: { kim: [0, /Kimi/], bla: [0, /blastato/], opi: [0, /opinione/], vid: [0, /videomessaggio/], sec: [1, /secondi/], mig: [1, /migliaia/], pol: [1, /politica/], div: [1, /divano/],
+    ser: [2, /serata/], scr: [2, /litigare/], gua: [2, /guadagna/], nie: [2, /niente/], c50: [5, /Cinquanta/], scri: [5, /litigano/], ami: [5, /amico/], alt: [5, /altri/], ris: [6, /campione/], fur: [6, /furbo/], bon: [6, /incassa/] },
   setup(c) { const { T } = c; c.FT = k => T.ami - .1 + k * .32; },
   cams: {
-    0: (t, { T }) => { const sh = t > T.bla - .05 && t < T.bla + .5 ? (1 - (t - T.bla) / .55) * 14 : 0; return [540 + Math.sin(t * 60) * sh, 1060 + Math.cos(t * 53) * sh, lerp(1.12, 1.0, ease(clamp(t / 1.2)))]; },
-    1: (t, { T }) => t < T.mig - .1 ? [540, lerp(1000, 960, ease(clamp((t - T.err + .3) / 1))), lerp(1.0, 1.08, ease(clamp((t - T.err) / 1.4)))] : [540, 960, 1],
+    0: (t, { T }) => { const sh = t > T.bla - .05 && t < T.bla + .5 ? (1 - (t - T.bla) / .55) * 14 : 0; return [540 + Math.sin(t * 60) * sh, 960 + Math.cos(t * 53) * sh, lerp(1.1, 1.0, ease(clamp(t / 1.5)))]; },
     6: (t, { T }) => t < T.fur - .15 ? [540, 1100, lerp(1.0, 1.08, ease(clamp((t - T.ris + .3) / 1.5)))] : [540, 1000, 1.02] },
-  s0(t) { trackSide(t, 1500); carSide(540, 1560, 1.25, t); },
+  s0(t) { X.fillStyle = '#1a1c24'; X.fillRect(-400, -400, 1900, 2800); videoMsg(t, A(t, 0, .35), t); },
   s1(t, { T }) {
-    if (t < T.mig - .1) { const u = clamp((t - T.err + .25) / 1.5), sp = ease(u); trackTop(t, (t * 1400) * (1 - sp * .7));
-      for (let k = 0; k < 6; k++) { const v = clamp(u - k * .05); if (v > 0) { X.strokeStyle = 'rgba(20,20,24,.55)'; X.lineWidth = 34; X.beginPath(); X.arc(540 + (k % 2 ? 60 : -60), 980, 220 * v + 40, 1.4, 1.4 + v * 3.2); X.stroke(); } }
-      const rot = sp * Math.PI * 2.25, x = 540 + Math.sin(sp * 3) * 120, y = 980 + sp * 60; smoke(t, Array.from({ length: 16 }, (_, k) => [x + Math.cos(rot + k) * 160, y + Math.sin(rot + k) * 160, T.err - .15 + k * .07]));
-      carTop(x, y, .95, rot); smoke(t, Array.from({ length: 6 }, (_, k) => [x + (h1(k) - .5) * 260, y + 120, T.err + k * .12])); }
-    else if (t < T.div - .15) { trackTop(t, 0); carTop(600, 1040, .95, Math.PI * 2.25); X.fillStyle = 'rgba(10,10,20,.45)'; X.fillRect(-400, -400, 1900, 2800); }
+    if (t < T.div - .15) { X.fillStyle = '#1a1c24'; X.fillRect(-400, -400, 1900, 2800); videoMsg(t, 1, t); if (t > T.mig - .1) { X.fillStyle = 'rgba(10,10,20,.45)'; X.fillRect(-400, -400, 1900, 2800); } }
     else { room(false); tvF1(540, 760, 1.1, t); sofa(540, 1800, 1.05, '#4a5a8a'); [[320, -1], [540, 0], [760, 1]].forEach(([x, k]) => figure('gray', x, 1720, .62, typing(t, k + 1))); }
   },
   s2(t, { T }) { room(true); moonWindow(850, 760, 1); sofa(470, 1800, .95, '#3a4560'); figure('gray', 470, 1720, .95, { ...typing(t, 0), face: t > T.gua ? { sad: 1 } : {} });
     clockTag(300, 640, 1, t < T.ser - .1 ? '21:00' : t < T.scr ? '23:40' : '02:17');
-    if (t > T.scr - .2) for (let k = 0; k < 4; k++) { const u = ((t - T.scr + .2) * .9 + k * .25) % 1; X.save(); X.globalAlpha = 1 - u; X.translate(560 + k * 30, 900 - u * 380); X.scale(.6, .6); rr(-110, -44, 220, 88, 22, '#ffffff'); X.fillStyle = INK; X.font = "44px 'Lilita One'"; X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillText('bla bla', 0, 3); X.restore(); } },
+    if (t > T.scr - .2) for (let k = 0; k < 4; k++) { const u = ((t - T.scr + .2) * .9 + k * .25) % 1; X.save(); X.globalAlpha = 1 - u; X.translate(560 + k * 30, 900 - u * 380); X.scale(.6, .6); rr(-110, -44, 220, 88, 22, '#ffffff'); X.fillStyle = INK; X.font = "44px 'Lilita One'"; X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillText('NO!!', 0, 3); X.restore(); } },
   s5(t, { FT, T }) { if (t < T.ami - .3) { room(false); sofa(260, 1800, .7, '#4a5a8a'); figure('gray', 260, 1750, .6, typing(t, 2)); rr(560, 1700, 520, 60, 10, '#8d939c');
       figure('wolf', 760, 1800, .9, { t, armR: [40, -80, 'fist'], armL: [8, 6, 'open'], face: { grin: 1 }, hold: () => { rr(-40, -150, 80, 150, 14, '#18181c', 5); X.fillStyle = '#e9fbef'; X.fillRect(-32, -140, 64, 130); X.fillStyle = '#15803d'; X.font = "28px 'Lilita One'"; X.textAlign = 'center'; X.fillText('+50', 0, -76); } });
       if (t > T.scri - .2) { X.save(); X.translate(260, 900); X.scale(.6, .6); rr(-110, -44, 220, 88, 22, '#ffffff'); X.fillStyle = INK; X.font = "44px 'Lilita One'"; X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillText('bla bla', 0, 3); X.restore(); } }
@@ -110,15 +125,15 @@ run({
   over(t, i, { T, FT }) {
     if (i === 0 && t > T.bla - .05) stamp('BLASTATO', 540, 380, A(t, T.bla - .05, .25), '#e0353d', -.08, 130);
     if (i === 0 && t > T.opi) flood(t, T.opi, 4, .2, 640, 360);
-    if (i === 1 && t > T.err - .1 && t < T.mig - .1) tag('ERRORE!', 540, 330, A(t, T.err - .1, .25), RED, 96);
+    if (i === 1 && t > T.sec - .1 && t < T.mig - .1) tag('POCHI SECONDI', 540, 220, A(t, T.sec - .1, .25), '#2b2b33', 80);
     if (i === 1 && t > T.mig - .1 && t < T.div - .15) { flood(t, T.mig - .1, 18, .11); counterBadge(t, T.mig - .1, A(t, T.mig, .3)); }
     if (i === 1 && t > T.div - .15) tag('ESPERTI DAL DIVANO', 540, 330, A(t, T.div - .1, .3), '#2b2b33', 76);
     if (i === 2 && t > T.gua - .1) tag('GUADAGNO: 0,00 €', 540, 330, A(t, T.gua - .1, .3), RED, 76);
     if (i === 5 && t > T.c50 - .1 && t < T.ami - .3) tag('+50 €', 760, 330, A(t, T.c50 - .1, .3), GREEN, 90);
     if (i === 5 && t > FT(0)) { const n = [0, 1, 2].filter(k => t > FT(k)).length; tag('+' + (50 + n * 50) + ' €', 540, 300, A(t, FT(0), .3), GREEN, 90); }
-    if (i === 6 && t < T.fur - .15 && t > T.ris - .1) tag('IN PISTA', 540, 330, A(t, T.ris - .1, .3), '#2b2b33', 80);
-    if (i === 6 && t > T.bon - .1) stamp('COL BONUS', 540, 330, A(t, T.bon - .1, .25), '#16a34a', -.06, 110); },
+    if (i === 6 && t < T.fur - .15 && t > T.ris - .1) { tag('CAMPIONE DEL MONDO', 540, 330, A(t, T.ris - .1, .3), '#2b2b33', 72); cup(900, 640, A(t, T.ris, .3) * .9); }
+    if (i === 6 && t > T.bon - .1) stamp('INCASSATO', 540, 330, A(t, T.bon - .1, .25), '#16a34a', -.06, 110); },
   capY: (t, i, { T }) => i === 0 || (i === 6 && t < T.fur - .15) ? 1820 : i === 1 && t < T.div - .15 ? 1820 : i === 5 || i === 6 ? 1560 : null,
-  ev(at, { T, FT }) { at(.05, 'zap'); at(T.bla - .05, 'thud'); at(T.opi, 'pop'); at(T.err - .2, 'zap'); at(T.err, 'whoosh'); for (let k = 0; k < 10; k++) at(T.mig - .1 + k * .2, 'pop');
+  ev(at, { T, FT }) { at(.05, 'zap'); at(T.bla - .05, 'thud'); at(T.opi, 'pop'); at(T.sec - .1, 'whoosh'); for (let k = 0; k < 10; k++) at(T.mig - .1 + k * .2, 'pop');
     at(T.div - .15, 'whoosh'); at(T.scr - .2, 'click'); at(T.gua - .1, 'thud'); at(T.c50, 'cash'); [0, 1, 2].forEach(k => { at(FT(k), 'pop'); at(FT(k) + .1, 'coin'); }); at(T.ris - .1, 'zap'); at(T.fur - .15, 'whoosh'); at(T.bon - .1, 'cash'); }
 });

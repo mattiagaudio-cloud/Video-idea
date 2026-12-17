@@ -110,9 +110,9 @@ export const BILL = new THREE.Group(); TB.add(BILL); BILL.position.set(0, .79, .
   BILL.rT = canvasTex(320, 480); const rc = mesh(new THREE.PlaneGeometry(.2, .3), new THREE.MeshStandardMaterial({ map: BILL.rT.tx, roughness: .9, emissive: '#ffffff', emissiveMap: BILL.rT.tx, emissiveIntensity: .05 }), V(0, .0075, 0), BILL, false); rc.rotation.x = -Math.PI / 2; }
 export function receipt(stamp = 0) { const g = BILL.rT.g, w = 320, h = 480; g.fillStyle = '#fbf7ef'; g.fillRect(0, 0, w, h); g.fillStyle = '#2a2020'; g.textBaseline = 'middle';
   g.font = "28px 'Lilita One'"; g.textAlign = 'center'; g.fillText('RISTORANTE', w / 2, 40); g.font = "20px 'Lilita One'"; g.fillStyle = '#9a7a7a'; g.fillText('14 febbraio · tavolo 2', w / 2, 70);
-  g.font = "700 19px 'JB Mono'"; g.fillStyle = '#2a2020'; [['Menu degustaz. x2', '90,00'], ['Vino rosso', '32,00'], ['Dolce cuore x2', '14,00'], ['Coperto x2', '6,00']].forEach(([a, b], k) => { g.textAlign = 'left'; g.fillText(a, 22, 120 + k * 36); g.textAlign = 'right'; g.fillText(b, w - 22, 120 + k * 36); });
+  g.font = "700 19px 'JB Mono'"; g.fillStyle = '#2a2020'; [['Menu degustaz. x2', '64,00'], ['Vino rosso', '20,00'], ['Dolce cuore x2', '10,00'], ['Coperto x2', '4,00']].forEach(([a, b], k) => { g.textAlign = 'left'; g.fillText(a, 22, 120 + k * 36); g.textAlign = 'right'; g.fillText(b, w - 22, 120 + k * 36); });
   g.strokeStyle = '#2a2020'; g.setLineDash([6, 6]); g.beginPath(); g.moveTo(20, 275); g.lineTo(w - 20, 275); g.stroke(); g.setLineDash([]);
-  g.font = "34px 'Lilita One'"; g.textAlign = 'left'; g.fillText('TOTALE', 22, 315); g.textAlign = 'right'; g.fillStyle = '#c4163a'; g.fillText('142,00 €', w - 22, 315);
+  g.font = "34px 'Lilita One'"; g.textAlign = 'left'; g.fillText('TOTALE', 22, 315); g.textAlign = 'right'; g.fillStyle = '#c4163a'; g.fillText('98,00 €', w - 22, 315);
   if (stamp > 0) { g.save(); g.translate(w / 2, 400); g.rotate(-.18); const k = 1 + (1 - Math.min(1, stamp)) * 1.2; g.scale(k, k); g.globalAlpha = Math.min(1, stamp * 2); g.strokeStyle = '#16a34a'; g.lineWidth = 6; g.strokeRect(-130, -36, 260, 72); g.fillStyle = '#16a34a'; g.font = "30px 'Lilita One'"; g.textAlign = 'center'; g.fillText('PAGATO DA BUDDY', 0, 3); g.restore(); }
   BILL.rT.tx.needsUpdate = true; }
 // phones on the table (left = you, right = your date)

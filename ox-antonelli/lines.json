@@ -1,7 +1,7 @@
 [
  {
   "id": "l00",
-  "text": "Kimi Antonelli è stato blastato dall'opinione pubblica.",
+  "text": "Kimi Antonelli è stato blastato dall'opinione pubblica, per un videomessaggio alla Meloni.",
   "gap": 0,
   "voice": "im_nicola",
   "speed": 1.2,
@@ -9,7 +9,7 @@
  },
  {
   "id": "l01",
-  "text": "Un errore in pista, e in un attimo migliaia di commenti, tutti esperti di Formula Uno... dal divano.",
+  "text": "Pochi secondi di video, e in un attimo migliaia di commenti: tutti esperti di politica... dal divano.",
   "gap": 0.2,
   "voice": "im_nicola",
   "speed": 1.2,
@@ -17,7 +17,7 @@
  },
  {
   "id": "l02",
-  "text": "La persona normale passa la serata a scrivere commenti, e non guadagna niente.",
+  "text": "La persona normale passa la serata a litigare nei commenti, e non guadagna niente.",
   "gap": 0.2,
   "voice": "im_nicola",
   "speed": 1.2,
@@ -41,7 +41,7 @@
  },
  {
   "id": "l05",
-  "text": "Cinquanta euro, mentre gli altri scrivono. E per ogni amico che usa il suo codice, altri cinquanta.",
+  "text": "Cinquanta euro, mentre gli altri litigano. E per ogni amico che usa il suo codice, altri cinquanta.",
   "gap": 0.2,
   "voice": "im_nicola",
   "speed": 1.2,
@@ -49,7 +49,7 @@
  },
  {
   "id": "l06",
-  "text": "Lui risponde in pista. Il furbo, risponde col bonus.",
+  "text": "Lui resta campione del mondo. Il furbo, intanto, incassa il bonus.",
   "gap": 0.2,
   "voice": "im_nicola",
   "speed": 1.2,
