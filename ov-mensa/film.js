@@ -5,11 +5,12 @@ import { clamp, lerp, back, X, A, tag, GREEN, RED } from './kit.js';
 import { figure, ease, coinRain2, rr, pos } from './flat.js';
 import { friends, stamp } from './shots.js';
 import { run } from './tpl.js';
-function tray(x, y, s) { X.save(); X.translate(x, y); X.scale(s, s); rr(-150, -18, 300, 36, 10, '#c9ced6', 6);
+import { mensaRoom, steelCounter, servingLine } from './room.js';
+function tray(x, y, s) { X.save(); X.translate(x, y); X.scale(s, s); rr(-150, -18, 300, 36, 10, '#e0533d', 6);
   X.fillStyle = '#fff'; X.strokeStyle = '#141418'; X.lineWidth = 5; X.beginPath(); X.ellipse(-60, -32, 70, 22, 0, 0, 7); X.fill(); X.stroke(); X.fillStyle = '#e8b04a'; X.beginPath(); X.ellipse(-60, -38, 48, 14, 0, 0, 7); X.fill();
   X.fillStyle = '#c0392b'; for (let k = 0; k < 5; k++) { X.beginPath(); X.arc(-82 + k * 11, -40 + (k % 2) * 5, 5, 0, 7); X.fill(); }
   X.fillStyle = '#d9a066'; X.beginPath(); X.ellipse(40, -30, 34, 18, 0, 0, 7); X.fill(); X.stroke(); rr(90, -110, 36, 92, 10, 'rgba(160,210,255,.85)', 5); rr(96, -124, 24, 16, 4, '#2f6fed', 4); X.restore(); }
-function counter(y = 1250) { rr(500, y, 640, 60, 10, '#8d939c', 6); X.fillStyle = '#5b616b'; X.fillRect(520, y + 60, 600, 600); X.strokeStyle = '#141418'; X.lineWidth = 6; X.strokeRect(520, y + 60, 600, 600); }
+function counterOld(y = 1250) { rr(500, y, 640, 60, 10, '#8d939c', 6); X.fillStyle = '#5b616b'; X.fillRect(520, y + 60, 600, 600); X.strokeStyle = '#141418'; X.lineWidth = 6; X.strokeRect(520, y + 60, 600, 600); }
 function crackers(x, y, s, a) { if (a <= 0) return; const k = back(clamp(a), 2); X.save(); X.translate(x, y); X.rotate(-.15); X.scale(s * k, s * k); rr(-80, -50, 160, 100, 10, '#e98b2a', 6); X.fillStyle = '#fff'; X.font = "28px 'Lilita One'"; X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillText('CRACKERS', 0, 2); X.restore(); }
 function puff(x, y, t, t0) { const u = ((t - t0) % 1.1) / 1.1; if (t < t0) return; X.save(); X.globalAlpha = .8 * (1 - u); X.fillStyle = '#ffffff'; X.beginPath(); X.arc(x + u * 50, y - u * 30, 16 + u * 22, 0, 7); X.fill(); X.restore(); }
 run({
@@ -23,19 +24,18 @@ run({
     2: (t, { C }) => [540, 1060, lerp(1, 1.08, ease(clamp((t - C.c2) / 4)))],
     5: (t, { C, T }) => t < T.com - .3 ? [600, 1000, 1.05] : [540, lerp(1000, 1080, ease(clamp((t - T.com + .3) / .8))), lerp(1.05, .78, ease(clamp((t - T.com + .3) / .8)))],
     6: (t, { C }) => [640, 1000, lerp(1.02, 1.1, ease(clamp((t - C.c6) / 3)))] },
-  s0(t, { T }) { counter(); const no = t > T.rif - .05; pos(860, 1100, .8, no ? 'no' : 'wait', '6,50 €', 'MENSA');
+  s0(t, { T }) { mensaRoom(t); servingLine(); steelCounter(); const no = t > T.rif - .05; pos(860, 1100, .8, no ? 'no' : 'wait', '6,50 €', 'MENSA');
     figure('wolf', 330, 1800, .95, { t, armR: [60, 40, 'open'], armL: [8, 6, 'open'], face: no ? { wide: 1 } : {}, tilt: no ? -5 : 0 }); tray(620, 1240, .95 + (no ? Math.sin(t * 40) * .01 : 0)); },
-  s1(t, { T }) { [[640, 1640, .62], [780, 1620, .6], [920, 1640, .62], [1040, 1600, .58], [560, 1600, .58]].forEach(([x, y, s], k) => { figure('gray', x, y, s, { t: t + k, armR: [42, -84, 'fist'], armL: k % 2 ? [42, -84, 'fist'] : [8, 6, 'open'] }); if (t > T.sbu - .2) puff(x + 40, y - 1000 * s, t, T.sbu - .2 + k * .15); });
+  s1(t, { T }) { mensaRoom(t, { dim: .12 }); [[640, 1640, .62], [780, 1620, .6], [920, 1640, .62], [1040, 1600, .58], [560, 1600, .58]].forEach(([x, y, s], k) => { figure('gray', x, y, s, { t: t + k, armR: [42, -84, 'fist'], armL: k % 2 ? [42, -84, 'fist'] : [8, 6, 'open'] }); if (t > T.sbu - .2) puff(x + 40, y - 1000 * s, t, T.sbu - .2 + k * .15); });
     figure('wolf', 300, 1800, .95, { t, armR: [60, 40, 'open'], armL: [8, 6, 'open'], face: { sad: 1 }, tilt: 6 }); },
-  s2(t, { T }) { counter(1300); const gone = t > T.las - .1; tray(gone ? 880 : 640, 1290, .95);
+  s2(t, { T }) { mensaRoom(t, { dim: .2 }); steelCounter(1300); const gone = t > T.las - .1; tray(gone ? 880 : 640, 1290, .95);
     figure('gray', 330, 1800, .95, { t, armR: gone ? (t > T.cra - .2 ? [24, 120, 'fist'] : [8, 6, 'open']) : [60, 40, 'open'], armL: [8, 6, 'open'], tilt: 6 });
     crackers(640, 730, 1, (t - T.cra + .2) / .35); },
-  s5(t, { FT, T }) { if (t < T.com - .3) { counter(); pos(860, 1100, .8, 'ok', '6,50 €'); figure('wolf', 330, 1800, .95, { t, armR: [60, 40, 'open'], armL: [42, -84, 'fist'], face: { grin: 1 } }); tray(620, 1240, .95); }
+  s5(t, { FT, T }) { mensaRoom(t, { warm: 1 }); if (t < T.com - .3) { servingLine(); steelCounter(); pos(860, 1100, .8, 'ok', '6,50 €'); figure('wolf', 330, 1800, .95, { t, armR: [60, 40, 'open'], armL: [42, -84, 'fist'], face: { grin: 1 } }); tray(620, 1240, .95); }
     else { friends(t, FT, 3, [[160, 1500], [920, 1500], [540, 1380]]); figure('wolf', 540, 1800, .95, { t, armR: [42, -84, 'fist'], armL: [42, -84, 'fist'], face: { grin: t > FT(0) } }); } },
-  s6(t, { T }) { counter(); const ok = t > T.cas6 - .1; pos(860, 1100, .8, ok ? 'ok' : 'wait', '6,50 €', 'MENSA'); figure('wolf', 330, 1800, .95, { t, armR: [60, 40, 'open'], armL: [42, -84, 'fist'], face: { grin: 1, shades: t > T.tre - .1 } }); tray(620, 1240, .95);
+  s6(t, { T }) { mensaRoom(t, { warm: 1 }); servingLine(); steelCounter(); const ok = t > T.cas6 - .1; pos(860, 1100, .8, ok ? 'ok' : 'wait', '6,50 €', 'MENSA'); figure('wolf', 330, 1800, .95, { t, armR: [60, 40, 'open'], armL: [42, -84, 'fist'], face: { grin: 1, shades: t > T.tre - .1 } }); tray(620, 1240, .95);
     if (t > T.tre - .1) coinRain2(t, T.tre - .1, 12); },
   over(t, i, { T, FT }) {
-    if (i === 0 && t < T.cas0 - .2) tag('MENSA UNICAL', 540, 300, A(t, T.uni - .1, .3), '#2b2b33', 80);
     if (i === 0 && t > T.rif - .05) tag('CARTA RIFIUTATA', 540, 300, A(t, T.rif - .05, .3), RED, 80);
     if (i === 1 && t > T.fil - .1) tag('LA FILA ASPETTA…', 540, 300, A(t, T.fil - .1, .3), '#2b2b33', 76);
     if (i === 2 && t > T.cra - .2) tag('PRANZO: CRACKERS', 540, 300, A(t, T.cra - .2, .3), RED, 76);
