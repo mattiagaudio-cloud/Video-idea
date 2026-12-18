@@ -89,6 +89,10 @@ def deephit():
     tail = lp(noise(d), 900) * env_exp(d, .7) * .08; return norm(x + tail)
 MAPS['dark'] = {'whoosh': (lambda: lp(whoosh(.45), 2500), .22), 'hit': (deephit, .55), 'drone': (drone, .16), 'heart': (lambda: heartbeat(), .5),
     'cash': (lambda: mixat(coin(.9), coin(1.2), .06), .18)}
+MAPS['toon'].update({'shine': (lambda: mixat(bell(2093, 1.0, .25), bell(3136, .8, .2), .05), .22), 'ok': (lambda: mixat(bell(1046, .7, .2), bell(1568, .7, .2), .07), .22),
+    'buzz': (lambda: norm(tone(120, 120, .35, .3) + bp(noise(.35), 300, 900) * .3), .3), 'riser': (lambda: riser(.6), .18), 'boom': (lambda: boom(), .4), 'horn': (honk, .28),
+    'crash': (lambda: norm(mixat(mixat(lp(noise(.7), 3500) * env_exp(.7, .14), mixat(bell(2600, .5, .08), bell(3400, .4, .06), .05) * .35, 0), tone(90, 40, .5, .15) * .8, 0)), .55),
+    'bulb': (lambda: mixat(bell(1568, .9, .25), bell(2349, .8, .2), .06), .26)})
 M = MAPS[STYLE]; fx = np.zeros((N, 2))
 for i, e in enumerate(E['ev']):
     if e['type'] not in M: print('no sound for', e['type']); continue
