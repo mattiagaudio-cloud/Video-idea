@@ -7,6 +7,7 @@ import { codeEnd } from './common.js';
 import { capGroups, bigCaps, movimenti } from './caps.js';
 import { bg, spot, ease, phone, codeScreen, pos, cardShape, coinRain2 } from './flat.js';
 import { CODE } from './shots.js';
+import { imgMode } from './img.js';
 import { rays, sparkles, bulb, speedLines, flash, shake, wolf, coinBurst } from './fx.js';
 export function run(cfg) {
   fetch('timeline.json').then(r => r.json()).then(TL => {
@@ -50,7 +51,7 @@ export function run(cfg) {
       if (i === 4 && t > T.arr - .1) movimenti(t, T.arr, T.b50 + .25, A(t, T.arr - .1, .35), 300, 'Bonus benvenuto', '+50,00 €', cfg.row1 || 'Acquisto');
       if (t > T.cb + .1 && t < C.c4) confetti(t, T.cb + .1, 40);
       const cy = cfg.capY ? cfg.capY(t, i, ctx) : null;
-      if (i < 7) bigCaps(t, G, cfg.KEY, cy || ((i === 4 && t > T.arr) ? 1560 : (s === 3.5 ? 1560 : 1180)));
+      if (i < 7 && !window.IMGMODE) bigCaps(t, G, cfg.KEY, cy || ((i === 4 && t > T.arr) ? 1560 : (s === 3.5 ? 1560 : 1180)));
       if (i === 7) codeEnd(t, { ...L[7], t0: T.code - .1 }, codeCard);
       const g = X.createRadialGradient(540, 960, 520, 540, 960, 1250); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,.35)'); X.fillStyle = g; X.fillRect(0, 0, SW, SH);
     }
@@ -74,7 +75,7 @@ export function run(cfg) {
     at(C.c4, 'whoosh'); at(T.arr - .1, 'pop'); at(T.b50 + .2, 'cash'); at(T.b50 + .25, 'boom'); at(T.b50 + .4, 'coin'); at(T.b50 + .7, 'coin'); at(L[7].t0, 'whoosh'); at(wt(L[7], /link/i), 'ding');
     if (cfg.ev) cfg.ev(at, ctx);
     EV.sort((a, b) => a.t - b.t);
-    Object.assign(window, { DUR: TL.dur, render, EV, TEXTS: () => [] });
+    Object.assign(window, { DUR: TL.dur, render: window.IMGMODE ? imgMode(render, TL, cfg.KEY, [C.pay, T.cb + .1, T.b50 + .2], T.code - .1) : render, EV, TEXTS: () => [] });
     Promise.all(["40px 'Lilita One'", "700 40px 'JB Mono'", "40px 'Anton'"].map(f => document.fonts.load(f))).then(() => document.fonts.ready).then(() => { render(0); window.READY = true; });
   });
 }
