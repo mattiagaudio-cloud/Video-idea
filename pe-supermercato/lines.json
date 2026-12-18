@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l00",
+  "text": "Carta rifiutata. Alla cassa del supermercato... con la fila dietro.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "E nel portafoglio hai solo dieci euro.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "La persona normale lascia la spesa sul nastro, e se ne va.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "La persona furba, invece, apre un conto Buddy con un codice amico, e paga quei dieci euro di spesa con la carta Buddy.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "E sai cosa succede dopo? Gli arrivano cinquanta euro di bonus.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "La spesa è salva. E per ogni amico che usa il suo codice, altri cinquanta euro.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Stessa cassa, stessa fila... ma stavolta, sorride lui.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l07",
+  "text": "Il codice è sullo schermo, e lo trovi anche nel link in bio.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ }
+]

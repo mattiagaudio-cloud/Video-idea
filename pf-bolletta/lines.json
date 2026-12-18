@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l00",
+  "text": "Il postino ti ha appena rovinato la settimana.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Bolletta della luce: centoventi euro. Scadenza: venerdì.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "La persona normale spegne il riscaldamento, e passa l'inverno sotto la coperta.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "La persona furba, invece, apre un conto Buddy con un codice amico, e fa un acquisto di almeno dieci euro con la carta Buddy.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "E sai cosa succede dopo? Gli arrivano cinquanta euro di bonus.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Cinquanta euro: quasi mezza bolletta. E per ogni amico che usa il suo codice, altri cinquanta.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Stessa bolletta. Ma lui, il riscaldamento, lo tiene acceso.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l07",
+  "text": "Il codice è sullo schermo, e lo trovi anche nel link in bio.",
+  "gap": 0.2,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ }
+]
