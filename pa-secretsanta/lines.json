@@ -1,0 +1,58 @@
+[
+ {
+  "id": "l00",
+  "text": "Sono le undici e dieci di sera. Venerdì c'è il Secret Santa in ufficio... e Marco ha pescato Laura.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Ci ha parlato due volte. Per una fattura. Budget: venti euro.",
+  "gap": 0.22,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Ma il problema non è l'idea. Il problema è che a fine dicembre, sul conto, gli restano dodici euro.",
+  "gap": 0.22,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Allora Marco fa la mossa furba: apre un conto Buddy con un codice amico,",
+  "gap": 0.22,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "fa un acquisto di almeno dieci euro con la carta Buddy... e riceve cinquanta euro di bonus.",
+  "gap": 0.22,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Il regalo per Laura lo paga il bonus. E gliene avanzano pure trenta.",
+  "gap": 0.22,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Il codice amico è qui sullo schermo... e lo trovi anche nel link in bio.",
+  "gap": 0.22,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ }
+]
