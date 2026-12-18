@@ -1,0 +1,58 @@
+[
+ {
+  "id": "l00",
+  "text": "Sono le undici e quaranta del ventitré dicembre. E Giulia non ha ancora un regalo per suo padre.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Il regalo giusto costa ottanta euro...",
+  "gap": 0.22,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "e sul conto ne ha quaranta.",
+  "gap": 0.22,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Così Giulia apre un conto Buddy con un codice amico,",
+  "gap": 0.22,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "fa un acquisto di almeno dieci euro con la carta Buddy... e riceve cinquanta euro di bonus.",
+  "gap": 0.22,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "Quaranta più cinquanta fa novanta. Il regalo di papà è coperto.",
+  "gap": 0.22,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "Il codice amico è qui sullo schermo... e lo trovi anche nel link in bio.",
+  "gap": 0.22,
+  "voice": "im_nicola",
+  "speed": 1.2,
+  "lang": "it"
+ }
+]
