@@ -1,6 +1,6 @@
-// "Modi legali per fare soldi che quasi nessuno sfrutta. Parte uno." — wolf picture-story ("immagini" mode): a cluttered warm
+// "Modi legali per risparmiare che quasi nessuno sfrutta. Parte uno." — wolf picture-story ("immagini" mode): a cluttered warm
 // office with a neon "1"; a bank handing out a 50 € note; the normal one on the sofa thinks it's a scam and scrolls; the furba
-// sequence (bulb, Buddy, card, bonus); the wolf shares his code with friends; corkboard "niente da vendere / investire" → code.
+// sequence (bulb, Buddy, card, bonus); the wolf shares his code with friends; corkboard "un acquisto che fai già / un codice da condividere" → code.
 import { clamp, lerp, back, X, A, tag, GREEN, RED } from './kit.js';
 import { figure, ease, rr, INK, phone } from './flat.js';
 import { friends, stamp, invite } from './shots.js';
@@ -35,12 +35,13 @@ function sofaRoom(t) { X.fillStyle = '#2c3350'; X.fillRect(-800, -800, 2700, 340
 function thought(x, y, s, a, txt) { if (a <= 0) return; const k = back(clamp(a), 2.2); X.save(); X.translate(x, y); X.scale(k * s, k * s); X.fillStyle = '#fff'; X.strokeStyle = INK; X.lineWidth = 7;
   [[-120, 170, 22], [-80, 120, 34]].forEach(([a1, b1, r]) => { X.beginPath(); X.arc(a1, b1, r, 0, 7); X.fill(); X.stroke(); }); X.beginPath(); X.ellipse(0, 0, 240, 110, 0, 0, 7); X.fill(); X.stroke();
   X.fillStyle = '#d02828'; X.font = "92px 'Anton'"; X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillText(txt, 0, 4); X.restore(); }
+function check(x, y, a) { if (a <= 0) return; X.save(); X.translate(x, y); X.strokeStyle = '#16a34a'; X.lineWidth = 18; X.lineCap = 'round'; X.lineJoin = 'round'; X.beginPath(); X.moveTo(-40, 0); X.lineTo(lerp(-40, -10, clamp(a * 2)), lerp(0, 30, clamp(a * 2))); if (a > .5) X.lineTo(lerp(-10, 50, (a - .5) * 2), lerp(30, -50, (a - .5) * 2)); X.stroke(); X.restore(); }
 function sticky(x, y, rot, txt, col = '#f3dc5c', cross = 0) { X.save(); X.translate(x, y); X.rotate(rot); rr(-210, -90, 420, 180, 6, col, 5); X.fillStyle = '#2a2233'; X.font = "46px 'Lilita One'"; X.textAlign = 'center'; X.textBaseline = 'middle'; const [a, b] = txt.split('|'); X.fillText(a, 0, b ? -24 : 0); if (b) X.fillText(b, 0, 30);
   if (cross > 0) { X.strokeStyle = '#d02828'; X.lineWidth = 14; X.lineCap = 'round'; X.beginPath(); X.moveTo(-180, 50); X.lineTo(lerp(-180, 180, cross), lerp(50, -50, cross)); X.stroke(); } X.restore(); }
 run({
-  KEY: /^(legali|soldi|nessuno|sfrutta|uno|banca|regala|cinquanta|vendere|niente|normale|truffa|furba|Buddy|codice|amico|acquisto|dieci|carta|succede|bonus|condivide|investire|link)$/i,
-  W: { mod: [0, /Modi/], sol: [0, /soldi/], sfr: [0, /sfrutta/], par: [0, /Parte/], ban: [1, /banca/], reg: [1, /regala/], cin1: [1, /cinquanta/], ven: [1, /vendere/], tru: [2, /truffa/], sco: [2, /scorre/],
-    con: [5, /condivide/], ami: [5, /amico/], niv: [6, /vendere/], nii: [6, /investire/], sol6: [6, /Solo/] },
+  KEY: /^(legali|risparmiare|nessuno|sfrutta|uno|banca|bonus|benvenuto|cinquanta|pochi|normale|fregatura|furba|Buddy|codice|amico|acquisto|dieci|carta|succede|bonus|condivide|comunque|condividere|link)$/i,
+  W: { mod: [0, /Modi/], sol: [0, /risparmiare/], sfr: [0, /sfrutta/], par: [0, /Parte/], ban: [1, /banca/], cin1: [1, /cinquanta/], ven: [1, /pochi/], tru: [2, /fregatura/], sco: [2, /scorre/],
+    con: [5, /condivide/], ami: [5, /amico/], niv: [6, /comunque/], nii: [6, /condividere/], sol6: [6, /codice/] },
   row1: 'Acquisto', setup(c) { const { T } = c; c.FT = k => T.ami - .05 + k * .45; },
   cams: { 0: (t, { T }) => t < T.par - .1 ? [540, 1000, 1.0] : [620, 860, 1.12], 1: () => [540, 1000, 1], 2: () => [540, 1050, 1], 5: (t, { T }) => t < T.ami - .3 ? [540, 1000, 1] : [540, 1080, .8], 6: () => [540, 1000, 1] },
   s0(t, { T }) { office(t); neon(810, 700, 1, '1', ease(clamp((t - T.par + .1) / .15)));
@@ -48,18 +49,18 @@ run({
     wolf(300, 1800, .95, { t, armR: t > T.sol - .1 ? [80, 6, 'point'] : [42, -84, 'fist'], armL: [42, -84, 'fist'], face: { grin: 1 }, tilt: -3, gest: .3 }); },
   s1(t, { T }) { bank(t); const up = ease(clamp((t - T.cin1 + .2) / .4)); X.save(); X.translate(540, lerp(1500, 1000, up)); note50(lerp(.4, 1.5, up), Math.sin(t * 3) * .05); X.restore(); if (up > 0) sparkles(t, T.cin1, 540, 1000, 300, 180, 10, 1, 3);
     wolf(220, 1880, .78, { t, armR: [60, 40, 'open'], face: t > T.cin1 ? { wide: 1, grin: 1 } : {}, tilt: 4 });
-    if (t > T.ven - .1) burst(820, 1500, (t - T.ven + .1) / .25, 'ZERO VENDITE', '#fff', '#16a34a', 230, -.08); },
+    if (t > T.ven - .1) burst(820, 1500, (t - T.ven + .1) / .25, 'IN POCHI!', '#fff', '#e0232c', 200, -.08); },
   s2(t, { T }) { sofaRoom(t); figure('gray', 540, 1720, .85, { t, sit: 1, armR: [62, -110, 'fist'], armL: [62, -110, 'fist'], tilt: 6, hold: () => { X.rotate(-1.4); X.scale(.32, .32); phone(0, 0, 1, (w, hh) => { X.fillStyle = '#e9edf2'; X.fillRect(0, 0, w, hh); X.fillStyle = '#f4c518'; X.fillRect(0, 0, w, 160); }); } });
-    thought(720, 520, 1, (t - T.tru + .15) / .3, 'TRUFFA?'); },
+    thought(720, 520, 1, (t - T.tru + .15) / .3, 'FREGATURA?'); },
   s5(t, { T, FT }) { office(t); if (t < T.ami - .3) { phone(760, 1000, .9, (w, hh) => invite(w, hh), .06); wolf(330, 1800, .95, { t, armR: [80, 6, 'point'], face: { grin: 1 }, gest: .3 }); sparkles(t, T.con, 760, 1000, 260, 380, 10, 1, 7); }
     else { friends(t, FT, 2, [[170, 1500], [910, 1500]]); wolf(540, 1800, .95, { t, armR: [42, -84, 'fist'], armL: [42, -84, 'fist'], face: { grin: t > FT(0) }, hop: t > FT(1) ? .5 : 0 }); } },
-  s6(t, { T }) { office(t); sticky(330, 520, -.06, 'NIENTE|DA VENDERE', '#f3dc5c', ease(clamp((t - T.niv) / .3))); sticky(760, 600, .05, 'NIENTE|DA INVESTIRE', '#f4f1e6', ease(clamp((t - T.nii) / .3)));
-    if (t > T.sol6 - .1) { sticky(540, 880, -.03, 'SOLO UN CODICE', '#7be08a'); sparkles(t, T.sol6, 540, 880, 260, 120, 8, 1, 5); }
-    wolf(300, 1800, .95, { t, armR: [42, -84, 'fist'], armL: [150, 30, 'open'], face: { grin: 1, shades: t > T.sol6 - .1 }, lean: -3 }); },
+  s6(t, { T }) { office(t); sticky(640, 400, -.06, 'UN ACQUISTO|CHE FAI GIÀ', '#f3dc5c'); if (t > T.niv - .1) check(760, 440, ease(clamp((t - T.niv + .1) / .3))); if (t > T.nii - .6) { sticky(760, 660, .05, 'UN CODICE|DA CONDIVIDERE', '#f4f1e6'); check(880, 700, ease(clamp((t - T.nii + .1) / .3))); }
+    if (t > T.nii) sparkles(t, T.nii, 760, 660, 260, 120, 8, 1, 5);
+    wolf(300, 1800, .95, { t, armR: [42, -84, 'fist'], armL: [150, 30, 'open'], face: { grin: 1, shades: t > T.nii - .1 }, lean: -3 }); },
   over(t, i, { T, FT }) {
-    if (i === 0) { tag('MODI LEGALI PER FARE SOLDI', 540, 220, A(t, .1, .3), '#1d1d24', 62); if (t > T.par - .1) tag('PARTE 1', 540, 330, A(t, T.par - .1, .25), '#e0232c', 70); }
+    if (i === 0) { tag('MODI LEGALI PER RISPARMIARE', 540, 220, A(t, .1, .3), '#1d1d24', 62); if (t > T.par - .1) tag('PARTE 1', 540, 330, A(t, T.par - .1, .25), '#e0232c', 70); }
     if (i === 1 && t > T.cin1 - .1) tag('50 € DI BONUS', 540, 260, A(t, T.cin1 - .1, .3), GREEN, 86);
     if (i === 5 && t > FT(0)) tag('+50 € PER AMICO', 540, 300, A(t, FT(0), .3), GREEN, 84); },
   ev(at, { T, FT }) { at(.05, 'riser'); at(T.sol - .1, 'pop'); at(T.par - .1, 'neon'); at(T.par, 'boom'); at(T.ban - .1, 'whoosh'); at(T.cin1 - .2, 'cash'); at(T.cin1, 'shine'); at(T.ven - .1, 'stamp');
-    at(T.tru - .15, 'pop'); at(T.sco, 'swish'); at(T.con - .1, 'notif'); [0, 1].forEach(k => { at(FT(k), 'pop'); at(FT(k) + .1, 'coin'); }); at(T.niv, 'pencil'); at(T.nii, 'pencil'); at(T.sol6 - .1, 'ding'); }
+    at(T.tru - .15, 'pop'); at(T.sco, 'swish'); at(T.con - .1, 'notif'); [0, 1].forEach(k => { at(FT(k), 'pop'); at(FT(k) + .1, 'coin'); }); at(T.niv - .1, 'pencil'); at(T.nii - .1, 'pencil'); at(T.nii, 'ding'); }
 });
