@@ -11,7 +11,7 @@ export function imgMode(render, TL, KEY, cuts = [], live = 9e9) {
   words.forEach((w, k) => { const nx = words[k + 1]; if (!nx) return; const punct = /[.,:;?!…]$/.test(w.w), dur = nx.t0 - s0;
     if (B.has(nx.t0) && nx.t0 - s0 > .5 || (punct && dur >= .5) || dur > 2.8) { S.push([s0, nx.t0]); s0 = nx.t0; } });
   S.push([s0, TL.dur + 1]); if (S[0]) S[0][0] = 0;
-  const shots = S.map(([a, b], k) => ({ a, b, f: Math.min(b - .08, a + Math.max(.35, (b - a) * .85)), k }));
+  const shots = S.map(([a, b], k) => ({ a, b, f: Math.min(b - .24, a + Math.max(.3, (b - a) * .85)), k }));
   // caption chunks: 1–3 words, ≤ ~11 characters, break on punctuation
   const C = []; let cur = null;
   words.forEach(w => { const clean = w.w.replace(/[.,:;?!…"«»]/g, ''); if (!clean) return;
