@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l00",
+  "text": "Sono le tre e mezza. Il telefono vibra.",
+  "gap": 0,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l01",
+  "text": "Campanello: movimento rilevato alla porta d'ingresso. Ma tu vivi da solo... e non aspetti nessuno.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l02",
+  "text": "Apri la diretta. Il pianerottolo è vuoto.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l03",
+  "text": "Allora apri la cronologia. Persona rilevata: due minuti fa... dentro casa.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l04",
+  "text": "Ti alzi. In cucina, sul tavolo, c'è un biglietto.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l05",
+  "text": "C'è scritto: apri un conto Buddy con un codice amico, fai un acquisto di almeno dieci euro con la carta Buddy... e ricevi cinquanta euro di bonus.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l06",
+  "text": "In fondo, una riga sola: il codice... è già sul tuo schermo.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ },
+ {
+  "id": "l07",
+  "text": "E lo trovi anche nel link in bio.",
+  "gap": 0.25,
+  "voice": "im_nicola",
+  "speed": 1.12,
+  "lang": "it"
+ }
+]
