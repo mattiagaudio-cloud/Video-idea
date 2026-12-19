@@ -1,42 +1,42 @@
 [
  {
   "id": "l00",
-  "text": "Se vuoi risparmiare nel duemilaventisette, fai queste tre cose. E l'ultima è la più importante!",
-  "tag": "[excited]"
+  "text": "Se vuoi risparmiare nel duemilaventisette, fai queste tre cose... e l'ultima è la più importante!",
+  "tag": ""
  },
  {
   "id": "l01",
   "text": "Uno: la regola delle quarantotto ore. Prima di un acquisto inutile, lascialo nel carrello due giorni: quasi sempre la voglia passa.",
-  "tag": "[confident]"
+  "tag": ""
  },
  {
   "id": "l02",
   "text": "Due: chiama per disdire palestra e telefono. Pur di non perderti, spesso ti offrono uno sconto.",
-  "tag": "[mischievously]"
+  "tag": ""
  },
  {
   "id": "l03",
   "text": "Tre, la più importante: apri un conto Buddy con un codice amico.",
-  "tag": "[excited]"
+  "tag": ""
  },
  {
   "id": "l04",
   "text": "Entro trenta giorni fai un acquisto di almeno dieci euro con la carta, e ti arrivano cinquanta euro di bonus.",
-  "tag": "[matter-of-fact]"
+  "tag": ""
  },
  {
   "id": "l05",
   "text": "E per ogni amico che usa il tuo codice, altri cinquanta euro, fino a cento.",
-  "tag": "[excited]"
+  "tag": ""
  },
  {
   "id": "l06",
   "text": "La promo vale fino al venti gennaio.",
-  "tag": "[serious]"
+  "tag": ""
  },
  {
   "id": "l07",
-  "text": "Vuoi il tutorial completo? [playfully] Scrivimi.",
-  "tag": "[confident]"
+  "text": "Vuoi il tutorial completo? Scrivimi.",
+  "tag": ""
  }
 ]
