@@ -10,7 +10,8 @@ import sys, json, re, os, base64, hashlib, subprocess, urllib.request, wave, arg
 import numpy as np
 ap = argparse.ArgumentParser(); ap.add_argument('proj'); ap.add_argument('--tempo', type=float, default=1.15); ap.add_argument('--gap', type=float, default=.14)
 ap.add_argument('--voice', default='13Cuh3NuYvWOVQtLbRN8'); ap.add_argument('--model', default='eleven_v3'); ap.add_argument('--only', default=''); ap.add_argument('--squeeze', type=float, default=.12)
-ap.add_argument('--stability', type=float, default=None)  # v3: 0.0 creative (most expressive), 0.5 natural, 1.0 robust
+ap.add_argument('--stability', type=float, default=None)
+ap.add_argument('--whole', action='store_true')  # one request for the whole script, like the ElevenLabs app (continuous, natural prosody)  # v3: 0.0 creative (most expressive), 0.5 natural, 1.0 robust
 a = ap.parse_args(); P = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', a.proj); SR = 48000
 LINES = json.load(open(f'{P}/lines.json')); os.makedirs(f'{P}/audio/el', exist_ok=True)
 only = {int(x) for x in a.only.split(',') if x}
@@ -25,21 +26,31 @@ def decode(b64):
 def tempo(x):
     return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', 'pipe:0', '-af', f'atempo={a.tempo}', '-f', 'f32le', '-'], input=x.astype(np.float32).tobytes(), capture_output=True).stdout, np.float32).astype(float)
 out, t, lines = [], .1, []
+SKEY = lambda full: hashlib.md5((f"{a.voice}|{a.model}|{full}" + (f"|s{a.stability}" if a.stability is not None else "")).encode()).hexdigest()[:10]
+if a.whole:
+    FULL = '\n'.join(f"{l.get('tag', '[confident]')} {l['text']}".strip() for l in LINES)
+    BIG = tts(FULL, '99_whole_' + SKEY(FULL)); XB = decode(BIG['audio_base64']); BCH = ''.join(BIG['alignment']['characters']); cur = 0
 for k, l in enumerate(LINES):
     tag = l.get('tag', '[confident]'); full = f"{tag} {l['text']}".strip()
-    d = tts(full, f"{k:02d}_" + hashlib.md5((f"{a.voice}|{a.model}|{full}" + (f"|s{a.stability}" if a.stability is not None else "")).encode()).hexdigest()[:10])
-    al = d['alignment']; chars = ''.join(al['characters']); st, en = al['character_start_times_seconds'], al['character_end_times_seconds']
-    off = chars.find(l['text'][:12]); off = off if off >= 0 else len(tag) + 1
+    if a.whole:
+        d = BIG; off = BCH.find(l['text'], cur); assert off >= 0, l['text']; cur = off + len(l['text']); x = XB.copy()
+        al = d['alignment']; st, en = al['character_start_times_seconds'], al['character_end_times_seconds']
+        nxt = BCH.find(LINES[k + 1]['text'], cur) if k + 1 < len(LINES) else -1
+        lim = (st[nxt] - .04) if nxt >= 0 else len(x) / SR
+    else:
+        d = tts(full, f"{k:02d}_" + SKEY(full))
+        al = d['alignment']; chars = ''.join(al['characters']); st, en = al['character_start_times_seconds'], al['character_end_times_seconds']
+        off = chars.find(l['text'][:12]); off = off if off >= 0 else len(tag) + 1
+        x = decode(d['audio_base64']); lim = len(x) / SR
     # inline [tags] inside the text are spoken as direction, not words: skip them for timing/captions
-    x = decode(d['audio_base64'])
     # words: positions of each whitespace-separated token inside the line text
     words = [(m.group(), off + m.start(), off + m.end() - 1) for m in re.finditer(r'\[[^\]]*\]|\S+', l['text']) if not m.group().startswith('[')]
     w0, w1 = st[words[0][1]], en[min(words[-1][2], len(en) - 1)]
     # trim: a little before the first word, keep the tail until it decays (max +.35 s)
     a0 = max(0, w0 - .06); i1 = int(w1 * SR); env = np.abs(x)
     j = i1
-    while j < min(len(x), i1 + int(.35 * SR)) and env[j:j + 480].max() > .01: j += 480
-    seg = x[int(a0 * SR):j + int(.04 * SR)]; n = int(.008 * SR); seg[:n] *= np.linspace(0, 1, n); seg[-n:] *= np.linspace(1, 0, n)
+    while j < min(len(x), i1 + int(.35 * SR), int(lim * SR)) and env[j:j + 480].max() > .01: j += 480
+    seg = x[int(a0 * SR):min(j + int(.04 * SR), int(lim * SR))]; n = int(.008 * SR); seg[:n] *= np.linspace(0, 1, n); seg[-n:] *= np.linspace(1, 0, n)
     seg = tempo(seg)
     ws = [{'w': w, 't0': (st[s] - a0) / a.tempo, 't1': (en[min(e, len(en) - 1)] - a0) / a.tempo} for w, s, e in words]
     # squeeze silent pauses inside the line down to --squeeze seconds (fast dialogue), remapping word times

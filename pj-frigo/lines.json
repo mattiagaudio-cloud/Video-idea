@@ -1,33 +1,33 @@
 [
  {
   "id": "l00",
-  "text": "Apri il frigo... [gasps] e dentro c'è solo un limone.",
-  "tag": "[dramatic]"
+  "text": "Apri il frigo... e dentro c'è solo un limone.",
+  "tag": "[confident]"
  },
  {
   "id": "l01",
   "text": "E allo stipendio mancano ancora dieci giorni.",
-  "tag": "[sighs]"
+  "tag": "[serious]"
  },
  {
   "id": "l02",
   "text": "La persona normale ordina il delivery tutte le sere, e a metà mese è al verde.",
-  "tag": "[sarcastic]"
+  "tag": "[matter-of-fact]"
  },
  {
   "id": "l03",
   "text": "La persona furba, invece, apre un conto Buddy con un codice amico, e fa una spesa di almeno dieci euro con la carta Buddy.",
-  "tag": "[mischievously]"
+  "tag": "[assertive]"
  },
  {
   "id": "l04",
-  "text": "E sai cosa succede dopo? [excited] Gli arrivano cinquanta euro di bonus.",
-  "tag": "[intrigued]"
+  "text": "E sai cosa succede dopo? Gli arrivano cinquanta euro di bonus.",
+  "tag": "[confident]"
  },
  {
   "id": "l05",
   "text": "Cinquanta euro: il frigo è pieno per una settimana. E per ogni amico che usa il suo codice, altri cinquanta.",
-  "tag": "[excited]"
+  "tag": "[calm]"
  },
  {
   "id": "l06",
@@ -36,7 +36,7 @@
  },
  {
   "id": "l07",
-  "text": "Vuoi il tutorial completo? [playfully] Scrivimi.",
+  "text": "Vuoi il tutorial completo? Scrivimi.",
   "tag": "[confident]"
  }
 ]

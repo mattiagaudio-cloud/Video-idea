@@ -1,42 +1,42 @@
 [
  {
   "id": "l00",
-  "text": "Sabato c'è la festa... [gasps] e hai i capelli in disordine.",
-  "tag": "[excited]"
+  "text": "Sabato c'è la festa... e hai i capelli in disordine.",
+  "tag": "[confident]"
  },
  {
   "id": "l01",
   "text": "Il barbiere costa, e in tasca hai poco.",
-  "tag": "[sighs]"
+  "tag": "[serious]"
  },
  {
   "id": "l02",
-  "text": "La persona normale prende il rasoio e si taglia i capelli da solo. [laughs] Risultato: un disastro.",
-  "tag": "[sarcastic]"
+  "text": "La persona normale prende il rasoio e si taglia i capelli da solo. Risultato: un disastro.",
+  "tag": "[matter-of-fact]"
  },
  {
   "id": "l03",
   "text": "La persona furba, invece, apre un conto Buddy con un codice amico, e paga il taglio, almeno dieci euro, con la carta Buddy.",
-  "tag": "[mischievously]"
+  "tag": "[assertive]"
  },
  {
   "id": "l04",
-  "text": "E sai cosa succede dopo? [excited] Gli arrivano cinquanta euro di bonus.",
-  "tag": "[intrigued]"
+  "text": "E sai cosa succede dopo? Gli arrivano cinquanta euro di bonus.",
+  "tag": "[confident]"
  },
  {
   "id": "l05",
   "text": "Cinquanta euro: i prossimi tagli sono pagati. E per ogni amico che usa il suo codice, altri cinquanta.",
-  "tag": "[excited]"
+  "tag": "[calm]"
  },
  {
   "id": "l06",
-  "text": "Stessa festa. [smug] Ma tutti guardano lui.",
+  "text": "Stessa festa. Ma tutti guardano lui.",
   "tag": "[slowly]"
  },
  {
   "id": "l07",
-  "text": "Vuoi il tutorial completo? [playfully] Scrivimi.",
+  "text": "Vuoi il tutorial completo? Scrivimi.",
   "tag": "[confident]"
  }
 ]
