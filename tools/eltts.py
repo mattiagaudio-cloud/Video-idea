@@ -10,7 +10,7 @@ import sys, json, re, os, base64, hashlib, subprocess, urllib.request, wave, arg
 import numpy as np
 ap = argparse.ArgumentParser(); ap.add_argument('proj'); ap.add_argument('--tempo', type=float, default=1.15); ap.add_argument('--gap', type=float, default=.14)
 ap.add_argument('--voice', default='13Cuh3NuYvWOVQtLbRN8'); ap.add_argument('--model', default='eleven_v3'); ap.add_argument('--only', default=''); ap.add_argument('--squeeze', type=float, default=.12)
-ap.add_argument('--stability', type=float, default=None)
+ap.add_argument('--stability', type=float, default=None); ap.add_argument('--similarity', type=float, default=None); ap.add_argument('--style', type=float, default=None); ap.add_argument('--boost', action='store_true')
 ap.add_argument('--whole', action='store_true')  # one request for the whole script, like the ElevenLabs app (continuous, natural prosody)  # v3: 0.0 creative (most expressive), 0.5 natural, 1.0 robust
 a = ap.parse_args(); P = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', a.proj); SR = 48000
 LINES = json.load(open(f'{P}/lines.json')); os.makedirs(f'{P}/audio/el', exist_ok=True)
@@ -19,14 +19,15 @@ def tts(text, key):
     js = f'{P}/audio/el/{key}.json'
     if os.path.exists(js) and not (only and int(key.split('_')[0]) in only): return json.load(open(js))
     req = urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{a.voice}/with-timestamps?output_format=mp3_44100_128',
-        data=json.dumps({'text': text, 'model_id': a.model, **({'voice_settings': {'stability': a.stability}} if a.stability is not None else {})}).encode(), headers={'Content-Type': 'application/json', 'xi-api-key': 'proxy-injected'})
+        data=json.dumps({'text': text, 'model_id': a.model, **({'voice_settings': VS} if VS else {})}).encode(), headers={'Content-Type': 'application/json', 'xi-api-key': 'proxy-injected'})
     d = json.load(urllib.request.urlopen(req, timeout=120)); json.dump(d, open(js, 'w')); return d
 def decode(b64):
     return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', 'pipe:0', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], input=base64.b64decode(b64), capture_output=True).stdout, np.float32).astype(float)
 def tempo(x):
     return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', 'pipe:0', '-af', f'atempo={a.tempo}', '-f', 'f32le', '-'], input=x.astype(np.float32).tobytes(), capture_output=True).stdout, np.float32).astype(float)
+VS = {k: v for k, v in {'stability': a.stability, 'similarity_boost': a.similarity, 'style': a.style, 'use_speaker_boost': True if a.boost else None}.items() if v is not None}
 out, t, lines = [], .1, []
-SKEY = lambda full: hashlib.md5((f"{a.voice}|{a.model}|{full}" + (f"|s{a.stability}" if a.stability is not None else "")).encode()).hexdigest()[:10]
+SKEY = lambda full: hashlib.md5((f"{a.voice}|{a.model}|{full}" + (f"|s{a.stability}" if a.stability is not None and len(VS) == 1 else (f"|{json.dumps(VS, sort_keys=True)}" if VS else ""))).encode()).hexdigest()[:10]
 if a.whole:
     FULL = '\n'.join(f"{l.get('tag', '[confident]')} {l['text']}".strip() for l in LINES)
     BIG = tts(FULL, '99_whole_' + SKEY(FULL)); XB = decode(BIG['audio_base64']); BCH = ''.join(BIG['alignment']['characters']); cur = 0
