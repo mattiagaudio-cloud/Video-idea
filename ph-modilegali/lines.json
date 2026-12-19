@@ -5,7 +5,8 @@
   "gap": 0,
   "voice": "im_nicola",
   "speed": 1.2,
-  "lang": "it"
+  "lang": "it",
+  "tag": "[confident]"
  },
  {
   "id": "l01",
@@ -13,7 +14,8 @@
   "gap": 0.2,
   "voice": "im_nicola",
   "speed": 1.2,
-  "lang": "it"
+  "lang": "it",
+  "tag": "[matter-of-fact]"
  },
  {
   "id": "l02",
@@ -21,7 +23,8 @@
   "gap": 0.2,
   "voice": "im_nicola",
   "speed": 1.2,
-  "lang": "it"
+  "lang": "it",
+  "tag": "[serious]"
  },
  {
   "id": "l03",
@@ -29,7 +32,8 @@
   "gap": 0.2,
   "voice": "im_nicola",
   "speed": 1.2,
-  "lang": "it"
+  "lang": "it",
+  "tag": "[confident]"
  },
  {
   "id": "l04",
@@ -37,7 +41,8 @@
   "gap": 0.2,
   "voice": "im_nicola",
   "speed": 1.2,
-  "lang": "it"
+  "lang": "it",
+  "tag": "[assertive]"
  },
  {
   "id": "l05",
@@ -45,7 +50,8 @@
   "gap": 0.2,
   "voice": "im_nicola",
   "speed": 1.2,
-  "lang": "it"
+  "lang": "it",
+  "tag": "[calm]"
  },
  {
   "id": "l06",
@@ -53,7 +59,8 @@
   "gap": 0.2,
   "voice": "im_nicola",
   "speed": 1.2,
-  "lang": "it"
+  "lang": "it",
+  "tag": "[matter-of-fact]"
  },
  {
   "id": "l07",
@@ -61,6 +68,7 @@
   "gap": 0.2,
   "voice": "im_nicola",
   "speed": 1.2,
-  "lang": "it"
+  "lang": "it",
+  "tag": "[confident]"
  }
 ]
