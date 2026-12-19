@@ -10,6 +10,7 @@ import sys, json, re, os, base64, hashlib, subprocess, urllib.request, wave, arg
 import numpy as np
 ap = argparse.ArgumentParser(); ap.add_argument('proj'); ap.add_argument('--tempo', type=float, default=1.15); ap.add_argument('--gap', type=float, default=.14)
 ap.add_argument('--voice', default='13Cuh3NuYvWOVQtLbRN8'); ap.add_argument('--model', default='eleven_v3'); ap.add_argument('--only', default=''); ap.add_argument('--squeeze', type=float, default=.12)
+ap.add_argument('--stability', type=float, default=None)  # v3: 0.0 creative (most expressive), 0.5 natural, 1.0 robust
 a = ap.parse_args(); P = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', a.proj); SR = 48000
 LINES = json.load(open(f'{P}/lines.json')); os.makedirs(f'{P}/audio/el', exist_ok=True)
 only = {int(x) for x in a.only.split(',') if x}
@@ -17,7 +18,7 @@ def tts(text, key):
     js = f'{P}/audio/el/{key}.json'
     if os.path.exists(js) and not (only and int(key.split('_')[0]) in only): return json.load(open(js))
     req = urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{a.voice}/with-timestamps?output_format=mp3_44100_128',
-        data=json.dumps({'text': text, 'model_id': a.model}).encode(), headers={'Content-Type': 'application/json', 'xi-api-key': 'proxy-injected'})
+        data=json.dumps({'text': text, 'model_id': a.model, **({'voice_settings': {'stability': a.stability}} if a.stability is not None else {})}).encode(), headers={'Content-Type': 'application/json', 'xi-api-key': 'proxy-injected'})
     d = json.load(urllib.request.urlopen(req, timeout=120)); json.dump(d, open(js, 'w')); return d
 def decode(b64):
     return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', 'pipe:0', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], input=base64.b64decode(b64), capture_output=True).stdout, np.float32).astype(float)
@@ -26,12 +27,13 @@ def tempo(x):
 out, t, lines = [], .1, []
 for k, l in enumerate(LINES):
     tag = l.get('tag', '[confident]'); full = f"{tag} {l['text']}".strip()
-    d = tts(full, f"{k:02d}_" + hashlib.md5(f"{a.voice}|{a.model}|{full}".encode()).hexdigest()[:10])
+    d = tts(full, f"{k:02d}_" + hashlib.md5((f"{a.voice}|{a.model}|{full}" + (f"|s{a.stability}" if a.stability is not None else "")).encode()).hexdigest()[:10])
     al = d['alignment']; chars = ''.join(al['characters']); st, en = al['character_start_times_seconds'], al['character_end_times_seconds']
     off = chars.find(l['text'][:12]); off = off if off >= 0 else len(tag) + 1
+    # inline [tags] inside the text are spoken as direction, not words: skip them for timing/captions
     x = decode(d['audio_base64'])
     # words: positions of each whitespace-separated token inside the line text
-    words = [(m.group(), off + m.start(), off + m.end() - 1) for m in re.finditer(r'\S+', l['text'])]
+    words = [(m.group(), off + m.start(), off + m.end() - 1) for m in re.finditer(r'\[[^\]]*\]|\S+', l['text']) if not m.group().startswith('[')]
     w0, w1 = st[words[0][1]], en[min(words[-1][2], len(en) - 1)]
     # trim: a little before the first word, keep the tail until it decays (max +.35 s)
     a0 = max(0, w0 - .06); i1 = int(w1 * SR); env = np.abs(x)
@@ -66,7 +68,7 @@ for k, l in enumerate(LINES):
                 return x - r
             for w in ws: w['t0'], w['t1'] = mp(w['t0']), mp(w['t1'])
     ws = [{'w': w['w'], 't0': round(t + w['t0'], 3), 't1': round(t + w['t1'], 3)} for w in ws]
-    lines.append({'id': l.get('id', f'l{k:02d}'), 'text': l['text'], 't0': ws[0]['t0'], 't1': ws[-1]['t1'], 'words': ws})
+    lines.append({'id': l.get('id', f'l{k:02d}'), 'text': re.sub(r'\s*\[[^\]]*\]\s*', ' ', l['text']).strip(), 't0': ws[0]['t0'], 't1': ws[-1]['t1'], 'words': ws})
     out.append((t, seg)); t += len(seg) / SR + a.gap
 dur = t - a.gap + .6; buf = np.zeros(int(dur * SR) + 1)
 for s0, s in out: i = int(s0 * SR); buf[i:i + len(s)] += s
