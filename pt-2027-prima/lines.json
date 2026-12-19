@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "text": "Se vuoi risparmiare nel duemilaventisette, fai queste tre cose. La prima vale subito cinquanta euro.",
+  "tag": "[excited]"
+ },
+ {
+  "id": "l01",
+  "text": "Uno: apri un conto Buddy con un codice amico.",
+  "tag": "[confident]"
+ },
+ {
+  "id": "l02",
+  "text": "Entro trenta giorni fai un acquisto di almeno dieci euro con la carta, e ti arrivano cinquanta euro di bonus. E per ogni amico che usa il tuo codice, altri cinquanta, fino a cento.",
+  "tag": "[matter-of-fact]"
+ },
+ {
+  "id": "l03",
+  "text": "Due: conserva gli scontrini della farmacia e l'abbonamento dei mezzi: nel settecentotrenta detrai il diciannove per cento.",
+  "tag": "[intrigued]"
+ },
+ {
+  "id": "l04",
+  "text": "Tre: ogni anno confronta le offerte di luce, gas e telefono. Per i nuovi clienti costano quasi sempre meno.",
+  "tag": "[mischievously]"
+ },
+ {
+  "id": "l05",
+  "text": "Vuoi il tutorial completo? [playfully] Scrivimi.",
+  "tag": "[confident]"
+ }
+]
