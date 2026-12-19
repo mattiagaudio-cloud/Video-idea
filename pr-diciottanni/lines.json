@@ -2,41 +2,41 @@
  {
   "id": "l00",
   "text": "Qual è il modo migliore per risparmiare a diciotto anni?",
-  "tag": "[intrigued]"
+  "tag": ""
  },
  {
   "id": "l01",
   "text": "Primo: appena ti arrivano dei soldi, metti da parte subito il venti per cento.",
-  "tag": "[confident]"
+  "tag": ""
  },
  {
   "id": "l02",
   "text": "Secondo, il trucco che quasi nessuno usa: apri un conto Buddy con un codice amico.",
-  "tag": "[mischievously]"
+  "tag": ""
  },
  {
   "id": "l03",
-  "text": "Entro trenta giorni fai un acquisto di almeno dieci euro con la carta, [excited] e ti arrivano cinquanta euro di bonus.",
-  "tag": "[matter-of-fact]"
+  "text": "Entro trenta giorni fai un acquisto di almeno dieci euro con la carta, e ti arrivano cinquanta euro di bonus.",
+  "tag": ""
  },
  {
   "id": "l04",
   "text": "Ecco i primi cinquanta euro del tuo salvadanaio.",
-  "tag": "[confident]"
+  "tag": ""
  },
  {
   "id": "l05",
   "text": "E per ogni amico che usa il tuo codice, altri cinquanta, fino a cento.",
-  "tag": "[excited]"
+  "tag": ""
  },
  {
   "id": "l06",
   "text": "Terzo: controlla ogni spesa sull'app. Quando vedi dove finiscono i soldi, smetti di sprecarli.",
-  "tag": "[serious]"
+  "tag": ""
  },
  {
   "id": "l07",
-  "text": "Vuoi il tutorial completo? [playfully] Scrivimi.",
-  "tag": "[confident]"
+  "text": "Vuoi il tutorial completo? Scrivimi.",
+  "tag": ""
  }
 ]

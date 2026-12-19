@@ -1,42 +1,42 @@
 [
  {
   "id": "l00",
-  "text": "Sono le quattro, esci dalla discoteca... [gasps] e hai una fame da lupi.",
-  "tag": "[excited]"
+  "text": "Sono le quattro, esci dalla discoteca... e hai una fame da lupi.",
+  "tag": ""
  },
  {
   "id": "l01",
   "text": "In tasca ti sono rimasti solo dieci euro.",
-  "tag": "[whispers]"
+  "tag": ""
  },
  {
   "id": "l02",
-  "text": "La persona normale si prende il kebab, e torna a casa a piedi, [sighs] senza un euro.",
-  "tag": "[sarcastic]"
+  "text": "La persona normale si prende il kebab, e torna a casa a piedi, senza un euro.",
+  "tag": ""
  },
  {
   "id": "l03",
   "text": "La persona furba, invece, apre un conto Buddy con un codice amico, e paga kebab e bibita, dieci euro, con la carta Buddy.",
-  "tag": "[mischievously]"
+  "tag": ""
  },
  {
   "id": "l04",
-  "text": "E sai cosa succede dopo? [excited] Gli arrivano cinquanta euro di bonus.",
-  "tag": "[intrigued]"
+  "text": "E sai cosa succede dopo? Gli arrivano cinquanta euro di bonus.",
+  "tag": ""
  },
  {
   "id": "l05",
-  "text": "Cinquanta euro: altro che taxi. [excited] E per ogni amico che usa il suo codice, altri cinquanta.",
-  "tag": "[laughs]"
+  "text": "Cinquanta euro: altro che taxi. E per ogni amico che usa il suo codice, altri cinquanta.",
+  "tag": ""
  },
  {
   "id": "l06",
-  "text": "Stesso kebab, stessa notte... [smug] ma lui torna a casa in taxi.",
-  "tag": "[slowly]"
+  "text": "Stesso kebab, stessa notte... ma lui torna a casa in taxi.",
+  "tag": ""
  },
  {
   "id": "l07",
-  "text": "Vuoi il tutorial completo? [playfully] Scrivimi.",
-  "tag": "[confident]"
+  "text": "Vuoi il tutorial completo? Scrivimi.",
+  "tag": ""
  }
 ]

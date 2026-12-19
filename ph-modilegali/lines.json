@@ -6,7 +6,7 @@
   "voice": "im_nicola",
   "speed": 1.2,
   "lang": "it",
-  "tag": "[confident]"
+  "tag": ""
  },
  {
   "id": "l01",
@@ -15,7 +15,7 @@
   "voice": "im_nicola",
   "speed": 1.2,
   "lang": "it",
-  "tag": "[matter-of-fact]"
+  "tag": ""
  },
  {
   "id": "l02",
@@ -24,7 +24,7 @@
   "voice": "im_nicola",
   "speed": 1.2,
   "lang": "it",
-  "tag": "[serious]"
+  "tag": ""
  },
  {
   "id": "l03",
@@ -33,7 +33,7 @@
   "voice": "im_nicola",
   "speed": 1.2,
   "lang": "it",
-  "tag": "[confident]"
+  "tag": ""
  },
  {
   "id": "l04",
@@ -42,7 +42,7 @@
   "voice": "im_nicola",
   "speed": 1.2,
   "lang": "it",
-  "tag": "[assertive]"
+  "tag": ""
  },
  {
   "id": "l05",
@@ -51,7 +51,7 @@
   "voice": "im_nicola",
   "speed": 1.2,
   "lang": "it",
-  "tag": "[calm]"
+  "tag": ""
  },
  {
   "id": "l06",
@@ -60,7 +60,7 @@
   "voice": "im_nicola",
   "speed": 1.2,
   "lang": "it",
-  "tag": "[matter-of-fact]"
+  "tag": ""
  },
  {
   "id": "l07",
@@ -69,6 +69,6 @@
   "voice": "im_nicola",
   "speed": 1.2,
   "lang": "it",
-  "tag": "[confident]"
+  "tag": ""
  }
 ]

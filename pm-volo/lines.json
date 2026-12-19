@@ -1,42 +1,42 @@
 [
  {
   "id": "l00",
-  "text": "Hai trovato un volo a dieci euro... [gasps] ma al gate ti fermano.",
-  "tag": "[excited]"
+  "text": "Hai trovato un volo a dieci euro... ma al gate ti fermano.",
+  "tag": ""
  },
  {
   "id": "l01",
   "text": "Il bagaglio è troppo grande: cinquanta euro.",
-  "tag": "[shocked]"
+  "tag": ""
  },
  {
   "id": "l02",
   "text": "La persona normale si mette addosso tre felpe e due giubbotti, per non pagare.",
-  "tag": "[laughs]"
+  "tag": ""
  },
  {
   "id": "l03",
   "text": "La persona furba, invece, apre un conto Buddy con un codice amico, e paga il volo, dieci euro, con la carta Buddy.",
-  "tag": "[mischievously]"
+  "tag": ""
  },
  {
   "id": "l04",
-  "text": "E sai cosa succede dopo? [excited] Gli arrivano cinquanta euro di bonus.",
-  "tag": "[intrigued]"
+  "text": "E sai cosa succede dopo? Gli arrivano cinquanta euro di bonus.",
+  "tag": ""
  },
  {
   "id": "l05",
   "text": "Cinquanta euro: il bagaglio è pagato. E per ogni amico che usa il suo codice, altri cinquanta.",
-  "tag": "[excited]"
+  "tag": ""
  },
  {
   "id": "l06",
-  "text": "Stesso volo. [smug] Ma lui sale sull'aereo... senza sudare.",
-  "tag": "[slowly]"
+  "text": "Stesso volo. Ma lui sale sull'aereo... senza sudare.",
+  "tag": ""
  },
  {
   "id": "l07",
-  "text": "Vuoi il tutorial completo? [playfully] Scrivimi.",
-  "tag": "[confident]"
+  "text": "Vuoi il tutorial completo? Scrivimi.",
+  "tag": ""
  }
 ]

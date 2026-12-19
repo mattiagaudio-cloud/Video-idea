@@ -1,42 +1,42 @@
 [
  {
   "id": "l00",
-  "text": "Primo appuntamento. Arriva il conto: [gasps] sessanta euro.",
-  "tag": "[dramatic]"
+  "text": "Primo appuntamento. Arriva il conto: sessanta euro.",
+  "tag": ""
  },
  {
   "id": "l01",
   "text": "E lei ti guarda... per vedere cosa fai.",
-  "tag": "[whispers]"
+  "tag": ""
  },
  {
   "id": "l02",
-  "text": "La persona normale dice: facciamo alla romana? [laughs] E non la rivede più.",
-  "tag": "[sarcastic]"
+  "text": "La persona normale dice: facciamo alla romana? E non la rivede più.",
+  "tag": ""
  },
  {
   "id": "l03",
   "text": "La persona furba, invece, apre un conto Buddy con un codice amico, e paga la cena con la carta Buddy.",
-  "tag": "[mischievously]"
+  "tag": ""
  },
  {
   "id": "l04",
-  "text": "E sai cosa succede dopo? [excited] Gli arrivano cinquanta euro di bonus.",
-  "tag": "[intrigued]"
+  "text": "E sai cosa succede dopo? Gli arrivano cinquanta euro di bonus.",
+  "tag": ""
  },
  {
   "id": "l05",
   "text": "Cinquanta euro: il prossimo appuntamento è già pagato. E per ogni amico che usa il suo codice, altri cinquanta.",
-  "tag": "[excited]"
+  "tag": ""
  },
  {
   "id": "l06",
-  "text": "Stesso conto. [smug] Ma lui, il secondo appuntamento, ce l'ha.",
-  "tag": "[slowly]"
+  "text": "Stesso conto. Ma lui, il secondo appuntamento, ce l'ha.",
+  "tag": ""
  },
  {
   "id": "l07",
-  "text": "Vuoi il tutorial completo? [playfully] Scrivimi.",
-  "tag": "[confident]"
+  "text": "Vuoi il tutorial completo? Scrivimi.",
+  "tag": ""
  }
 ]
