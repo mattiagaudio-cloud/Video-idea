@@ -11,7 +11,7 @@ import numpy as np
 ap = argparse.ArgumentParser(); ap.add_argument('proj'); ap.add_argument('--tempo', type=float, default=1.15); ap.add_argument('--gap', type=float, default=.14)
 ap.add_argument('--voice', default='13Cuh3NuYvWOVQtLbRN8'); ap.add_argument('--model', default='eleven_v3'); ap.add_argument('--only', default=''); ap.add_argument('--squeeze', type=float, default=.12)
 ap.add_argument('--stability', type=float, default=None); ap.add_argument('--similarity', type=float, default=None); ap.add_argument('--style', type=float, default=None); ap.add_argument('--boost', action='store_true')
-ap.add_argument('--whole', action='store_true')  # one request for the whole script, like the ElevenLabs app (continuous, natural prosody)  # v3: 0.0 creative (most expressive), 0.5 natural, 1.0 robust
+ap.add_argument('--raw', action='store_true'); ap.add_argument('--whole', action='store_true')  # one request for the whole script, like the ElevenLabs app (continuous, natural prosody)  # v3: 0.0 creative (most expressive), 0.5 natural, 1.0 robust
 a = ap.parse_args(); P = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', a.proj); SR = 48000
 LINES = json.load(open(f'{P}/lines.json')); os.makedirs(f'{P}/audio/el', exist_ok=True)
 only = {int(x) for x in a.only.split(',') if x}
@@ -31,6 +31,21 @@ SKEY = lambda full: hashlib.md5((f"{a.voice}|{a.model}|{full}" + (f"|s{a.stabili
 if a.whole:
     FULL = '\n'.join(f"{l.get('tag', '[confident]')} {l['text']}".strip() for l in LINES)
     BIG = tts(FULL, '99_whole_' + SKEY(FULL)); XB = decode(BIG['audio_base64']); BCH = ''.join(BIG['alignment']['characters']); cur = 0
+    if a.raw:  # keep the take exactly as generated: no cuts, no tempo, no pause changes; only lead-in trimmed
+        al = BIG['alignment']; st, en = al['character_start_times_seconds'], al['character_end_times_seconds']; lines = []
+        for k, l in enumerate(LINES):
+            off = BCH.find(l['text'], cur); assert off >= 0, l['text']; cur = off + len(l['text'])
+            ws = [{'w': m.group(), 't0': st[off + m.start()], 't1': en[min(off + m.end() - 1, len(en) - 1)]} for m in re.finditer(r'\S+', l['text'])]
+            lines.append({'id': l.get('id', f'l{k:02d}'), 'text': l['text'], 'words': ws})
+        lead = max(0, lines[0]['words'][0]['t0'] - .1); i0 = int(lead * SR); buf = XB[i0:]
+        for L_ in lines:
+            for w in L_['words']: w['t0'] = round(w['t0'] - lead, 3); w['t1'] = round(w['t1'] - lead, 3)
+            L_['t0'], L_['t1'] = L_['words'][0]['t0'], L_['words'][-1]['t1']
+        dur = len(buf) / SR + .4; buf = np.pad(buf, (0, int(.4 * SR))); pk = np.abs(buf).max(); buf = buf / pk * .89
+        w = wave.open(f'{P}/audio/voce.wav', 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((buf * 32767).astype(np.int16).tobytes()); w.close()
+        TL = json.load(open(f'{P}/timeline.json')) if os.path.exists(f'{P}/timeline.json') else {}
+        json.dump({**TL, 'dur': round(dur, 3), 'lines': lines}, open(f'{P}/timeline.json', 'w'), ensure_ascii=False)
+        print('raw dur', round(dur, 2)); [print(f"{L_['t0']:6.2f} {L_['text']}") for L_ in lines]; sys.exit()
 for k, l in enumerate(LINES):
     tag = l.get('tag', '[confident]'); full = f"{tag} {l['text']}".strip()
     if a.whole:

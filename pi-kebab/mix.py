@@ -104,7 +104,7 @@ for i, e in enumerate(E['ev']):
     f, g = M[e['type']]; add(fx, np.asarray(f(), float), e['t'], g * e.get('v', 1.0), pan=((i * 37) % 9 - 4) / 14)
 raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', os.path.join(HERE, 'audio/voce.wav'), '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True).stdout
 v = np.frombuffer(raw, dtype=np.float32).astype(float)
-v = compress(hp(v, 80), thr=.18, ratio=3); v = v / (np.sqrt(np.mean(v[np.abs(v) > .01] ** 2)) + 1e-9) * .22
+v = hp(v, 80) if os.environ.get('RAWVOICE') else compress(hp(v, 80), thr=.18, ratio=3); v = v / (np.sqrt(np.mean(v[np.abs(v) > .01] ** 2)) + 1e-9) * .22
 vb = np.zeros((N, 2)); add(vb, v, 0.0, 1.0, 0.0)
 VU = bool(os.environ.get('VOICEUP'))  # voice forward: harder compression, effects lower and ducked more
 if VU: vb = np.stack([compress(vb[:, c], thr=.12, ratio=4) for c in range(2)], 1) * 1.35
