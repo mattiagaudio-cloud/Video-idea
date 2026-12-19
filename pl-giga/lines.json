@@ -1,42 +1,42 @@
 [
  {
   "id": "l00",
-  "text": "Hai finito i giga... e mancano ancora venti giorni al rinnovo.",
-  "tag": "[confident]"
+  "text": "Hai finito i giga... [gasps] e mancano ancora venti giorni al rinnovo.",
+  "tag": "[panicked]"
  },
  {
   "id": "l01",
   "text": "Niente storie, niente mappe, niente vocali.",
-  "tag": "[serious]"
+  "tag": "[frustrated]"
  },
  {
   "id": "l02",
   "text": "La persona normale gira per la città a caccia di Wi-Fi, e chiede l'hotspot a tutti.",
-  "tag": "[matter-of-fact]"
+  "tag": "[sarcastic]"
  },
  {
   "id": "l03",
   "text": "La persona furba, invece, apre un conto Buddy con un codice amico, e fa una ricarica di dieci euro con la carta Buddy.",
-  "tag": "[assertive]"
+  "tag": "[mischievously]"
  },
  {
   "id": "l04",
-  "text": "E sai cosa succede dopo? Gli arrivano cinquanta euro di bonus.",
-  "tag": "[confident]"
+  "text": "E sai cosa succede dopo? [excited] Gli arrivano cinquanta euro di bonus.",
+  "tag": "[intrigued]"
  },
  {
   "id": "l05",
   "text": "Cinquanta euro: giga per mesi. E per ogni amico che usa il suo codice, altri cinquanta.",
-  "tag": "[calm]"
+  "tag": "[excited]"
  },
  {
   "id": "l06",
-  "text": "Stessi giga finiti. Ma lui, adesso, è di nuovo online.",
+  "text": "Stessi giga finiti. [smug] Ma lui, adesso, è di nuovo online.",
   "tag": "[slowly]"
  },
  {
   "id": "l07",
-  "text": "Vuoi il tutorial completo? Scrivimi.",
+  "text": "Vuoi il tutorial completo? [playfully] Scrivimi.",
   "tag": "[confident]"
  }
 ]

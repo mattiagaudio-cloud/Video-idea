@@ -1,42 +1,42 @@
 [
  {
   "id": "l00",
-  "text": "Apri il frigo... e dentro c'è solo un limone.",
-  "tag": "[confident]"
+  "text": "Apri il frigo... [gasps] e dentro c'è solo un limone.",
+  "tag": "[dramatic]"
  },
  {
   "id": "l01",
   "text": "E allo stipendio mancano ancora dieci giorni.",
-  "tag": "[serious]"
+  "tag": "[sighs]"
  },
  {
   "id": "l02",
   "text": "La persona normale ordina il delivery tutte le sere, e a metà mese è al verde.",
-  "tag": "[matter-of-fact]"
+  "tag": "[sarcastic]"
  },
  {
   "id": "l03",
   "text": "La persona furba, invece, apre un conto Buddy con un codice amico, e fa una spesa di almeno dieci euro con la carta Buddy.",
-  "tag": "[assertive]"
+  "tag": "[mischievously]"
  },
  {
   "id": "l04",
-  "text": "E sai cosa succede dopo? Gli arrivano cinquanta euro di bonus.",
-  "tag": "[confident]"
+  "text": "E sai cosa succede dopo? [excited] Gli arrivano cinquanta euro di bonus.",
+  "tag": "[intrigued]"
  },
  {
   "id": "l05",
   "text": "Cinquanta euro: il frigo è pieno per una settimana. E per ogni amico che usa il suo codice, altri cinquanta.",
-  "tag": "[calm]"
+  "tag": "[excited]"
  },
  {
   "id": "l06",
-  "text": "Stesso frigo. Ma stavolta, quando lo apri, c'è da mangiare.",
+  "text": "Stesso frigo. [smug] Ma stavolta, quando lo apri, c'è da mangiare.",
   "tag": "[slowly]"
  },
  {
   "id": "l07",
-  "text": "Vuoi il tutorial completo? Scrivimi.",
+  "text": "Vuoi il tutorial completo? [playfully] Scrivimi.",
   "tag": "[confident]"
  }
 ]
