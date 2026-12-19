@@ -9,7 +9,7 @@ Generated line audio is cached in <proj>/audio/el/ (keyed by voice+tag+text), so
 import sys, json, re, os, base64, hashlib, subprocess, urllib.request, wave, argparse
 import numpy as np
 ap = argparse.ArgumentParser(); ap.add_argument('proj'); ap.add_argument('--tempo', type=float, default=1.15); ap.add_argument('--gap', type=float, default=.14)
-ap.add_argument('--voice', default='13Cuh3NuYvWOVQtLbRN8'); ap.add_argument('--model', default='eleven_v3'); ap.add_argument('--only', default='')
+ap.add_argument('--voice', default='13Cuh3NuYvWOVQtLbRN8'); ap.add_argument('--model', default='eleven_v3'); ap.add_argument('--only', default=''); ap.add_argument('--squeeze', type=float, default=.12)
 a = ap.parse_args(); P = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', a.proj); SR = 48000
 LINES = json.load(open(f'{P}/lines.json')); os.makedirs(f'{P}/audio/el', exist_ok=True)
 only = {int(x) for x in a.only.split(',') if x}
@@ -39,7 +39,33 @@ for k, l in enumerate(LINES):
     while j < min(len(x), i1 + int(.35 * SR)) and env[j:j + 480].max() > .01: j += 480
     seg = x[int(a0 * SR):j + int(.04 * SR)]; n = int(.008 * SR); seg[:n] *= np.linspace(0, 1, n); seg[-n:] *= np.linspace(1, 0, n)
     seg = tempo(seg)
-    ws = [{'w': w, 't0': round(t + (st[s] - a0) / a.tempo, 3), 't1': round(t + (en[min(e, len(en) - 1)] - a0) / a.tempo, 3)} for w, s, e in words]
+    ws = [{'w': w, 't0': (st[s] - a0) / a.tempo, 't1': (en[min(e, len(en) - 1)] - a0) / a.tempo} for w, s, e in words]
+    # squeeze silent pauses inside the line down to --squeeze seconds (fast dialogue), remapping word times
+    if a.squeeze > 0:
+        hop = 240; E = np.array([np.sqrt(np.mean(seg[i:i + hop] ** 2) + 1e-12) for i in range(0, len(seg) - hop, hop)]); db = 20 * np.log10(E / E.max())
+        sil = db < -38; cuts = []; i = int(ws[0]['t1'] * SR / hop)
+        while i < len(sil):
+            if sil[i]:
+                j = i
+                while j < len(sil) and sil[j]: j += 1
+                if j < len(sil) and (j - i) * hop / SR > a.squeeze + .04: keep = int(a.squeeze * SR / hop); cuts.append(((i + keep // 2) * hop, (j - (keep - keep // 2)) * hop))
+                i = j
+            else: i += 1
+        if cuts:
+            parts, prev = [], 0
+            for c0, c1 in cuts: parts.append(seg[prev:c0]); prev = c1
+            parts.append(seg[prev:]); f = int(.005 * SR)
+            for q in parts[1:]: q[:f] *= np.linspace(0, 1, f)
+            for q in parts[:-1]: q[-f:] *= np.linspace(1, 0, f)
+            seg = np.concatenate(parts)
+            def mp(x):
+                r = 0
+                for c0, c1 in cuts:
+                    if x * SR >= c1: r += (c1 - c0) / SR
+                    elif x * SR > c0: r += x - c0 / SR
+                return x - r
+            for w in ws: w['t0'], w['t1'] = mp(w['t0']), mp(w['t1'])
+    ws = [{'w': w['w'], 't0': round(t + w['t0'], 3), 't1': round(t + w['t1'], 3)} for w in ws]
     lines.append({'id': l.get('id', f'l{k:02d}'), 'text': l['text'], 't0': ws[0]['t0'], 't1': ws[-1]['t1'], 'words': ws})
     out.append((t, seg)); t += len(seg) / SR + a.gap
 dur = t - a.gap + .6; buf = np.zeros(int(dur * SR) + 1)
