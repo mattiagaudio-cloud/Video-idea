@@ -84,7 +84,7 @@ export function pump(x, y, s, val, opt = {}) { const col = opt.col || P.mint; X.
   const hd = X.createLinearGradient(0, -300, 0, -210); hd.addColorStop(0, opt.head || '#24c47e'); hd.addColorStop(1, opt.head2 || '#139a5f'); X.save(); path(-150, -300, 300, 600, 40); X.clip(); box(-150, -300, 300, 90, 0, hd); X.restore();
   tx('BENZINA', 0, -255, 40, '#fff', 'Anton'); box(-122, -185, 244, 150, 20, '#07090d'); glow(col, 30, () => { X.font = F(64, 'JB Mono'); const w = X.measureText(val).width; tx(val, 0, -108, Math.min(64, 64 * 210 / w), col, 'JB Mono'); });
   box(-110, 0, 220, 190, 24, '#2b2838'); for (let r = 0; r < 2; r++) for (let c = 0; c < 3; c++) box(-86 + c * 62, 28 + r * 56, 48, 40, 10, r === 0 && c === 2 ? (opt.head || '#24c47e') : '#4a465c'); tx('SELF 24H', 0, 162, 26, 'rgba(255,255,255,.7)', 'Inter');
-  X.strokeStyle = '#2b2838'; X.lineWidth = 16; X.lineCap = 'round'; X.beginPath(); X.moveTo(150, 40); X.bezierCurveTo(240, 90, 240, 280, 170, 330); X.stroke(); X.restore(); }
+  if (!opt.noHose) { X.strokeStyle = '#2b2838'; X.lineWidth = 16; X.lineCap = 'round'; X.beginPath(); X.moveTo(150, 40); X.bezierCurveTo(240, 90, 240, 280, 170, 330); X.stroke(); } X.restore(); }
 export function toast(y, a, title, sub, amt, col = '#1fbf74') { if (a <= 0) return; X.save(); X.translate(540, lerp(-220, y, eo(clamp(a)))); X.globalAlpha = clamp(a * 2);
   X.save(); X.shadowColor = 'rgba(0,0,0,.4)'; X.shadowBlur = 50; X.shadowOffsetY = 20; box(-470, -86, 940, 172, 40, 'rgba(255,255,255,.96)'); X.restore();
   box(-438, -52, 104, 104, 26, col); tx('€', -386, 4, 62, '#fff', 'Inter'); tx(title, -310, -22, 40, P.ink, 'Inter', 700, 'left'); tx(sub, -310, 28, 29, '#8b8b98', 'Inter', 700, 'left'); tx(amt, 440, 0, 54, col, 'Inter', 700, 'right'); X.restore(); }
