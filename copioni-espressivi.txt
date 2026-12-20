@@ -5,38 +5,17 @@ I tag tra [ ] sono emozioni: ElevenLabs non li legge ad alta voce, li recita.
 ==================================================
 1 – CINEMA
 ==================================================
-[shouting] FERMO!! [urgent] Non pagare il cinema così!
-[conspiratorial] Stesso biglietto... ma uno dei due ci ha preso un bonus di CINQUANTA euro!
-[sarcastic] Marco paga con la solita carta: dieci euro... [sighs] andati. Ciao!
-[excited] Giulia invece... apre un conto Buddy con un codice amico, e paga lo stesso film con la carta Buddy!
-[curious] Risultato? [laughs] Biglietto pagato... e QUARANTA euro in tasca!!
-[excited] E non è finita! Per ogni amico che usa il suo codice, altri cinquanta, fino a cento! [mischievously] Indovina chi offre il prossimo film?
-[matter-of-fact] Basta un acquisto da almeno dieci euro, entro trenta giorni. Vale fino al venti gennaio!
-[playfully] Vuoi il tutorial completo? Scrivimi!
+[shouting] FERMO!! [urgent] Ok... non pagare il cinema così! [conspiratorial] Marco e Giulia vanno al cinema insieme: stesso film, stesso biglietto da dieci euro... ma Giulia ci ha guadagnato QUARANTA euro! [sarcastic] Marco paga con la solita carta: dieci euro... [sighs] andati. Ciao! [excited] Giulia invece... apre un conto Buddy con un codice amico, e paga il biglietto con la carta Buddy! [curious] Risultato? [laughs] Le arrivano cinquanta euro: biglietto pagato... e QUARANTA euro in tasca!! [excited] E non è finita! Per ogni amico che usa il suo codice, altri cinquanta, fino a cento! [mischievously] Indovina chi offre il prossimo film? [matter-of-fact] Basta un acquisto da almeno dieci euro, entro trenta giorni. Vale fino al venti gennaio! [playfully] Vuoi il tutorial completo? Scrivimi!
 
 ==================================================
 2 – BENZINA
 ==================================================
-[shouting] FERMO!! [urgent] Non fare benzina così!
-[conspiratorial] Stesso pieno... ma uno dei due ci ha preso un bonus di CINQUANTA euro!
-[sarcastic] Luca paga con la solita carta: venti euro... [sighs] andati. Ciao!
-[excited] Sara invece... apre un conto Buddy con un codice amico, e fa la stessa benzina con la carta Buddy!
-[curious] Risultato? [laughs] Pieno pagato... e TRENTA euro in tasca!!
-[excited] E non è finita! Per ogni amico che usa il suo codice, altri cinquanta, fino a cento! [mischievously] Indovina chi offre il prossimo pieno?
-[matter-of-fact] Basta un acquisto da almeno dieci euro, entro trenta giorni. Vale fino al venti gennaio!
-[playfully] Vuoi il tutorial completo? Scrivimi!
+[shouting] FERMO!! [urgent] Ok... non fare benzina così! [conspiratorial] Luca e Sara si fermano allo stesso distributore: venti euro di benzina a testa... ma Sara ci ha guadagnato TRENTA euro! [sarcastic] Luca paga con la solita carta: venti euro... [sighs] andati. Ciao! [excited] Sara invece... apre un conto Buddy con un codice amico, e paga la benzina con la carta Buddy! [curious] Risultato? [laughs] Le arrivano cinquanta euro: benzina pagata... e TRENTA euro in tasca!! [excited] E non è finita! Per ogni amico che usa il suo codice, altri cinquanta, fino a cento! [mischievously] Indovina chi offre il prossimo pieno? [matter-of-fact] Basta un acquisto da almeno dieci euro, entro trenta giorni. Vale fino al venti gennaio! [playfully] Vuoi il tutorial completo? Scrivimi!
 
 ==================================================
 3 – CAPODANNO
 ==================================================
-[shouting] FERMO!! [urgent] Non pagare l'ingresso di Capodanno così!
-[conspiratorial] Stesso ingresso... ma uno dei due ci ha preso un bonus di CINQUANTA euro!
-[sarcastic] Davide paga con la solita carta: venti euro... [sighs] andati. Ciao!
-[excited] Chiara invece... apre un conto Buddy con un codice amico, e paga la stessa festa con la carta Buddy!
-[curious] Risultato? [laughs] Ingresso pagato... e TRENTA euro in tasca!!
-[excited] E non è finita! Per ogni amico che usa il suo codice, altri cinquanta, fino a cento! [mischievously] Indovina chi offre il primo giro?
-[matter-of-fact] Basta un acquisto da almeno dieci euro, entro trenta giorni. Vale fino al venti gennaio!
-[playfully] Vuoi il tutorial completo? Scrivimi!
+[shouting] FERMO!! [urgent] Ok... non pagare l'ingresso di Capodanno così! [conspiratorial] Davide e Chiara vanno alla stessa festa: ingresso con drink, venti euro a testa... ma Chiara ci ha guadagnato TRENTA euro! [sarcastic] Davide paga con la solita carta: venti euro... [sighs] andati. Ciao! [excited] Chiara invece... apre un conto Buddy con un codice amico, e paga l'ingresso con la carta Buddy! [curious] Risultato? [laughs] Le arrivano cinquanta euro: ingresso pagato... e TRENTA euro in tasca!! [excited] E non è finita! Per ogni amico che usa il suo codice, altri cinquanta, fino a cento! [mischievously] Indovina chi offre il primo giro? [matter-of-fact] Basta un acquisto da almeno dieci euro, entro trenta giorni. Vale fino al venti gennaio! [playfully] Vuoi il tutorial completo? Scrivimi!
 
 ==================================================
 4 – UBRIACO (3D)
