@@ -52,10 +52,10 @@ function caption(t, G, KEY, darkBg) { const g = G.find(g => t >= g.t0 && t < g.t
 export function run(C) { fetch('timeline.json').then(r => r.json()).then(TL => {
   const L = TL.lines, G = capGroups3(TL);
   const w = (i, re) => wt(L[i], re);
-  const S = { fermo: w(0, /Fermo/), cosi: w(0, /così/), stesso: w(1, /Stess/), ma: w(1, /^ma/), bon: w(1, /bonus/), c50: w(1, /cinquanta/), p1: w(2, /paga/), carta1: w(2, /carta/), and: w(2, /andati/),
-    apre: w(3, /apre/), cod: w(3, /codice/), paga2: w(3, /^paga|^fa$/), carta2: w(3, /Buddy/, 1), pag: w(4, /pagato/), tas: w(4, /tasca/), amico: w(5, /amico/), alt: w(5, /altri/), cen: w(5, /cento/), ind: w(5, /Indovina/),
+  const S = { fermo: w(0, /FERMO|Fermo/), n1: w(1, new RegExp(C.who1)), n2: w(1, new RegExp(C.who2)), cosi: w(0, /così/), stesso: w(1, /Stess/), ma: w(1, /^ma$/), bon: w(1, /guadagnato/), c50: w(1, /QUARANTA|TRENTA|quaranta|trenta/), p1: w(2, /paga/), carta1: w(2, /carta/), and: w(2, /andati/),
+    apre: w(3, /apre/), cod: w(3, /codice/), paga2: w(3, /^paga|^fa$/), carta2: w(3, /Buddy/, 1), pag: w(4, /pagat/), tas: w(4, /tasca/), amico: w(5, /amico/), alt: w(5, /altri/), cen: w(5, /cento/), ind: w(5, /Indovina/),
     acq: w(6, /acquisto/), tre: w(6, /trenta/), vale: w(6, /Vale/), ven: w(6, /venti/) };
-  const KEY = /^(Fermo|così|bonus|cinquanta|carta|andati|Buddy|codice|pagato|tasca|amico|cento|Indovina|acquisto|dieci|trenta|venti|tutorial|Scrivimi|quaranta|venti)$/i;
+  const KEY = /^(guadagnato|Fermo|così|bonus|cinquanta|carta|andati|Buddy|codice|pagato|tasca|amico|cento|Indovina|acquisto|dieci|trenta|venti|tutorial|Scrivimi|quaranta|venti)$/i;
   function render(t) {
     let i = 0; for (let k = 0; k < L.length; k++) if (t >= L[k].t0 - .1) i = k;
     X.setTransform(SC, 0, 0, SC, 0, 0); X.globalAlpha = 1; const sh = Math.max(0, 1 - Math.abs(t - S.fermo) * 4) * 14;
@@ -64,7 +64,8 @@ export function run(C) { fetch('timeline.json').then(r => r.json()).then(TL => {
       pop(clamp((t - S.fermo + .05) / .2), 540, 330, () => { X.fillStyle = RED; X.fillRect(-380, -120, 760, 240); T('FERMO!', 0, 8, 200, '#fff'); }, -.05, 2.2);
       pop(clamp((t - S.cosi + .2) / .25), 540, 500, () => { X.fillStyle = YEL; X.fillRect(-260, -42, 520, 84); T(C.sticker, 0, 4, 52, INK); }, .04); }
     else if (i === 1) { paper(t); const gone = t > S.ma, won = t > S.bon - .1; plate(290, 760, C.icon, C.price + ',00 €', clamp((t - L[1].t0 + .1) / .3), gone, t); plate(790, 760, C.icon, C.price + ',00 €', clamp((t - L[1].t0) / .3), false, t);
-      T('=', 540, 760, 110, INK); if (won) { badge('+50 €', 860, 520, clamp((t - S.bon + .1) / .25), GRN, 80, .1); pop(clamp((t - S.c50 + .1) / .3), 540, 1180, () => { T('bonus', 0, -70, 54, INK, 'Inter', 700); T('50 €', 0, 40, 170, GRN); }); coinFall(t, S.c50, 14); } }
+      T('=', 540, 760, 110, INK); nameTag(C.who1.toUpperCase(), 290, 1100, clamp((t - S.n1 + .1) / .25)); nameTag(C.who2.toUpperCase(), 790, 1100, clamp((t - S.n2 + .1) / .25), '#ffb3c1');
+      if (won) { badge('+' + C.gain + ' €', 880, 520, clamp((t - S.bon + .1) / .25), GRN, 80, .1); pop(clamp((t - S.c50 + .1) / .3), 540, 1220, () => { T(C.who2 + ' ci ha guadagnato', 0, -80, 50, INK, 'Inter', 700); T('+' + C.gain + ' €', 0, 40, 170, GRN); }); coinFall(t, S.c50, 14); } }
     else if (i === 2) { paper(t); nameTag(C.who1.toUpperCase(), 200, 300, clamp((t - L[2].t0 + .1) / .25)); const ap = ease(clamp((t - S.carta1 + .3) / .4)); pos(540, 820, 1.25, C.icon, C.price + ',00 €', t > S.carta1 + .3, t); bankCard(lerp(900, 640, ap), lerp(1150, 900, ap), 1.05, -.2, false);
       if (t > S.and - .1) { badge('-' + C.price + ' €', 860, 520, clamp((t - S.and + .1) / .25), RED, 72); pop(clamp((t - S.and) / .3), 540, 1260, () => { T(C.price + ' €', 0, 0, 150, CORAL); X.strokeStyle = CORAL; X.lineWidth = 12; X.beginPath(); X.moveTo(-150, 0); X.lineTo(150, 0); X.stroke(); }); } }
     else if (i === 3) { paper(t); nameTag(C.who2.toUpperCase(), 200, 300, clamp((t - L[3].t0 + .1) / .25), '#ffb3c1');
@@ -72,7 +73,7 @@ export function run(C) { fetch('timeline.json').then(r => r.json()).then(TL => {
       else { const ap = ease(clamp((t - S.paga2 + .1) / .4)); pos(540, 820, 1.25, C.icon, C.price + ',00 €', t > S.carta2, t); bankCard(lerp(900, 640, ap), lerp(1150, 900, ap), 1.05, -.2, true); if (t > S.carta2) check(820, 560, 1.3, clamp((t - S.carta2) / .25)); } }
     else if (i === 4) { paper(t); notif(230, clamp((t - L[4].t0 + .35) / .4), t); const r1 = clamp((t - L[4].t0 - .3) / .3), r2 = clamp((t - L[4].t0 - .6) / .3);
       pop(r1, 540, 600, () => { T(C.item.toUpperCase(), -380, 0, 70, INK, 'Anton', 400, 'left'); T('-' + C.price + ' €', 380, 0, 90, RED, 'Anton', 400, 'right'); });
-      pop(r2, 540, 760, () => { T('BONUS', -380, 0, 70, INK, 'Anton', 400, 'left'); T('+50 €', 380, 0, 90, GRN, 'Anton', 400, 'right'); });
+      pop(r2, 540, 760, () => { T('ARRIVANO', -380, 0, 70, INK, 'Anton', 400, 'left'); T('+50 €', 380, 0, 90, GRN, 'Anton', 400, 'right'); });
       if (t > S.pag - .1) { X.fillStyle = INK; X.fillRect(160, 870, 760 * ease(clamp((t - S.pag + .1) / .3)), 6); }
       if (t > S.tas - .3) { pop(clamp((t - S.tas + .3) / .3), 540, 1100, () => { T('IN TASCA', 0, -110, 60, INK); T('+' + C.gain + ' €', 0, 40, 230, GRN); }, -.03); coinFall(t, S.tas - .2, 18); } }
     else if (i === 5) { paper(t); if (t < S.ind - .15) { ticket(540, 430, C.who2, clamp((t - L[5].t0 + .1) / .3));
