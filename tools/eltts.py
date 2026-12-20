@@ -29,7 +29,7 @@ VS = {k: v for k, v in {'stability': a.stability, 'similarity_boost': a.similari
 out, t, lines = [], .1, []
 SKEY = lambda full: hashlib.md5((f"{a.voice}|{a.model}|{full}" + (f"|s{a.stability}" if a.stability is not None and len(VS) == 1 else (f"|{json.dumps(VS, sort_keys=True)}" if VS else ""))).encode()).hexdigest()[:10]
 if a.whole:
-    FULL = '\n'.join(f"{l.get('tag', '[confident]')} {l['text']}".strip() for l in LINES)
+    FULL = (' ' if a.raw else '\n').join(f"{l.get('tag', '[confident]')} {l['text']}".strip() for l in LINES)
     BIG = tts(FULL, '99_whole_' + SKEY(FULL)); XB = decode(BIG['audio_base64']); BCH = ''.join(BIG['alignment']['characters']); cur = 0
     if a.raw:  # keep the take exactly as generated: no cuts, no tempo, no pause changes; only lead-in trimmed
         al = BIG['alignment']; st, en = al['character_start_times_seconds'], al['character_end_times_seconds']; lines = []
