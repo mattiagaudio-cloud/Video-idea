@@ -36,7 +36,7 @@ export function run(C) { fetch('timeline.json').then(r => r.json()).then(TL => {
     X.setTransform(SC, 0, 0, SC, 0, 0); X.globalAlpha = 1; const sh = Math.max(0, 1 - Math.abs(t - S.fermo) * 4) * 16 + Math.max(0, 1 - Math.abs(t - S.and) * 5) * 10 + Math.max(0, 1 - Math.abs(t - S.tas + .2) * 5) * 8;
     const z = i === 1 || i === 7 ? 1 : 1.1; cam(z * (1 + .025 * Math.exp(-Math.max(0, t - L[i].t0) * 5)), (h(Math.floor(t * 30)) - .5) * sh, (h(Math.floor(t * 30) + 7) - .5) * sh + (z > 1 ? 60 : 0)); desk(t);
     if (i === 0) { const y0 = lerp(-500, 380, ease(clamp(t / .5)));
-      receipt(540, y0, 660, 'DISTRIBUTORE 24H', [['BENZINA', P, { t: .2 }], ['LITRI', '11,2', { t: .4 }], ['', '', { t: .55, line: 1 }], ['TOTALE', P, { t: .7, big: 1 }], ['CARTA', 'SOLITA', { t: 1.0 }]], t, { rot: -.02 });
+      receipt(540, y0, 660, 'DISTRIBUTORE 24H', [['BENZINA', P, { t: .2 }], ['LITRI', (C.price / 1.79).toFixed(1).replace('.', ','), { t: .4 }], ['', '', { t: .55, line: 1 }], ['TOTALE', P, { t: .7, big: 1 }], ['CARTA', 'SOLITA', { t: 1.0 }]], t, { rot: -.02 });
       stamp('FERMO!', 540, 760, clamp((t - S.fermo + .05) / .18), RED, -.16, 190);
       note(['NON PAGARE COSÌ'], 560, 1180, clamp((t - S.cosi + .2) / .25), .05, YEL, 72); }
     else if (i === 1) { const lost = clamp((t - S.ma) / .3);

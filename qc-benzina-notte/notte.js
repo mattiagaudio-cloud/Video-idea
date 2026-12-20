@@ -21,6 +21,7 @@ export function pump(x, y, s, val, col = NEON, label = 'BENZINA') { X.save(); X.
   rr(-120, -230, 240, 470, 30, '#e9e6f2'); rr(-120, -230, 240, 70, [30, 30, 0, 0], col === RED ? '#c23434' : '#21a35b'); T(label, 0, -194, 34, '#fff', 'Anton');
   rr(-104, -140, 208, 120, 14, '#0a0d10'); X.font = "700 58px 'JB Mono'"; const fw = X.measureText(val).width; NT(val, 0, -80, Math.min(58, 58 * 180 / fw), col, 'JB Mono');
   rr(-80, 10, 160, 120, 14, '#cfcbdb'); emoji('⛽', 0, 70, 70); X.strokeStyle = '#2a2638'; X.lineWidth = 12; X.lineCap = 'round'; X.beginPath(); X.moveTo(120, 40); X.bezierCurveTo(190, 80, 180, 220, 130, 260); X.stroke(); X.restore(); }
+let PRICE = 20, GAIN = '30';
 const eur = v => v.toFixed(2).replace('.', ',') + ' €';
 function phone(x, y, t, tc, a) { pop(a, x, y, () => { glow(NEON, 50, () => rr(-230, -420, 460, 840, 60, '#0f0f14')); rr(-208, -398, 416, 796, 44, '#f6f7f9'); rr(-208, -398, 416, 150, [44, 44, 0, 0], '#21a35b');
   T('Buddy', 0, -310, 60, '#fff', 'Inter', 700); T('Apri il conto', -170, -190, 44, INK, 'Inter', 700, 'left'); T('dall\'app, in pochi minuti', -170, -146, 24, '#8b8b8b', 'Inter', 700, 'left');
@@ -30,27 +31,27 @@ function phone(x, y, t, tc, a) { pop(a, x, y, () => { glow(NEON, 50, () => rr(-2
 function board(t, S, L) { rr(60, 470, 960, 760, 40, 'rgba(10,10,24,.85)'); glow(PINK, 40, () => { X.strokeStyle = PINK; X.lineWidth = 6; X.beginPath(); X.roundRect(60, 470, 960, 760, 40); X.stroke(); });
   NT('LUCA', 610, 560, 70, CY); NT('SARA', 880, 560, 70, PINK); X.fillStyle = 'rgba(255,255,255,.15)'; X.fillRect(100, 610, 880, 4);
   const row = (y, lab, a, b, ca, cb, tt) => { const u = clamp((t - tt) / .25); if (u <= 0) return; X.globalAlpha = u; T(lab, 110, y, 56, '#fff', 'Anton', 400, 'left'); NT(a, 610, y, 70, ca); NT(b, 880, y, 70, cb); X.globalAlpha = 1; };
-  row(700, 'BENZINA', '-20', '-20', RED, RED, L.t0 + .2); row(840, 'ARRIVANO', '0', '+50', 'rgba(255,255,255,.5)', NEON, S.arr - .1);
+  row(700, 'BENZINA', '-' + PRICE, '-' + PRICE, RED, RED, L.t0 + .2); row(840, 'ARRIVANO', '0', '+50', 'rgba(255,255,255,.5)', NEON, S.arr - .1);
   if (t > S.pag - .1) { X.fillStyle = '#fff'; X.fillRect(100, 920, 880 * ease(clamp((t - S.pag + .1) / .3)), 6); }
   const tu = clamp((t - S.tre4 + .2) / .3); if (tu > 0) { X.globalAlpha = tu; T('TOTALE', 110, 1040, 64, '#fff', 'Anton', 400, 'left'); X.globalAlpha = 1;
-    pop(tu, 610, 1040, () => NT('-20 €', 0, 0, 84, RED)); pop(tu, 880, 1040, () => NT('+30 €', 0, 0, 96, NEON), -.05);
+    pop(tu, 610, 1040, () => NT('-' + PRICE + ' €', 0, 0, 84, RED)); pop(tu, 880, 1040, () => NT('+' + GAIN + ' €', 0, 0, 96, NEON), -.05);
     if (t > S.tas - .2) pop(clamp((t - S.tas + .2) / .3), 880, 1150, () => { rr(-110, -32, 220, 64, 32, NEON); T('IN TASCA', 0, 3, 38, INK); }, .06); } }
 function neonCap(t, G) { const g = G.find(g => t >= g.t0 && t < g.t1); if (!g) return; const px = 60; X.font = `700 ${px}px 'Inter'`;
   const ws = g.ws.map(w => ({ s: w.w.replace(/[.,:;]+$/, ''), on: t >= w.t0 - .03, key: KEY.test(w.w.replace(/[^\wàèéìòù]/gi, '')) })), sp = px * .3, wd = ws.map(w => X.measureText(w.s).width), tot = wd.reduce((a, b) => a + b, 0) + sp * (ws.length - 1);
   rr(540 - tot / 2 - 34, 1600 - 58, tot + 68, 116, 58, 'rgba(8,8,20,.78)'); let x = 540 - tot / 2;
   ws.forEach((w, k) => { const col = !w.on ? 'rgba(255,255,255,.35)' : w.key ? YEL : '#fff'; if (w.on && w.key) NT(w.s, x, 1602, px, col, 'Inter', 'left'); else T(w.s, x, 1602, px, col, 'Inter', 700, 'left'); x += wd[k] + sp; }); }
 export function run(C) { fetch('timeline.json').then(r => r.json()).then(TL => {
-  const L = TL.lines, G = capGroups3(TL), S = beats(L, C);
+  const L = TL.lines, G = capGroups3(TL), S = beats(L, C), PR = +(C.price || 20); PRICE = PR; GAIN = C.gain;
   function render(t) {
     let i = 0; for (let k = 0; k < L.length; k++) if (t >= L[k].t0 - .1) i = k;
     X.setTransform(SC, 0, 0, SC, 0, 0); X.globalAlpha = 1; const sh = Math.max(0, 1 - Math.abs(t - S.fermo) * 4) * 16 + Math.max(0, 1 - Math.abs(t - S.and) * 5) * 8;
     cam(1 + .03 * Math.exp(-Math.max(0, t - L[i].t0) * 5), (h(Math.floor(t * 30)) - .5) * sh, (h(Math.floor(t * 30) + 7) - .5) * sh + (i >= 1 && i <= 5 ? 70 : 0));
-    if (i === 0) { station(t); const v = Math.min(20, ease(clamp(t / 1.2)) * 20); X.save(); X.translate(540, 900); X.scale(1.5, 1.5); X.translate(-540, -900); pump(540, 900, 1.25, eur(v)); X.restore();
+    if (i === 0) { station(t); const v = Math.min(PR, ease(clamp(t / 1.2)) * PR); X.save(); X.translate(540, 900); X.scale(1.5, 1.5); X.translate(-540, -900); pump(540, 900, 1.25, eur(v)); X.restore();
       if (t > S.fermo - .05) { X.fillStyle = `rgba(255,40,40,${.35 * Math.max(0, 1 - (t - S.fermo) * 3)})`; X.fillRect(-300, -300, 1700, 2600); }
       pop(clamp((t - S.fermo + .05) / .2), 540, 330, () => { glow(RED, 60, () => rr(-390, -125, 780, 250, 20, RED)); T('FERMO!', 0, 8, 200, '#fff'); }, -.05, 2.2);
       pop(clamp((t - S.cosi + .2) / .25), 540, 520, () => { rr(-330, -46, 660, 92, 10, YEL); T('NON FARE BENZINA COSÌ', 0, 4, 54, INK); }, .04); }
     else if (i === 1) { const lost = clamp((t - S.ma) / .3), won = clamp((t - S.bon + .1) / .3); station(t, lost, 0);
-      const fill = k => Math.min(20, ease(clamp((t - S.venti + .2 + k * .1) / 1.1)) * 20);
+      const fill = k => Math.min(PR, ease(clamp((t - S.venti + .2 + k * .1) / 1.1)) * PR);
       pump(300, 800, .95, eur(fill(0)), NEON); pump(780, 800, .95, eur(fill(1)), NEON);
       const drive = k => lerp(-700, 0, ease(clamp((t - L[1].t0 - k * .25) / .7)));
       car(300 + drive(0), 1250, '#4cc3ff', 1); car(780 - drive(1), 1250, '#ff6b9a', -1);
@@ -59,14 +60,14 @@ export function run(C) { fetch('timeline.json').then(r => r.json()).then(TL => {
         pop(clamp((t - S.c50 + .1) / .3), 780, 570, () => { rr(-210, -80, 420, 160, 80, NEON); T('+' + C.gain + ' €', 0, 6, 120, INK); }, .06); coinFall(t, S.c50, 12); }
       if (lost > 0) emoji('😐', 300, 570, 110, clamp((t - S.c50) / .3)); }
     else if (i === 2) { station(t, 0, 1); nameTag(C.who1.toUpperCase(), 200, 560, clamp((t - L[2].t0 + .1) / .25), '#7fdcff');
-      const ap = ease(clamp((t - S.carta1 + .3) / .4)), paid = t > S.carta1 + .3; pump(540, 900, 1.35, paid ? '-20,00 €' : '20,00 €', paid ? RED : NEON);
+      const ap = ease(clamp((t - S.carta1 + .3) / .4)), paid = t > S.carta1 + .3; pump(540, 900, 1.35, paid ? '-' + eur(PR) : eur(PR), paid ? RED : NEON);
       bankCard(lerp(1000, 700, ap), lerp(1300, 1000, ap), 1.0, -.25, false);
       if (t > S.and - .1) { for (let k = 0; k < 9; k++) { const u = t - S.and - h(k) * .4; if (u > 0) emoji('💸', 540 + (h(k + 2) - .5) * 300 - u * 300 * (h(k + 4) + .3), 900 - u * (500 + h(k) * 400), 80, 1, Math.sin(u * 6 + k) * .4); }
         pop(clamp((t - S.and + .1) / .25), 540, 1300, () => { glow(RED, 40, () => rr(-250, -80, 500, 160, 20, RED)); T('ANDATI', 0, 6, 120, '#fff'); }, -.06, 2); }
       if (t > S.ciao - .1) emoji('👋', 860, 520, 130, clamp((t - S.ciao + .1) / .25), Math.sin(t * 14) * .35); }
     else if (i === 3) { station(t, 1, 0); nameTag(C.who2.toUpperCase(), 200, 560, clamp((t - L[3].t0 + .1) / .25), '#ffb3c1');
       if (t < S.paga2 - .15) phone(540, lerp(1600, 960, ease(clamp((t - S.apre + .3) / .45))), t, S.cod - .1, 1);
-      else { const ap = ease(clamp((t - S.paga2 + .15) / .4)), ok = t > S.carta2; pump(540, 900, 1.35, ok ? 'PAGATO' : '20,00 €', NEON); bankCard(lerp(1000, 700, ap), lerp(1300, 1000, ap), 1.0, -.25, true);
+      else { const ap = ease(clamp((t - S.paga2 + .15) / .4)), ok = t > S.carta2; pump(540, 900, 1.35, ok ? 'PAGATO' : eur(PR), NEON); bankCard(lerp(1000, 700, ap), lerp(1300, 1000, ap), 1.0, -.25, true);
         if (ok) { check(800, 600, 1.4, clamp((t - S.carta2) / .25)); pop(clamp((t - S.carta2 - .1) / .3), 540, 1350, () => NT('CARTA BUDDY', 0, 0, 90, NEON)); } } }
     else if (i === 4) { station(t, .8, .8, false); pop(clamp((t - S.ris + .15) / .3), 540, 360, () => NT('RISULTATO?', 0, 0, 120, YEL), -.03); pop(clamp((t - L[4].t0) / .3), 540, 850, () => { X.scale(1.12, 1.12); X.translate(-540, -850); board(t, S, L[4]); }, 0, .7);
       if (t > S.tas - .2) coinFall(t, S.tas - .1, 16); }
@@ -80,7 +81,7 @@ export function run(C) { fetch('timeline.json').then(r => r.json()).then(TL => {
         if (t > S.cen - .2) pop(clamp((t - S.cen + .2) / .3), 540, 1320, () => NT('FINO A 100 €', 0, 0, 96, YEL), -.03); }
       else { const a = clamp((t - S.ind + .15) / .3); pop(a, 540, 520, () => { NT('CHI OFFRE IL', 0, -60, 84, '#fff'); NT('PROSSIMO PIENO?', 0, 50, 96, YEL); });
         car(330, 1150, '#4cc3ff', 1); car(760, 1150, '#ff6b9a', -1); emoji('😳', 330, 920, 120, clamp((t - S.ind) / .3)); emoji('😎', 760, 920, 130, clamp((t - S.pieno + .1) / .3));
-        pop(clamp((t - S.pieno) / .3), 760, 1300, () => { rr(-200, -50, 400, 100, 50, NEON); T('OFFRE SARA', 0, 4, 60, INK); }, .05); } }
+        pop(clamp((t - S.pieno) / .3), 760, 1300, () => { rr(-200, -50, 400, 100, 50, NEON); T('OFFRE ' + C.who2.toUpperCase(), 0, 4, 60, INK); }, .05); } }
     else if (i === 6) { sky(t); pop(clamp((t - L[6].t0 + .1) / .3), 540, 380, () => NT('COME FUNZIONA', 0, 0, 120, CY));
       pop(clamp((t - L[6].t0) / .3), 540, 830, () => { rr(-470, -260, 940, 520, 40, 'rgba(255,255,255,.07)'); glow(CY, 30, () => { X.strokeStyle = CY; X.lineWidth = 5; X.beginPath(); X.roundRect(-470, -260, 940, 520, 40); X.stroke(); });
         [['Apri Buddy con un codice amico', 'dall\'app, in pochi minuti', L[6].t0 + .1], ['Acquisto da almeno 10 € con la carta', 'in negozio, online o con lo smartphone', S.dieci], ['Entro 30 giorni → +50 €', '+50 € per ogni amico, fino a 100 €', S.tre]].forEach(([s, sub, tt], k) => {
