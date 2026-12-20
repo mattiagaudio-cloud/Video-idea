@@ -96,5 +96,5 @@ export function run(C) { fetch('timeline.json').then(r => r.json()).then(TL => {
   at(L[6].t0, 'whoosh'); at(L[6].t0 + .1, 'ok'); at(S.acq, 'ok'); at(S.tre, 'ok'); at(S.ven - .2, 'stamp'); at(L[7].t0, 'ok');
   EV.sort((a, b) => a.t - b.t);
   Object.assign(window, { DUR: TL.dur, render, EV, TEXTS: () => [] });
-  Promise.all(["40px 'Lilita One'", "700 40px 'Inter'", "40px 'Anton'", "900 40px 'Mont'", "italic 400 40px 'Playfair'", "40px 'Noto Color Emoji'"].map(f => document.fonts.load(f, 'a€🎬'))).then(() => document.fonts.ready).then(() => { render(0); window.READY = true; });
+  Promise.all(["40px 'Lilita One'", "700 40px 'Inter'", "40px 'Anton'", "700 40px 'JB Mono'", "italic 400 40px 'Playfair'", "40px 'Noto Color Emoji'"].map(f => document.fonts.load(f, 'a€🎬'))).then(() => document.fonts.ready).then(() => { render(0); window.READY = true; });
 }); }
