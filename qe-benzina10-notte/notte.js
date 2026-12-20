@@ -49,7 +49,8 @@ export function run(C) { fetch('timeline.json').then(r => r.json()).then(TL => {
     if (i === 0) { station(t); const v = Math.min(PR, ease(clamp(t / 1.2)) * PR); X.save(); X.translate(540, 900); X.scale(1.5, 1.5); X.translate(-540, -900); pump(540, 900, 1.25, eur(v)); X.restore();
       if (t > S.fermo - .05) { X.fillStyle = `rgba(255,40,40,${.35 * Math.max(0, 1 - (t - S.fermo) * 3)})`; X.fillRect(-300, -300, 1700, 2600); }
       pop(clamp((t - S.fermo + .05) / .2), 540, 330, () => { glow(RED, 60, () => rr(-390, -125, 780, 250, 20, RED)); T('FERMO!', 0, 8, 200, '#fff'); }, -.05, 2.2);
-      pop(clamp((t - S.cosi + .2) / .25), 540, 520, () => { rr(-330, -46, 660, 92, 10, YEL); T('NON FARE BENZINA COSÌ', 0, 4, 54, INK); }, .04); }
+      pop(clamp((t - S.cosi + .2) / .25), 540, 520, () => { rr(-330, -46, 660, 92, 10, YEL); T('NON FARE BENZINA COSÌ', 0, 4, 54, INK); }, .04);
+      pop(clamp((t - S.perdi + .1) / .25), 540, 1380, () => { glow(RED, 40, () => rr(-300, -60, 600, 120, 60, RED)); T('PERDI SOLDI 💸', 0, 5, 68, '#fff'); }, -.04); }
     else if (i === 1) { const lost = clamp((t - S.ma) / .3), won = clamp((t - S.bon + .1) / .3); station(t, lost, 0);
       const fill = k => Math.min(PR, ease(clamp((t - S.venti + .2 + k * .1) / 1.1)) * PR);
       pump(300, 800, .95, eur(fill(0)), NEON); pump(780, 800, .95, eur(fill(1)), NEON);
@@ -93,7 +94,7 @@ export function run(C) { fetch('timeline.json').then(r => r.json()).then(TL => {
     X.setTransform(SC, 0, 0, SC, 0, 0); if (i < 7) neonCap(t, G);
   }
   const EV = [], at = (t, type, v) => EV.push({ t, type, ...(v ? { v } : {}) });
-  at(0, 'whoosh'); for (let k = 0; k < 8; k++) at(.1 + k * .14, 'tick', .6); at(S.fermo, 'boom'); at(S.fermo + .02, 'zap'); at(S.cosi - .2, 'pop');
+  at(0, 'whoosh'); for (let k = 0; k < 8; k++) at(.1 + k * .14, 'tick', .6); at(S.fermo, 'boom'); at(S.fermo + .02, 'zap'); at(S.cosi - .2, 'pop'); at(S.perdi - .05, 'fail');
   at(L[1].t0, 'engine'); at(L[1].t0 + .3, 'engine', .7); at(S.n1 - .1, 'pop'); at(S.n2 - .1, 'pop'); at(S.ma, 'fail'); at(S.bon - .1, 'shine'); at(S.c50 - .1, 'cash'); at(S.c50, 'coins');
   at(L[2].t0, 'whoosh'); at(L[2].t0 + .1, 'pop'); at(S.carta1 + .3, 'ok'); at(S.and - .1, 'slash'); at(S.and, 'fail'); at(S.ciao - .1, 'boing');
   at(L[3].t0, 'whoosh'); at(L[3].t0 + .1, 'pop'); for (let k = 0; k < CODE.length; k += 2) at(S.cod - .1 + k * .07, 'click'); at(S.paga2 - .15, 'swoosh'); at(S.carta2, 'ok'); at(S.carta2 + .05, 'ding');

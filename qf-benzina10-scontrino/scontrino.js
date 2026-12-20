@@ -38,7 +38,8 @@ export function run(C) { fetch('timeline.json').then(r => r.json()).then(TL => {
     if (i === 0) { const y0 = lerp(-500, 380, ease(clamp(t / .5)));
       receipt(540, y0, 660, 'DISTRIBUTORE 24H', [['BENZINA', P, { t: .2 }], ['LITRI', (C.price / 1.79).toFixed(1).replace('.', ','), { t: .4 }], ['', '', { t: .55, line: 1 }], ['TOTALE', P, { t: .7, big: 1 }], ['CARTA', 'SOLITA', { t: 1.0 }]], t, { rot: -.02 });
       stamp('FERMO!', 540, 760, clamp((t - S.fermo + .05) / .18), RED, -.16, 190);
-      note(['NON PAGARE COSÌ'], 560, 1180, clamp((t - S.cosi + .2) / .25), .05, YEL, 72); }
+      note(['NON PAGARE COSÌ'], 560, 1060, clamp((t - S.cosi + .2) / .25), .05, YEL, 72);
+      stamp('PERDI SOLDI', 560, 1270, clamp((t - S.perdi + .1) / .18), RED, .06, 100); }
     else if (i === 1) { const lost = clamp((t - S.ma) / .3);
       [[C.who1, 290, -.04, 0], [C.who2, 790, .03, 1]].forEach(([n, x, rot, k]) => { const yy = lerp(-600, 360, ease(clamp((t - L[1].t0 - k * .2) / .5)));
         const rows = [['BENZINA', P, { t: S.venti - .1 + k * .1 }]]; if (k === 1) rows.push(['', '', { t: S.bon - .1, line: 1 }], ['GUADAGNO', '+' + C.gain + ' €', { t: S.c50 - .1, col: GRN, mark: 1 }]);
@@ -78,7 +79,7 @@ export function run(C) { fetch('timeline.json').then(r => r.json()).then(TL => {
     X.setTransform(SC, 0, 0, SC, 0, 0); if (i < 7) capPill(t, G, KEY, 1600);
   }
   const EV = [], at = (t, type, v) => EV.push({ t, type, ...(v ? { v } : {}) });
-  at(0, 'whoosh'); for (let k = 0; k < 5; k++) at(.2 + k * .2, 'tick', .7); at(S.fermo, 'stamp'); at(S.fermo + .02, 'boom'); at(S.cosi - .2, 'pop');
+  at(0, 'whoosh'); for (let k = 0; k < 5; k++) at(.2 + k * .2, 'tick', .7); at(S.fermo, 'stamp'); at(S.fermo + .02, 'boom'); at(S.cosi - .2, 'pop'); at(S.perdi - .05, 'fail');
   at(L[1].t0, 'whoosh'); at(L[1].t0 + .2, 'whoosh', .7); at(S.n1 - .1, 'pop'); at(S.n2 - .1, 'pop'); at(S.ma, 'fail'); at(S.c50 - .1, 'pencil'); at(S.c50, 'cash'); at(S.c50 + .1, 'coins');
   at(L[2].t0, 'whoosh'); at(S.carta1, 'tick'); at(S.ven2 - .1, 'tick'); at(S.and - .1, 'stamp'); at(S.and, 'fail'); at(S.ciao - .1, 'boing');
   at(L[3].t0, 'whoosh'); at(S.conto, 'tick'); for (let k = 0; k < CODE.length; k += 2) at(S.cod + .2 + k * .06, 'click'); at(S.paga2 - .1, 'tick'); at(S.carta2 - .1, 'ok'); at(S.carta2 + .1, 'stamp');
