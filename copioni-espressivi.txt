@@ -1,0 +1,65 @@
+COPIONI ESPRESSIVI PER ELEVENLABS
+Modello: Eleven v3 · Voce: Marco · Stabilità: Creative (o Natural se cambia troppo il timbro)
+I tag tra [ ] sono emozioni: ElevenLabs non li legge ad alta voce, li recita.
+
+==================================================
+1 – CINEMA
+==================================================
+[shouting] FERMO!! [urgent] Non pagare il cinema così!
+[conspiratorial] Stesso biglietto... ma uno dei due ci ha preso un bonus di CINQUANTA euro!
+[sarcastic] Marco paga con la solita carta: dieci euro... [sighs] andati. Ciao!
+[excited] Giulia invece... apre un conto Buddy con un codice amico, e paga lo stesso film con la carta Buddy!
+[curious] Risultato? [laughs] Biglietto pagato... e QUARANTA euro in tasca!!
+[excited] E non è finita! Per ogni amico che usa il suo codice, altri cinquanta, fino a cento! [mischievously] Indovina chi offre il prossimo film?
+[matter-of-fact] Basta un acquisto da almeno dieci euro, entro trenta giorni. Vale fino al venti gennaio!
+[playfully] Vuoi il tutorial completo? Scrivimi!
+
+==================================================
+2 – BENZINA
+==================================================
+[shouting] FERMO!! [urgent] Non fare benzina così!
+[conspiratorial] Stesso pieno... ma uno dei due ci ha preso un bonus di CINQUANTA euro!
+[sarcastic] Luca paga con la solita carta: venti euro... [sighs] andati. Ciao!
+[excited] Sara invece... apre un conto Buddy con un codice amico, e fa la stessa benzina con la carta Buddy!
+[curious] Risultato? [laughs] Pieno pagato... e TRENTA euro in tasca!!
+[excited] E non è finita! Per ogni amico che usa il suo codice, altri cinquanta, fino a cento! [mischievously] Indovina chi offre il prossimo pieno?
+[matter-of-fact] Basta un acquisto da almeno dieci euro, entro trenta giorni. Vale fino al venti gennaio!
+[playfully] Vuoi il tutorial completo? Scrivimi!
+
+==================================================
+3 – CAPODANNO
+==================================================
+[shouting] FERMO!! [urgent] Non pagare l'ingresso di Capodanno così!
+[conspiratorial] Stesso ingresso... ma uno dei due ci ha preso un bonus di CINQUANTA euro!
+[sarcastic] Davide paga con la solita carta: venti euro... [sighs] andati. Ciao!
+[excited] Chiara invece... apre un conto Buddy con un codice amico, e paga la stessa festa con la carta Buddy!
+[curious] Risultato? [laughs] Ingresso pagato... e TRENTA euro in tasca!!
+[excited] E non è finita! Per ogni amico che usa il suo codice, altri cinquanta, fino a cento! [mischievously] Indovina chi offre il primo giro?
+[matter-of-fact] Basta un acquisto da almeno dieci euro, entro trenta giorni. Vale fino al venti gennaio!
+[playfully] Vuoi il tutorial completo? Scrivimi!
+
+==================================================
+4 – UBRIACO (3D)
+==================================================
+[laughs] Sei così UBRIACO che...
+[amused] alle quattro di mattina provi ad aprire il portone... [laughing] con la tessera della palestra!
+[slurring] Di portoni ne vedi DUE... e scegli quello che non esiste. [shouting] Bam!
+[laughs] Ti siedi sul marciapiede e mandi un vocale di SETTE minuti... al kebabbaro!
+[whispers] Eppure... [proudly] l'unica cosa sensata della serata l'hai fatta tu!
+[excited] Hai aperto Buddy con un codice amico, e hai pagato kebab e patatine, dieci euro, con la carta!
+[confused] La mattina dopo non ti ricordi NIENTE... [surprised] tranne una notifica: CINQUANTA euro di bonus!
+[excited] E per ogni amico che usa il tuo codice, altri cinquanta, fino a cento!
+[playfully] Vuoi il tutorial completo? Scrivimi!
+
+==================================================
+5 – FUSO (2D)
+==================================================
+[laughs] Sei così FUSO che...
+[amused] cerchi il telefono per tutta casa... [laughing] facendoti luce con la torcia del telefono!
+[friendly] Il cameriere ti dice buon appetito... [cheerfully] e tu rispondi: anche a lei! [embarrassed] Ma perché?!
+[tired] Apri il frigo, lo fissi per DUE minuti... [sighs] e lo richiudi senza prendere niente.
+[whispers] Eppure... [proudly] ieri hai fatto la mossa più furba dell'anno!
+[excited] Hai aperto Buddy con un codice amico, e hai fatto la spesa, dieci euro, con la carta!
+[amused] Ti sei dimenticato tutto... [excited] ma Buddy no! CINQUANTA euro di bonus!
+[excited] E per ogni amico che usa il tuo codice, altri cinquanta, fino a cento!
+[playfully] Vuoi il tutorial completo? Scrivimi!
