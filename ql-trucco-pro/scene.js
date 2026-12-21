@@ -1,6 +1,6 @@
 // "Il trucco della benzina" — refined motion version. The bank is never named on screen.
 import { X, SC, clamp, lerp, eo, back, hash, TAU, P, sp, fade, tx, tw, box, glow, grp, popIn, slideIn, bg, grainFx, vignette, glass, shine, pill, odo, count,
-  coin3, coinRain, burst, sparkles, phone, bankCard, pump, toast, ring, check, groups, caption, dmEnd, wipe, eio, hexA } from './motion.js';
+  coin3, coinRain, burst, peopleGrid, gridTimes, sparkles, phone, bankCard, pump, toast, ring, check, groups, caption, dmEnd, wipe, eio, hexA } from './motion.js';
 const KEY = /^(benzina|trucco|risparmiare|soldi|banca|cinquanta|codice|acquisto|dieci|carta|pagata|quaranta|tasca|finita|amico|cento|fare|Scrivimi|promo|breve|affrettati)$/i;
 const wt = (l, re, k = 0) => { const m = l.words.filter(w => re.test(w.w)); return (m[k] || m[0] || l.words[0]).t0; };
 fetch('timeline.json').then(r => r.json()).then(TL => {
@@ -43,29 +43,26 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
       if (t > S.q - .2) { const k = sp(t, S.q - .15, 9, .38); grp(540, 1410, lerp(.3, 1, k), .03, k, () => { glow(P.gold, 60, () => box(-330, -120, 660, 240, 60, 'rgba(20,16,40,.88)')); X.strokeStyle = P.gold; X.lineWidth = 5; X.beginPath(); X.roundRect(-330, -120, 660, 240, 60); X.stroke();
           tx('IN TASCA', 0, -64, 44, 'rgba(255,255,255,.8)', 'Anton'); X.save(); X.shadowColor = hexA(P.gold, .9); X.shadowBlur = 50; odo(count(t, S.q - .1, .7, 0, 40), 0, 30, 140, P.gold, { pre: '+' }); X.restore(); });
         sparkles(t, 540, 1410, 380, 150, 8, 5); coinRain(t, S.tas - .2, 22, 8); } },
-    t => { bg(t, ['#1a0b2a', '#2b0f3f'], [[P.pink, .2], [P.gold, .1], [P.sky, .12]]);
-      const tot = count(t, S.amico, .5, 0, 50) + count(t, S.alt, .5, 0, 50), a = sp(t, L[3].t0 - .1);
-      grp(540, 620, lerp(.5, 1, a), 0, a, () => { glass(-230, -230, 460, 460, 230); ring(0, 0, 190, tot / 100, P.gold, 22); tx('TU', 0, -78, 44, 'rgba(255,255,255,.8)', 'Anton'); X.save(); X.shadowColor = hexA(P.gold, .8); X.shadowBlur = 40; odo(tot, 0, 22, 104, P.gold, { pre: '+' }); X.restore(); });
-      popIn(t, L[3].t0 + .2, 540, 905, () => pill('IL TUO CODICE: B2601•••', 0, 0, 34, 'rgba(255,255,255,.14)', '#fff'), 0);
-      [[230, 1150, S.amico, '🙋‍♂️', P.sky], [850, 1150, S.alt, '🙋‍♀️', P.mint]].forEach(([x, y, t0, e, col], k) => { const u = eo(clamp((t - t0 + .3) / .45)); if (u <= 0) return;
-        X.save(); X.strokeStyle = hexA(col, .7); X.lineWidth = 6; X.setLineDash([2, 18]); X.lineCap = 'round'; X.beginPath(); X.moveTo(540, 880); X.quadraticCurveTo((540 + x) / 2 + (k ? 120 : -120), 900, lerp(540, x, u), lerp(880, y - 110, u)); X.stroke(); X.restore();
-        const cu = clamp((t - t0) / .6); if (cu > 0 && cu < 1) coin3(lerp(x, 540, eio(cu)), lerp(y - 110, 760, eio(cu)) - Math.sin(cu * Math.PI) * 120, 34, t * 9);
-        popIn(t, t0 - .15, x, y, () => { glow(col, 40, () => { X.fillStyle = col; X.beginPath(); X.arc(0, 0, 105, 0, TAU); X.fill(); }); X.font = "120px 'Noto Color Emoji'"; X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillText(e, 0, 8); });
-        popIn(t, t0 + .1, x, y + 160, () => pill('+50 €', 0, 0, 50, col, P.ink, 'Anton'), k ? .06 : -.06); });
-      if (t > S.cen - .25) { popIn(t, S.cen - .2, 540, 1400, () => pill('FINO A 100 €', 0, 0, 80, P.gold, P.ink, 'Anton'), -.04, .2); burst(t, S.cen - .1, 540, 620, 40); } },
+    t => { bg(t, ['#1a0b2a', '#2b0f3f'], [[P.pink, .2], [P.gold, .1], [P.sky, .12]]); const GT = gridTimes(S.amico, S.alt, S.cen - .15, .55);
+      const tot = count(t, S.amico, .5, 0, 50) + count(t, S.alt, .5, 0, 50) + count(t, S.cen - .15, .7, 0, 4900);
+      popIn(t, L[3].t0 - .05, 540, 250, () => pill('PER OGNI AMICO +50 €', 0, 0, 46, 'rgba(255,255,255,.14)', '#fff', 'Anton'), 0);
+      popIn(t, L[3].t0 + .1, 540, 420, () => { X.save(); X.shadowColor = hexA(P.gold, .8); X.shadowBlur = 50; odo(tot, 0, 0, 150, P.gold, { pre: '+' }); X.restore(); });
+      const a = sp(t, L[3].t0); grp(540, 930, lerp(.7, 1, a), 0, a, () => { glass(-420, -420, 840, 840, 50); peopleGrid(t, 0, 0, 80, GT); });
+      [[S.amico, 0], [S.alt, 1]].forEach(([t0, k]) => popIn(t, t0 + .05, k ? 780 : 300, 520, () => pill('+50 €', 0, 0, 44, k ? P.mint : P.sky, P.ink, 'Anton'), k ? .06 : -.06));
+      if (t > S.cen - .25) { popIn(t, S.cen + .1, 540, 1420, () => pill('100 AMICI = 5.000 €', 0, 0, 70, P.gold, P.ink, 'Anton'), -.04, .2); burst(t, S.cen + .4, 540, 420, 50); } },
   ];
-  const endScene = t => { bg(t, ['#0b0a1d', '#20123f']); dmEnd(t, L[4].t0 - .1, 'Vuoi sapere', 'come fare?', 'INFO');
+  const endScene = t => { bg(t, ['#0b0a1d', '#20123f']); dmEnd(t, L[4].t0 + .5, 'Vuoi sapere', 'come fare?', 'INFO');
     if (t > S.promo - .2) { const k = sp(t, S.promo - .15, 9, .35); grp(540, 760, lerp(2.4, 1, clamp(k)), -.12, clamp(k * 2), () => { glow(P.red, 70, () => box(-400, -95, 800, 190, 24, P.red)); X.strokeStyle = '#fff'; X.lineWidth = 6; X.beginPath(); X.roundRect(-384, -79, 768, 158, 16); X.stroke(); tx('SCADE A BREVE ⏳', 0, 8, 96, '#fff', 'Anton'); });
       tx('Promo valida fino al 20/01/2027 · maggiorenni residenti in Italia', 540, 1700, 26, 'rgba(255,255,255,.6)', 'Inter'); tx('Acquisto min. 10 € con la carta entro 30 giorni · bonifici e ricariche non valgono', 540, 1740, 24, 'rgba(255,255,255,.5)', 'Inter'); } };
   function render(t) { X.setTransform(SC, 0, 0, SC, 0, 0); X.globalAlpha = 1; let i = 0; for (let k = 0; k < L.length; k++) if (t >= L[k].t0 - .15) i = k;
-    if (i >= 4) endScene(t); else if (i > 0) wipe(t, L[i].t0 - .15, () => scenes[i - 1](t), () => scenes[i](t), i === 1 ? 540 : 540, i === 1 ? 1000 : 900); else scenes[0](t);
+    if (i >= 4 && t > L[4].t0 + .5) endScene(t); else if (i >= 4) scenes[3](t); else if (i > 0) wipe(t, L[i].t0 - .15, () => scenes[i - 1](t), () => scenes[i](t), i === 1 ? 540 : 540, i === 1 ? 1000 : 900); else scenes[0](t);
     vignette(); if (i !== 4) caption(t, G, KEY); grainFx(t); }
   const EV = [], at = (t, type, v) => EV.push({ t, type, ...(v ? { v } : {}) });
   at(0, 'whoosh'); at(L[0].t0, 'pop'); at(S.benz - .35, 'pop'); for (let k = 0; k < 7; k++) at(S.benz + k * .15, 'tick', .5); at(S.truc - .2, 'swoosh'); at(S.truc - .05, 'boing'); at(S.risp - .15, 'pop'); at(S.risp, 'coins');
   at(L[1].t0 - .15, 'whoosh'); at(S.banca - .25, 'pop'); at(S.c50 - .1, 'boom'); at(S.c50, 'coins'); at(S.c50 + .05, 'shine'); [S.cod, S.acq, S.carta].forEach(x => { at(x - .15, 'swoosh'); at(x + .1, 'ok'); });
   at(L[2].t0 - .35, 'notif'); at(L[2].t0 - .15, 'whoosh'); at(L[2].t0 + .1, 'pop'); at(L[2].t0 + .35, 'pop'); at(S.pag - .1, 'ding'); at(S.q - .15, 'boom'); at(S.q, 'cash'); at(S.tas - .2, 'coins');
-  at(L[3].t0 - .15, 'whoosh'); [S.amico, S.alt].forEach(x => { at(x - .15, 'pop'); at(x + .5, 'coin'); }); at(S.cen - .2, 'shine'); at(S.cen - .1, 'coins');
-  at(L[4].t0 - .1, 'whoosh'); at(L[4].t0 + .6, 'click'); at(L[4].t0 + .95, 'ok'); at(L[4].t0 + 1.1, 'pop'); at(S.promo - .15, 'stamp'); at(S.aff, 'riser', .6);
+  at(L[3].t0 - .15, 'whoosh'); [S.amico, S.alt].forEach(x => { at(x, 'pop'); at(x + .05, 'coin'); }); at(S.cen - .2, 'riser', .7); at(S.cen + .1, 'boom'); at(S.cen + .2, 'coins');
+  at(L[4].t0 + .5, 'whoosh'); at(L[4].t0 + 1.2, 'click'); at(L[4].t0 + 1.55, 'ok'); at(L[4].t0 + 1.7, 'pop'); at(S.promo - .15, 'stamp'); at(S.aff, 'riser', .6);
   EV.sort((a, b) => a.t - b.t);
   Object.assign(window, { DUR: TL.dur, render, EV, TEXTS: () => [] });
   Promise.all(["700 40px 'Inter'", "40px 'Anton'", "700 40px 'JB Mono'", "40px 'Noto Color Emoji'"].map(f => document.fonts.load(f, 'a€⛽🏦'))).then(() => document.fonts.ready).then(() => { render(0); window.READY = true; });

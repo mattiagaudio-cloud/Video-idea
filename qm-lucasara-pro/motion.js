@@ -153,3 +153,10 @@ export function dmEnd(t, t0, l1, l2, msg) { const a = clamp((t - t0) / .4); if (
 // scene wipe: draws prev scene, then the next one clipped inside a growing circle (or diagonal)
 export function wipe(t, t0, prev, next, cx = 540, cy = 900, d = .45) { const p = eio(clamp((t - t0) / d)); if (p >= 1) { next(); return; } prev(); if (p <= 0) return;
   X.save(); X.beginPath(); X.arc(cx, cy, p * 2300, 0, TAU); X.clip(); next(); X.restore(); X.save(); X.strokeStyle = 'rgba(255,255,255,.6)'; X.lineWidth = 10 * (1 - p); X.beginPath(); X.arc(cx, cy, p * 2300, 0, TAU); X.stroke(); X.restore(); }
+
+// 10×10 grid of people: icon k lights up at times[k] (spring pop), off icons stay ghosted
+export function peopleGrid(t, x, y, cell, times, cols = [P.gold, P.mint, P.sky, P.pink]) { for (let k = 0; k < 100; k++) { const cx = x + ((k % 10) - 4.5) * cell, cy = y + (Math.floor(k / 10) - 4.5) * cell, on = t >= times[k];
+  const s = on ? lerp(.4, 1, clamp(sp(t, times[k], 14, .45))) : 1, col = on ? cols[k % cols.length] : 'rgba(255,255,255,.16)'; X.save(); X.translate(cx, cy); X.scale(s, s);
+  if (on) { X.shadowColor = col; X.shadowBlur = 16; } X.fillStyle = col; X.beginPath(); X.arc(0, -cell * .16, cell * .17, 0, TAU); X.fill(); X.beginPath(); X.ellipse(0, cell * .26, cell * .27, cell * .2, 0, Math.PI, TAU); X.fill(); X.restore(); } }
+export function gridTimes(tA, tB, tC, d = .9) { const order = [...Array(100).keys()].sort((a, b) => Math.hypot(a % 10 - 4.5, Math.floor(a / 10) - 4.5) - Math.hypot(b % 10 - 4.5, Math.floor(b / 10) - 4.5));
+  const T = new Array(100); T[order[0]] = tA; T[order[1]] = tB; order.slice(2).forEach((k, j) => T[k] = tC + j / 98 * d); return T; }
