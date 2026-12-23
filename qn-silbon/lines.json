@@ -16,41 +16,36 @@
  },
  {
   "id": "l03",
-  "tag": "[calm]",
-  "text": "Sono nei Llanos, a casa del mio amico Mateo."
+  "tag": "[mysterious]",
+  "text": "Nei Llanos, di notte, posa il sacco davanti alle case e conta quello che c'è dentro."
  },
  {
   "id": "l04",
-  "tag": "[mysterious]",
-  "text": "Suo nonno dice che di notte El Silbón posa il sacco davanti alle case e conta quello che c'è dentro."
- },
- {
-  "id": "l05",
   "tag": "[whispers]",
   "text": "Ma quest'anno, nel sacco, non ci sono ossa."
  },
  {
-  "id": "l06",
+  "id": "l05",
   "tag": "[intrigued]",
   "text": "Ci sono cinquanta euro."
  },
  {
-  "id": "l07",
+  "id": "l06",
   "tag": "[serious]",
   "text": "Ha scoperto che esiste una banca che, se ti iscrivi con il codice di un amico e fai un acquisto da almeno dieci euro con la carta, ti fa guadagnare cinquanta euro."
  },
  {
-  "id": "l08",
+  "id": "l07",
   "tag": "[mysterious]",
   "text": "Così ha iniziato a fischiare il suo codice. Per ogni amico che lo usa, altri cinquanta. Fino a cento amici: cinquemila euro."
  },
  {
-  "id": "l09",
+  "id": "l08",
   "tag": "[ominous]",
   "text": "Ecco perché fischia tutta la notte."
  },
  {
-  "id": "l10",
+  "id": "l09",
   "tag": "[whispers]",
   "text": "Quindi, se senti il fischio... non scappare. Vuoi sapere qual è la banca? Scrivimi."
  }

@@ -34,7 +34,7 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
   // a whistle: notes drifting out from (x,y) in direction dir, over [t0,t1]
   function whistle(t, t0, t1, x, y, col, dir = 1, n = 7, spread = 1, sc = 1) {
     for (let k = 0; k < n; k++) { const u = t - t0 - k * (t1 - t0) / n; if (u < 0 || u > 2.6) continue; const a = clamp(u / .25) * clamp((2.6 - u) / .8);
-      grp(x + dir * u * 150 * spread, y - u * 120 - Math.sin(u * 4 + k) * 22, sc * (.7 + .1 * k / n), Math.sin(u * 3 + k) * .3, a, () => glow(col, 18, () => note(0, 0, 1, col))); } }
+      grp(x + dir * u * 150 * spread, y - u * 120 - Math.sin(u * 4 + k) * 22, sc * (.55 + .08 * k / n), Math.sin(u * 3 + k) * .35 - .15, a * .9, () => note(0, 0, 1, '#ff8a5c')); } }
 
   // El Silbón: very tall, thin, hunched, wide-brim hat, sack over the shoulder. Two-bone IK limbs (tapered), knees always a little bent.
   // o.ph walk phase (radians, 0 = standing), o.crouch 0..1, o.arm 0..1 (right arm reaching forward/up), o.dir ±1
@@ -165,8 +165,8 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
   const scenes = [];
   // 0 — hook: close-up of El Silbón at sunset (slow push-in), then the wide shot of him crossing the plains
   scenes.push(t => { const cut = S.sic - .25;
-    if (t < cut) { llanos(t, 'sunset', 0); const z = 1 + .05 * t; X.save(); X.translate(540, 960); X.scale(z, z); X.translate(-540, -960);
-      const m = silbonC(290, 2880, 3.1, { rim: '#ffb066', whistle: 1, eyes: null, t, arm: .12 }); whistle(t, .1, 2.2, m.mouth[0] + 10, m.mouth[1] - 20, '#ffe6c4', 1, 5, .9, 1.2); X.restore(); return; }
+    if (t < cut) { llanos(t, 'sunset', t * 70); const z = 1 + .04 * t; X.save(); X.translate(540, 960); X.scale(z, z); X.translate(-540, -960);
+      const m = silbonC(300, 2880, 3.1, { rim: '#ffb066', whistle: 1, eyes: null, t, ph: t * 3.4 }); whistle(t, .1, 2.2, m.mouth[0] + 10, m.mouth[1] - 20, '#ffe6c4', 1, 5, .9, 1.2); X.restore(); return; }
     const z = 1 + .04 * (t - cut); X.save(); X.translate(540, 1000); X.scale(z, z); X.translate(-540, -1000); llanos(t, 'sunset', t * 8);
     const sx = 330 + (t - cut) * 40; silbonC(sx, HZ + 96, .36, { ph: t * 3.2, rim: '#ffb066', t }); X.save(); X.globalAlpha = .25; X.translate(0, 2 * (HZ + 98)); X.scale(1, -1); silbon(sx, HZ + 96, .36, { ph: t * 3.2, col: '#3a1442' }); X.restore();
     foreground(t, 0); X.restore(); });
