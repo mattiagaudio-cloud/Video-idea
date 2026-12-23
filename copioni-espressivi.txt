@@ -67,3 +67,17 @@ I tag tra [ ] sono emozioni: ElevenLabs non li legge ad alta voce, li recita.
 8 – RISPARMIARE NEL 2027 · LA PRIMA VALE CINQUANTA EURO  (senza nome della banca · Speed 1.15–1.2)
 ==================================================
 [excited] Se vuoi risparmiare nel duemilaventisette, fai queste tre cose... [conspiratorial] e la prima vale subito cinquanta euro! [excited] Uno: esiste una banca che ti dà cinquanta euro, se apri il conto con un codice amico e fai un acquisto di almeno dieci euro con la carta entro trenta giorni! E per ogni amico che usa il tuo codice, altri cinquanta euro... fino a cento amici: cinquemila euro! [matter-of-fact] Due: conserva gli scontrini della farmacia e l'abbonamento dei mezzi: nel settecentotrenta detrai il diciannove per cento. [confident] Tre: ogni anno confronta le offerte di luce, gas e telefono. Per i nuovi clienti costano quasi sempre meno. [playfully] Vuoi sapere qual è la banca? Scrivimi!
+
+========================================================================
+9) LA LEGGENDA DI EL SILBÓN (trend "El Silbón", voce narrante drammatica, banca senza nome)
+========================================================================
+[whispers] Se senti il fischio vicino... sei al sicuro.
+[ominous] Ma se lo senti lontano... è già dietro di te.
+[serious] Nei Llanos lo chiamano El Silbón. Il fischiatore.
+[mysterious] Di notte posa il suo sacco davanti alle case... e conta quello che c'è dentro. Uno per uno.
+[whispers] Ma quest'anno, nel sacco, non ci sono ossa.
+[intrigued] Ci sono cinquanta euro.
+[serious] Ha scoperto che esiste una banca che, se ti iscrivi con il codice di un amico e fai un acquisto da almeno dieci euro con la carta, ti fa guadagnare cinquanta euro.
+[mysterious] Così ha iniziato a fischiare il suo codice. Per ogni amico che lo usa, altri cinquanta. Fino a cento amici: cinquemila euro.
+[ominous] Ecco perché fischia tutta la notte.
+[whispers] Quindi, se senti il fischio... non scappare. Vuoi sapere qual è la banca? Scrivimi.
