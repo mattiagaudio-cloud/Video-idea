@@ -1,12 +1,11 @@
 [
  {"id":"l00","tag":"[whispers]","text":"Se senti il fischio vicino... sei al sicuro."},
  {"id":"l01","tag":"[ominous]","text":"Ma se lo senti lontano... è già dietro di te."},
- {"id":"l02","tag":"[serious]","text":"Nei Llanos lo chiamano El Silbón. Il fischiatore."},
- {"id":"l03","tag":"[mysterious]","text":"Di notte posa il suo sacco davanti alle case... e conta quello che c'è dentro. Uno per uno."},
- {"id":"l04","tag":"[whispers]","text":"Ma quest'anno, nel sacco, non ci sono ossa."},
- {"id":"l05","tag":"[intrigued]","text":"Ci sono cinquanta euro."},
- {"id":"l06","tag":"[serious]","text":"Ha scoperto che esiste una banca che, se ti iscrivi con il codice di un amico e fai un acquisto da almeno dieci euro con la carta, ti fa guadagnare cinquanta euro."},
- {"id":"l07","tag":"[mysterious]","text":"Così ha iniziato a fischiare il suo codice. Per ogni amico che lo usa, altri cinquanta. Fino a cento amici: cinquemila euro."},
- {"id":"l08","tag":"[ominous]","text":"Ecco perché fischia tutta la notte."},
- {"id":"l09","tag":"[whispers]","text":"Quindi, se senti il fischio... non scappare. Vuoi sapere qual è la banca? Scrivimi."}
+ {"id":"l02","tag":"[serious]","text":"È El Silbón. Di notte posa il suo sacco davanti alle case e conta quello che c'è dentro."},
+ {"id":"l03","tag":"[whispers]","text":"Ma quest'anno, nel sacco, non ci sono ossa."},
+ {"id":"l04","tag":"[intrigued]","text":"Ci sono cinquanta euro."},
+ {"id":"l05","tag":"[serious]","text":"Ha scoperto che esiste una banca che, se ti iscrivi con il codice di un amico e fai un acquisto da almeno dieci euro con la carta, ti fa guadagnare cinquanta euro."},
+ {"id":"l06","tag":"[mysterious]","text":"Così ha iniziato a fischiare il suo codice. Per ogni amico che lo usa, altri cinquanta. Fino a cento amici: cinquemila euro."},
+ {"id":"l07","tag":"[ominous]","text":"Ecco perché fischia tutta la notte."},
+ {"id":"l08","tag":"[whispers]","text":"Quindi, se senti il fischio... non scappare. Vuoi sapere qual è la banca? Scrivimi."}
 ]

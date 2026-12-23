@@ -1,5 +1,6 @@
 // "La leggenda di El Silbón" — folk-horror legend told in the Llanos style (sunset plains, moonlit lagoon, shadow puppets on a lit hide)
 // that turns into the friend-code promo. The bank is never named. All art is drawn here, nothing copied.
+import { beats } from './beats.js';
 import { silbonC, palmC, reeds, cloudBand, heron, PAL } from './char.js';
 import { X, SC, clamp, lerp, eo, back, hash, TAU, P, sp, fade, tx, tw, box, glow, grp, popIn, grainFx, odo, count, coin3, burst, sparkles, peopleGrid, gridTimes, pill, dmEnd, eio, hexA } from './motion.js';
 
@@ -9,17 +10,7 @@ const clean = s => s.replace(/[.,:;!?…]+$/, '');
 
 fetch('timeline.json').then(r => r.json()).then(TL => {
   const L = TL.lines, DUR = TL.dur;
-  const W_ = (i, re, k = 0) => { const m = L[i].words.filter(w => re.test(w.w)); return (m[k] || m[0] || L[i].words[0]).t0; };
-  const S = {
-    vic: W_(0, /vicino/), sic: W_(0, /sicuro/), lont: W_(1, /lontano/), gia: W_(1, /^è$/), die: W_(1, /dietro/), te: W_(1, /te\./),
-    lla: W_(2, /Llanos/), sil: W_(2, /Silbón/), fis: W_(2, /fischiatore/),
-    posa: W_(3, /posa/), sac: W_(3, /sacco/), case: W_(3, /case/), conta: W_(3, /conta/), uno1: W_(3, /Uno/), per: W_(3, /per/), uno2: W_(3, /uno\./),
-    qa: W_(4, /quest/), nel: W_(4, /sacco/), ossa: W_(4, /ossa/), c50: W_(5, /cinquanta/), eur: W_(5, /euro/),
-    banca: W_(6, /banca/), cod: W_(6, /codice/), acq: W_(6, /acquisto/), dieci: W_(6, /dieci/), carta: W_(6, /carta/), guad: W_(6, /guadagnare/), g50: W_(6, /cinquanta/),
-    fisc: W_(7, /fischiare/), codf: W_(7, /codice/), ogni: W_(7, /ogni/), alt: W_(7, /altri/), cen: W_(7, /cento/), cinq: W_(7, /cinquemila/),
-    ecco: W_(8, /Ecco/), notte: W_(8, /notte/), quindi: W_(9, /Quindi/), scap: W_(9, /scappare/), vuoi: W_(9, /Vuoi/), scriv: W_(9, /Scrivimi/),
-  };
-  const END = S.vuoi - .1;
+  const B = beats(L), S = B.S, T = B.T, END = B.END;
 
   // ———————————————————— shapes ————————————————————
   // moriche palm: thin curved trunk, crown of long stalks each ending in a pleated fan
@@ -168,6 +159,8 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
       X.shadowColor = 'rgba(0,0,0,.85)'; X.shadowBlur = 18; X.shadowOffsetY = 6; X.fillStyle = key && on ? PINK : '#ffffff'; X.fillText(s, 0, 0); X.restore(); x += wd[i] + spc; });
     X.restore(); }
 
+  function stamp(t, t0, txt, col, x = 540, y = 960, rot = -.18) { const k = clamp((t - t0) / .22); if (k <= 0) return; const sc = lerp(2.2, 1, eo(k));
+    grp(x, y, sc, rot, k, () => { X.font = "700 92px 'Fredoka'"; const w = X.measureText(txt).width + 70; X.strokeStyle = col; X.lineWidth = 12; X.beginPath(); X.roundRect(-w / 2, -70, w, 140, 18); X.stroke(); X.lineWidth = 4; X.beginPath(); X.roundRect(-w / 2 + 14, -56, w - 28, 112, 10); X.stroke(); tx(txt, 0, 4, 92, col, 'Fredoka', 700); }); }
   // ———————————————————— scenes ————————————————————
   const scenes = [];
   // 0 — hook: close-up of El Silbón at sunset (slow push-in), then the wide shot of him crossing the plains
@@ -186,7 +179,7 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
     reeds(-40, 1120, 1450, '#060920', '#5a6cc8', 120, 3, t); X.fillStyle = 'rgba(6,9,32,.75)'; X.fillRect(-400, 1440, 1900, 900);
     X.restore(); const fl = clamp(1 - (t - S.te) / .35); if (t > S.te && fl > 0) { X.fillStyle = `rgba(200,20,40,${fl * .35})`; X.fillRect(-400, -400, 1900, 2800); } });
   // 2 — threat-level dossier card
-  scenes.push(t => { const t0 = L[2].t0 - .15; X.fillStyle = '#2a1428'; X.fillRect(-400, -400, 1900, 2800);
+  scenes.push(t => { const t0 = T.card - .15; X.fillStyle = '#2a1428'; X.fillRect(-400, -400, 1900, 2800);
     const rg = X.createRadialGradient(540, 900, 100, 540, 900, 1100); rg.addColorStop(0, 'rgba(90,30,70,.5)'); rg.addColorStop(1, 'rgba(0,0,0,0)'); X.fillStyle = rg; X.fillRect(0, 0, 1080, 1920);
     X.strokeStyle = '#c9a25a'; X.lineWidth = 4; X.beginPath(); X.moveTo(40, 110); X.lineTo(1040, 110); X.stroke();
     X.save(); X.strokeStyle = '#c9a25a'; X.lineWidth = 6; X.setLineDash([10, 6]); X.beginPath(); X.moveTo(300, 1830); X.lineTo(1080, 1830); X.stroke(); X.restore();
@@ -227,7 +220,7 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
   const tally = (t, t0, n, x, y, step, col = CORAL) => { for (let k = 0; k < n; k++) { const tk = t0 + k * step; if (t < tk) break; const a = eo(clamp((t - tk) / .12)); X.strokeStyle = col; X.lineWidth = 9; X.lineCap = 'round';
       const g = Math.floor(k / 5), i = k % 5, gx = x + g * 120; X.beginPath(); if (i < 4) { X.moveTo(gx + i * 22, y); X.lineTo(gx + i * 22 + 4, y - 70 * a); } else { X.moveTo(gx - 10, y - 20); X.lineTo(gx - 10 + 96 * a, y - 20 - 34 * a); } X.stroke(); } };
   const crouchAt = t => eo(clamp((t - S.sac + .2) / .5));
-  function sackScene(t, inner) { theatre(t, () => { house(760, GR, 1.15); const wx = Math.min(470, 120 + (t - L[3].t0 + .3) * 260), cr = crouchAt(t), walking = wx < 470;
+  function sackScene(t, inner) { theatre(t, () => { house(760, GR, 1.15); const wx = Math.min(470, 120 + (t - T.walk + .3) * 260), cr = crouchAt(t), walking = wx < 470;
       const bx = 520, by = GR - 70;
       if (cr > .5) { X.fillStyle = INK; X.beginPath(); X.ellipse(bx, by + 10, 105 * (1 + .04 * Math.sin(t * 3)), 80, 0, Math.PI, TAU); X.fill(); X.beginPath(); X.ellipse(bx, by + 10, 105, 20, 0, 0, Math.PI); X.fill(); X.beginPath(); X.moveTo(bx - 20, by - 66); X.lineTo(bx, by - 96); X.lineTo(bx + 24, by - 64); X.fill(); }
       silbon(wx - 120, GR + 4, .82, { ph: walking ? t * 7 : 0, crouch: cr, bag: cr < .5 ? 1 : 0, arm: cr > .5 ? .2 + .15 * Math.sin(t * 10) : 0 });
@@ -252,7 +245,7 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
   // 6 — how: a bank (no name) · friend code · purchase ≥10 € with the card → +50 €
   function badge(t, t0, x, y, label, draw) { const k = sp(t, t0, 11, .45); if (k <= 0) return; grp(x, y, lerp(.3, 1, clamp(k)), 0, clamp(k * 3), () => {
       X.strokeStyle = CORAL; X.lineWidth = 7; X.beginPath(); X.arc(0, 0, 92, 0, TAU); X.stroke(); X.fillStyle = 'rgba(255,90,110,.12)'; X.fill(); draw(); tx(label, 0, 140, 34, INK, 'Lilita One'); }); }
-  scenes.push(t => { const t0 = L[6].t0 - .15; theatre(t, () => {
+  scenes.push(t => { const t0 = T.how - .15; theatre(t, () => {
       // market stall + the tall man paying with a card
       X.fillStyle = INK; X.fillRect(640, GR - 260, 14, 260); X.fillRect(960, GR - 260, 14, 260); X.fillRect(620, GR - 120, 380, 18); X.fillRect(640, GR - 120, 330, 120);
       X.beginPath(); for (let k = 0; k <= 6; k++) { const xx = 610 + k * 65; X.lineTo(xx, GR - 300); X.lineTo(xx + 32, GR - 268); } X.lineTo(1000, GR - 330); X.lineTo(610, GR - 330); X.fill();
@@ -290,25 +283,21 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
     whistle(t, S.quindi, S.scap, 380, 980, '#cfd8ff', 1, 5, .6, .7);
     reeds(-40, 1120, 1450, '#060920', '#5a6cc8', 120, 3, t); X.fillStyle = 'rgba(6,9,32,.75)'; X.fillRect(-400, 1440, 1900, 900); });
   // ———————————————————— timeline ————————————————————
-  const CUT = [0, L[1].t0 - .12, L[2].t0 - .15, L[3].t0 - .15, L[4].t0 - .1, S.c50 - .4, L[6].t0 - .15, L[7].t0 - .15, L[8].t0 - .15, L[9].t0 - .1];
+  const CUT = B.CUT, ORDER = B.ORDER || CUT.map((_, k) => k), SAME = B.SAME || [];
   function render(t) { X.setTransform(SC, 0, 0, SC, 0, 0); X.globalAlpha = 1; X.globalCompositeOperation = 'source-over';
     let i = 0; for (let k = 0; k < CUT.length; k++) if (t >= CUT[k]) i = k;
-    const tr = t - CUT[i], same = (i === 4 || i === 5) ;   // sack scenes continue without a transition
-    scenes[i](t);
+    const tr = t - CUT[i], same = SAME.includes(i), sc = ORDER[i];
+    (typeof sc === 'function' ? sc : scenes[sc])(t, { scenes, theatre, sackScene, tally, stamp });
     if (i > 0 && tr < .28 && !same) { const a = 1 - tr / .28; X.fillStyle = `rgba(0,0,0,${a * .9})`; X.fillRect(-400, -400, 1900, 2800); }
+    if (B.TEASER && t < B.TEASER[2]) { const k = sp(t, B.TEASER[0], 10, .5), out = clamp((B.TEASER[2] - t) / .2); grp(540, 250, lerp(.5, 1, clamp(k)), -.02, clamp(k * 3) * out, () => {
+        X.fillStyle = 'rgba(20,8,24,.78)'; X.beginPath(); X.roundRect(-400, -95, 800, 190, 34); X.fill(); X.strokeStyle = GOLD; X.lineWidth = 4; X.stroke();
+        tx(B.TEASER[1][0], 0, -38, 50, '#fff', 'Fredoka', 700); glow('#ffb020', 30, () => tx(B.TEASER[1][1], 0, 36, 64, GOLD, 'Fredoka', 700)); }); }
     if (t >= END) dmEnd(t, END, 'Vuoi sapere', 'qual è?', 'INFO');
     const vg = X.createRadialGradient(540, 960, 520, 540, 960, 1250); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,.6)'); X.fillStyle = vg; X.fillRect(-400, -400, 1900, 2800);
-    if (t < END + .3) caption(t, i === 2 ? 1530 : 1600);
+    if (t < END + .3) caption(t, ORDER[i] === 2 ? 1530 : 1600);
     grainFx(t); }
 
-  const EV = [], at = (t, type, v) => EV.push({ t: +t.toFixed(3), type, ...(v !== undefined ? { v } : {}) });
-  at(0, 'amb_sunset'); at(.1, 'whistle_near'); at(S.sic - .25, 'whoosh'); at(CUT[1], 'amb_night'); at(S.lont - .2, 'whistle_far'); at(S.gia - .1, 'boom'); at(S.die, 'heart'); at(S.te, 'sting');
-  at(CUT[2], 'whoosh'); at(L[2].t0, 'thump'); for (let k = 0; k < 26; k += 2) at(S.sil - .4 + k / 26 * 1.1, 'tick', .5 + k / 52); at(S.sil + .75, 'thump'); at(S.fis - .1, 'stamp');
-  at(CUT[3], 'amb_hide'); at(CUT[3], 'whoosh'); [0, .25, .5, .75, 1].forEach(d => at(L[3].t0 + d * 1.1, 'step', .5)); at(S.sac - .1, 'sackdown'); for (let k = 0; k < 9; k++) at(S.conta + .05 + k * (S.uno2 + .3 - S.conta) / 9, 'scratch');
-  at(S.nel - .05, 'rustle'); at(S.ossa, 'slash'); at(S.qa + .1, 'pop'); at(S.c50 - .4, 'riser', .5); at(S.c50 - .1, 'shimmer'); at(S.c50, 'coins'); at(S.c50 + .25, 'boom', .5);
-  at(CUT[6], 'whoosh'); at(S.banca - .15, 'pop'); [S.cod, S.acq, S.guad].forEach(x => at(x - .1, 'pop')); at(S.carta, 'beep'); at(S.g50, 'coin');
-  at(CUT[7], 'whoosh'); at(S.fisc - .3, 'whistle_mid'); at(S.ogni + .3, 'pop'); at(S.ogni + .35, 'coin'); at(S.alt + .05, 'pop'); at(S.alt + .1, 'coin'); at(S.cen - .6, 'riser', .8); for (let k = 0; k < 14; k++) at(S.cen - .05 + k * .07, 'pop', .35); at(S.cinq - .2, 'boom'); at(S.cinq, 'coins');
-  at(CUT[8], 'amb_night'); at(CUT[8], 'whoosh'); at(S.ecco - .2, 'whistle_gold'); at(S.quindi, 'whistle_far'); at(S.scap - .2, 'shimmer'); at(END, 'whoosh'); at(END + .5, 'notif'); at(END + 1.1, 'pop');
+  const EV = B.events(CUT);
   EV.sort((a, b) => a.t - b.t);
   Object.assign(window, { DUR, render, S, CUT, EV, TEXTS: () => [] });
   Promise.all(["700 40px 'Inter'", "40px 'Anton'", "700 40px 'JB Mono'", "40px 'Lilita One'", "40px 'IM Fell English'", "700 40px 'Fredoka'"].map(f => document.fonts.load(f, 'aÓ€'))).then(() => document.fonts.ready).then(() => { render(0); window.READY = true; });

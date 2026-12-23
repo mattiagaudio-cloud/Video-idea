@@ -81,3 +81,21 @@ I tag tra [ ] sono emozioni: ElevenLabs non li legge ad alta voce, li recita.
 [mysterious] Così ha iniziato a fischiare il suo codice. Per ogni amico che lo usa, altri cinquanta. Fino a cento amici: cinquemila euro.
 [ominous] Ecco perché fischia tutta la notte.
 [whispers] Quindi, se senti il fischio... non scappare. Vuoi sapere qual è la banca? Scrivimi.
+
+--- 9B) EL SILBÓN v2 (50 € prima) ---
+[whispers] Se senti il fischio vicino... sei al sicuro.
+[ominous] Ma se lo senti lontano... è già dietro di te.
+[serious] È El Silbón. Di notte posa il suo sacco davanti alle case e conta quello che c'è dentro.
+[whispers] Ma quest'anno, nel sacco, non ci sono ossa.
+[intrigued] Ci sono cinquanta euro.
+(resto uguale alla sezione 9)
+
+========================================================================
+10) EL SILBÓN ESISTE DAVVERO? (gancio curiosità, banca senza nome)
+========================================================================
+[curious] El Silbón esiste davvero?
+[mysterious] Nei Llanos dicono che il suo fischio faccia sette note: do, re, mi, fa, sol, la, si.
+[serious] Nessuno l'ha mai dimostrato. Ma una cosa che esiste davvero c'è: una banca che ti fa guadagnare cinquanta euro.
+[serious] Ti iscrivi con il codice di un amico, fai un acquisto da almeno dieci euro con la carta... e ci guadagni cinquanta euro.
+[mysterious] E come El Silbón conta le ossa nel suo sacco, tu puoi contare gli amici: per ogni amico che usa il tuo codice, altri cinquanta. Fino a cento amici: cinquemila euro.
+[whispers] El Silbón forse non esiste. Questa sì. Vuoi sapere qual è? Scrivimi.
