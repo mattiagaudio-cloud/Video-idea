@@ -24,5 +24,5 @@ export function beats(L) {
     at(CUT[6], 'whoosh'); at(S.fisc - .1, 'whistle_mid'); at(S.ogni + .3, 'pop'); at(S.ogni + .35, 'coin'); at(S.alt + .05, 'pop'); at(S.alt + .1, 'coin'); at(S.cen - .6, 'riser', .8); for (let k = 0; k < 14; k++) at(S.cen - .05 + k * .07, 'pop', .35); at(S.cinq - .2, 'boom'); at(S.cinq, 'coins');
     at(CUT[7], 'amb_night'); at(CUT[7], 'whoosh'); at(S.quindi, 'whistle_far'); at(S.scap - .2, 'shimmer'); at(END, 'whoosh'); at(END + .5, 'notif'); at(END + 1.1, 'pop');
     return EV.sort((a, b) => a.t - b.t); }
-  return { S, T, END, CUT, ORDER, SAME: [], events, TEASER: [.3, ['…E UNA BANCA CHE TI FA', 'GUADAGNARE 50 € 💰'], S.nes - .12, 205] };
+  return { S, T, END, CUT, ORDER, SAME: [], events };
 }
