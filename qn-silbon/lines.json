@@ -1,11 +1,57 @@
 [
- {"id":"l00","tag":"[whispers]","text":"Se senti il fischio vicino... sei al sicuro."},
- {"id":"l01","tag":"[ominous]","text":"Ma se lo senti lontano... è già dietro di te."},
- {"id":"l02","tag":"[serious]","text":"È El Silbón. Di notte posa il suo sacco davanti alle case e conta quello che c'è dentro."},
- {"id":"l03","tag":"[whispers]","text":"Ma quest'anno, nel sacco, non ci sono ossa."},
- {"id":"l04","tag":"[intrigued]","text":"Ci sono cinquanta euro."},
- {"id":"l05","tag":"[serious]","text":"Ha scoperto che esiste una banca che, se ti iscrivi con il codice di un amico e fai un acquisto da almeno dieci euro con la carta, ti fa guadagnare cinquanta euro."},
- {"id":"l06","tag":"[mysterious]","text":"Così ha iniziato a fischiare il suo codice. Per ogni amico che lo usa, altri cinquanta. Fino a cento amici: cinquemila euro."},
- {"id":"l07","tag":"[ominous]","text":"Ecco perché fischia tutta la notte."},
- {"id":"l08","tag":"[whispers]","text":"Quindi, se senti il fischio... non scappare. Vuoi sapere qual è la banca? Scrivimi."}
+ {
+  "id": "l00",
+  "tag": "[whispers]",
+  "text": "Se senti il fischio vicino... sei al sicuro."
+ },
+ {
+  "id": "l01",
+  "tag": "[ominous]",
+  "text": "Ma se lo senti lontano... è già dietro di te."
+ },
+ {
+  "id": "l02",
+  "tag": "[serious]",
+  "text": "In Venezuela lo chiamano El Silbón."
+ },
+ {
+  "id": "l03",
+  "tag": "[calm]",
+  "text": "Sono nei Llanos, a casa del mio amico Mateo."
+ },
+ {
+  "id": "l04",
+  "tag": "[mysterious]",
+  "text": "Suo nonno dice che di notte El Silbón posa il sacco davanti alle case e conta quello che c'è dentro."
+ },
+ {
+  "id": "l05",
+  "tag": "[whispers]",
+  "text": "Ma quest'anno, nel sacco, non ci sono ossa."
+ },
+ {
+  "id": "l06",
+  "tag": "[intrigued]",
+  "text": "Ci sono cinquanta euro."
+ },
+ {
+  "id": "l07",
+  "tag": "[serious]",
+  "text": "Ha scoperto che esiste una banca che, se ti iscrivi con il codice di un amico e fai un acquisto da almeno dieci euro con la carta, ti fa guadagnare cinquanta euro."
+ },
+ {
+  "id": "l08",
+  "tag": "[mysterious]",
+  "text": "Così ha iniziato a fischiare il suo codice. Per ogni amico che lo usa, altri cinquanta. Fino a cento amici: cinquemila euro."
+ },
+ {
+  "id": "l09",
+  "tag": "[ominous]",
+  "text": "Ecco perché fischia tutta la notte."
+ },
+ {
+  "id": "l10",
+  "tag": "[whispers]",
+  "text": "Quindi, se senti il fischio... non scappare. Vuoi sapere qual è la banca? Scrivimi."
+ }
 ]

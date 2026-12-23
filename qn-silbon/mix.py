@@ -57,6 +57,8 @@ for k, (t0, kind) in enumerate(regions):
     t1 = regions[k + 1][0] if k + 1 < len(regions) else DUR; t1e = min(t1 + .25, DUR); d = t1e - t0
     if kind == 'amb_sunset': L_ = wind(d, 500) * .5 + birds(d) * .12; R_ = wind(d, 450) * .5 + birds(d)[::-1] * .1
     elif kind == 'amb_night': L_ = wind(d, 260) * .35 + crickets(d, 4700, .62, 1) * .09 + crickets(d, 5200, .9, 4) * .04; R_ = wind(d, 240) * .35 + crickets(d, 4400, .7, 2) * .08
+    elif kind == 'amb_rain': rn = lambda: norm(bp(noise(d), 600, 9000) * .7 + lp(noise(d), 400) * .3); L_ = rn() * .5 + wind(d, 300) * .2; R_ = rn() * .5 + wind(d, 300) * .2
+    elif kind == 'amb_map': dr = drone(d); L_ = dr * .35 + wind(d, 200) * .15; R_ = dr * .35 + wind(d, 200) * .15
     else: dr = drone(d); L_ = dr * .4 + crackle(d) * .25 + wind(d, 200) * .2; R_ = dr * .4 + crackle(d)[::-1] * .25 + wind(d, 200) * .2
     fdn = int(.25 * SR); e_ = np.ones(len(L_)); e_[:fdn] = np.linspace(0, 1, fdn); e_[-fdn:] = np.linspace(1, 0, fdn)
     i = int(t0 * SR); n = min(len(L_), N - i); amb[i:i + n, 0] += (L_ * e_)[:n]; amb[i:i + n, 1] += (R_ * e_)[:n]
