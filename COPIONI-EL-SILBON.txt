@@ -1,0 +1,47 @@
+EL SILBÓN – «Se senti il fischio vicino…»
+
+Con i tag ElevenLabs (incolla così):
+[whispers] Se senti il fischio vicino... sei al sicuro.
+[ominous] Ma se lo senti lontano... è già dietro di te.
+[serious] In Venezuela lo chiamano El Silbón.
+[mysterious] Nei Llanos, di notte, posa il sacco davanti alle case e conta quello che c'è dentro.
+[whispers] Ma quest'anno, nel sacco, non ci sono ossa.
+[intrigued] Ci sono cinquanta euro.
+[serious] Ha scoperto che esiste una banca che, se ti iscrivi con il codice di un amico e fai un acquisto da almeno dieci euro con la carta, ti fa guadagnare cinquanta euro.
+[mysterious] Così ha iniziato a fischiare il suo codice. Per ogni amico che lo usa, altri cinquanta. Fino a cento amici: cinquemila euro.
+[ominous] Ecco perché fischia tutta la notte.
+[whispers] Quindi, se senti il fischio... non scappare. Vuoi sapere qual è la banca? Scrivimi.
+
+Solo testo:
+Se senti il fischio vicino... sei al sicuro.
+Ma se lo senti lontano... è già dietro di te.
+In Venezuela lo chiamano El Silbón.
+Nei Llanos, di notte, posa il sacco davanti alle case e conta quello che c'è dentro.
+Ma quest'anno, nel sacco, non ci sono ossa.
+Ci sono cinquanta euro.
+Ha scoperto che esiste una banca che, se ti iscrivi con il codice di un amico e fai un acquisto da almeno dieci euro con la carta, ti fa guadagnare cinquanta euro.
+Così ha iniziato a fischiare il suo codice. Per ogni amico che lo usa, altri cinquanta. Fino a cento amici: cinquemila euro.
+Ecco perché fischia tutta la notte.
+Quindi, se senti il fischio... non scappare. Vuoi sapere qual è la banca? Scrivimi.
+
+
+
+EL SILBÓN ESISTE DAVVERO?
+
+Con i tag ElevenLabs (incolla così):
+[curious] El Silbón esiste davvero?
+[mysterious] Nei Llanos dicono che il suo fischio faccia sette note: do, re, mi, fa, sol, la, si.
+[serious] Nessuno l'ha mai dimostrato. Ma una cosa che esiste davvero c'è: una banca che ti fa guadagnare cinquanta euro.
+[serious] Ti iscrivi con il codice di un amico, fai un acquisto da almeno dieci euro con la carta... e ci guadagni cinquanta euro.
+[mysterious] E come El Silbón conta le ossa nel suo sacco, tu puoi contare gli amici: per ogni amico che usa il tuo codice, altri cinquanta. Fino a cento amici: cinquemila euro.
+[whispers] El Silbón forse non esiste. Questa sì. Vuoi sapere qual è? Scrivimi.
+
+Solo testo:
+El Silbón esiste davvero?
+Nei Llanos dicono che il suo fischio faccia sette note: do, re, mi, fa, sol, la, si.
+Nessuno l'ha mai dimostrato. Ma una cosa che esiste davvero c'è: una banca che ti fa guadagnare cinquanta euro.
+Ti iscrivi con il codice di un amico, fai un acquisto da almeno dieci euro con la carta... e ci guadagni cinquanta euro.
+E come El Silbón conta le ossa nel suo sacco, tu puoi contare gli amici: per ogni amico che usa il tuo codice, altri cinquanta. Fino a cento amici: cinquemila euro.
+El Silbón forse non esiste. Questa sì. Vuoi sapere qual è? Scrivimi.
+
+
