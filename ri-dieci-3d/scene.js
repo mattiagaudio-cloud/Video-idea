@@ -9,8 +9,8 @@ const HL = '#c8f53a', GREEN = '#22c55e', RED = '#ef4444', W = 1080, H = 1920;
 fetch('timeline.json').then(r => r.json()).then(TL => {
   const L = TL.lines, DUR = TL.dur;
   const W_ = (i, re, k = 0) => { const m = L[i].words.filter(w => re.test(w.w)); return (m[k] || m[0] || L[i].words[0]).t0; };
-  const S = { c50: W_(0, /cinquanta/), sal: W_(1, /salvadanaio/), rest: W_(1, /Restano/), caf: W_(2, /caffè/), fin: W_(2, /Finiti/), pre: W_(3, /presti/), non: W_(3, /Non/),
-    all: L[4].t0, ban: W_(4, /banca/), cod: W_(4, /codice/), acq: W_(4, /acquisto/), carta: W_(4, /carta/), g50: W_(4, /cinquanta/),
+  const S = { c50: W_(0, /cinquanta/), h100: W_(0, /^Cento/), h500: W_(0, /Cinquecento/), h5k: W_(0, /cinquemila/), sal: W_(1, /salvadanaio/), rest: W_(1, /Restano/), caf: W_(2, /caffè/), fin: W_(2, /Finiti/), pre: W_(3, /presti/), non: W_(3, /Non/),
+    all: L[4].t0, ban: W_(4, /Buddy/), cod: W_(4, /codice/), acq: W_(4, /acquisto/), carta: W_(4, /carta/), g50: W_(4, /cinquanta/),
     tuo: W_(5, /codice/), ami: W_(5, /amico/), alt: W_(5, /altri/), d10: W_(5, /Dieci/), c100: W_(5, /Cento/), c5k: W_(5, /cinquemila/), info: W_(6, /INFO/) };
   const CUT = [0, L[1].t0 - .08, L[2].t0 - .08, L[3].t0 - .08, L[4].t0 - .08, S.acq - .25, L[5].t0 - .08, L[6].t0 - .08];
 
@@ -36,7 +36,7 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
   const T10 = noteTex('10', '#e98b5e', '#f7c9ab', '#b5532a'), T50 = noteTex('50', '#e0a33a', '#f6d88f', '#9a6510');
   const noteGeo = new THREE.PlaneGeometry(1.4, .7, 16, 1); { const p = noteGeo.attributes.position; for (let i = 0; i < p.count; i++) p.setZ(i, Math.sin((p.getX(i) / 1.4 + .5) * Math.PI) * .04); noteGeo.computeVertexNormals(); }
   const note = (t) => { const m = new THREE.Mesh(noteGeo, new THREE.MeshStandardMaterial({ map: t, side: THREE.DoubleSide, roughness: .75, transparent: true })); m.castShadow = true; m.receiveShadow = true; scene.add(m); return m; };
-  const N10 = note(T10), N50 = note(T50);
+  const N10 = note(T10), N50 = note(T50); const STACK = [...Array(14)].map(() => { const n = note(T50); n.visible = false; return n; });
   // piggy bank at (-4, 0, -2)
   const PIG = new THREE.Group(); PIG.position.set(-4.2, 0, -2.2); scene.add(PIG); const pink = M('#ff9fb5', { roughness: .3 });
   const body = mesh(new THREE.SphereGeometry(.8, 32, 24), pink, [0, .85, 0], PIG); body.scale.set(1.25, 1, 1);
@@ -56,7 +56,7 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
   // phone lying at (0,0,1.5)
   const scrT = tex(512, 1024, () => {}); const PH = new THREE.Group(); PH.position.set(-1.6, 0, 1.8); PH.rotation.y = .25; scene.add(PH);
   mesh(new THREE.BoxGeometry(1, .07, 2), M('#15161a', { metalness: .4, roughness: .3 }), [0, .035, 0], PH); const scr = mesh(new THREE.PlaneGeometry(.92, 1.9), new THREE.MeshBasicMaterial({ map: scrT.t }), [0, .072, 0], PH); scr.rotation.x = -Math.PI / 2;
-  function drawScreen(t) { const g = scrT.g; g.fillStyle = '#f4f4f6'; g.fillRect(0, 0, 512, 1024); g.fillStyle = '#6d4bff'; g.fillRect(0, 0, 512, 170); g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = 'bold 50px Fredoka, sans-serif'; g.fillText('La banca ???', 256, 100);
+  function drawScreen(t) { const g = scrT.g; g.fillStyle = '#f4f4f6'; g.fillRect(0, 0, 512, 1024); g.fillStyle = '#6d4bff'; g.fillRect(0, 0, 512, 170); g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = 'bold 50px Fredoka, sans-serif'; g.fillText('Buddy', 256, 100);
     g.fillStyle = '#6a6a78'; g.font = '600 40px Fredoka, sans-serif'; g.fillText('Codice amico', 256, 300); g.strokeStyle = t > S.cod ? '#6d4bff' : '#b8b8c4'; g.lineWidth = 6; g.strokeRect(40, 340, 432, 100);
     const n = clamp(Math.floor((t - S.cod) / .045), 0, CODE.length); g.fillStyle = '#1d1d24'; g.font = 'bold 40px monospace'; g.fillText(CODE.slice(0, n), 256, 392); const ok = n >= CODE.length;
     g.fillStyle = ok ? '#16a34a' : '#c9c9d2'; g.beginPath(); g.roundRect(40, 500, 432, 100, 50); g.fill(); g.fillStyle = '#fff'; g.font = 'bold 42px Fredoka, sans-serif'; g.fillText(ok ? 'CONTINUA ✓' : 'CONTINUA', 256, 552);
@@ -88,10 +88,11 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
   const lit = (n) => PAWNS.forEach((p, k) => { const on = k < n; p.b.material = p.h.material = on ? pawnOn : pawnOff; });
   let money = 10;
   function shot(t) { let i = 0; for (let k = 0; k < CUT.length; k++) if (t >= CUT[k]) i = k; const u = t - CUT[i];
-    PIG.visible = i !== 3; N10.visible = true; N50.visible = false; N10.material.opacity = 1; N10.scale.setScalar(1); CARD.visible = false; posScreen(false); lit(0); FRI.position.set(1.5, 0, -4.5); FRI.rotation.y = 0; FRI.visible = i === 3; legs.forEach(l => l.rotation.x = 0);
+    PIG.visible = i !== 3; N10.visible = true; N50.visible = false; N10.material.opacity = 1; N10.scale.setScalar(1); CARD.visible = false; posScreen(false); STACK.forEach(n => n.visible = false); lit(0); FRI.position.set(1.5, 0, -4.5); FRI.rotation.y = 0; FRI.visible = i === 3; legs.forEach(l => l.rotation.x = 0);
     let cl = [];
     if (i === 0) { N10.position.set(0, .03, 0); N10.rotation.set(-Math.PI / 2, 0, .15 + t * .03); const q = eio(clamp((t - S.c50 + .1) / .4)); N50.visible = q > 0; N50.material.opacity = q; N50.position.set(.9, .04 + (1 - q) * .3, .9); N50.rotation.set(-Math.PI / 2, 0, -.2);
-      const k = eio(clamp(t / 3.8)); setCam(V(lerp(.6, 1.4, k), lerp(1.6, 2.7, k), lerp(1.4, 2.6, k)), V(.3 * k, 0, .3 * k), 40); }
+      const nS = t < S.h100 ? 0 : t < S.h500 ? 1 : t < S.h5k ? 4 : 14, tS = t < S.h500 ? S.h100 : t < S.h5k ? S.h500 : S.h5k; STACK.forEach((n, k) => { if (k >= nS) return; const kk = k - (nS === 1 ? 0 : nS === 4 ? 1 : 4), d = eio(clamp((t - tS - Math.max(0, kk) * .03) / .3)); n.visible = true; n.material.opacity = 1; n.position.set(.9 + Math.sin(k * 2.3) * .12, .05 + (k + 1) * .02 + (1 - d) * .8, .9 + Math.cos(k * 1.7) * .1); n.rotation.set(-Math.PI / 2, 0, -.2 + Math.sin(k * 3.1) * .25); });
+      const k = eio(clamp(t / 6.5)); setCam(V(lerp(.6, 1.4, k), lerp(1.6, 2.7, k), lerp(1.4, 2.6, k)), V(.3 * k, 0, .3 * k), 40); }
     else if (i === 1) { const p = PIG.position, k = eio(clamp((t - S.sal) / .7)); N10.position.set(p.x + lerp(-.2, 0, k), lerp(2.6, 1.7, k), p.z); N10.rotation.set(0, Math.PI / 2, Math.PI / 2); N10.scale.setScalar(.7); N10.visible = k < .98;
       PIG.rotation.y = .5 + Math.sin(t * 2) * .05; if (t > S.sal + .7) { PIG.position.y = Math.abs(Math.sin((t - S.sal - .7) * 18)) * .05 * Math.max(0, 1 - (t - S.sal - .7) * 2); }
       const a = 1.0 + u * .12; setCam(V(p.x + Math.cos(a) * 6, 2.8, p.z + Math.sin(a) * 6), V(p.x, .9, p.z), 40); money = 10; }
@@ -130,11 +131,12 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
   function cross(t, t0, x = 540, y = 760) { const a = clamp((t - t0) / .18); if (a <= 0) return; X.save(); X.translate(x, y); X.rotate(-.1); X.strokeStyle = RED; X.lineWidth = 34; X.lineCap = 'round'; X.shadowColor = 'rgba(0,0,0,.4)'; X.shadowBlur = 20;
     X.beginPath(); X.moveTo(-130, -130); X.lineTo(lerp(-130, 130, clamp(a * 2)), lerp(-130, 130, clamp(a * 2))); X.stroke(); if (a > .5) { X.beginPath(); X.moveTo(130, -130); X.lineTo(lerp(130, -130, clamp(a * 2 - 1)), lerp(-130, 130, clamp(a * 2 - 1))); X.stroke(); } X.restore(); }
   function overlay(t, i) {
-    if (i === 0) { badge(t, .2, '10 €  →  50 € ?', '#1d1d24', 330, 52); }
+    if (i === 0) { const hv = t < S.c50 ? null : t < S.h100 ? 50 : t < S.h500 ? 100 : t < S.h5k ? 500 : 5000; badge(t, .2, hv ? '10 €  →  ?' : '10 €  →  50 € ?', '#1d1d24', 330, 52);
+      if (hv) { const tk = hv === 50 ? S.c50 : hv === 100 ? S.h100 : hv === 500 ? S.h500 : S.h5k; grp(540, 560, lerp(1.25, 1, clamp((t - tk) / .15)), 0, 1, () => counter(t, hv, hv === 5000 ? '#ffc94d' : GREEN, 0, 0)); burst(t, tk, 540, 560, hv === 5000 ? 46 : 22, ['#ffc94d', '#fff2b0', GREEN, '#fff'], hv === 5000 ? 1000 : 600, hv); } }
     if (i === 1) { badge(t, CUT[1], 'TENTATIVO 1/3', '#ffffff', 330, 44, 1e9, '#1d1d24'); counter(t, 10, '#fff'); if (t > S.rest) cross(t, S.rest + .1); }
     if (i === 2) { badge(t, CUT[2], 'TENTATIVO 2/3', '#ffffff', 330, 44, 1e9, '#1d1d24'); counter(t, Math.round(lerp(10, 0, eio(clamp((t - S.caf) / 1.1)))), t > S.fin ? RED : '#fff'); if (t > S.fin) cross(t, S.fin + .05); }
     if (i === 3) { badge(t, CUT[3], 'TENTATIVO 3/3', '#ffffff', 330, 44, 1e9, '#1d1d24'); counter(t, t > S.non ? 0 : 10, t > S.non ? RED : '#fff'); if (t > S.non + .3) cross(t, S.non + .3); }
-    if (i === 4) { badge(t, CUT[4], '✓ SOLUZIONE', GREEN, 330, 52); if (t > S.ban - .1) badge(t, S.ban - .1, 'ESISTE UNA BANCA…', '#6d4bff', 450, 46); }
+    if (i === 4) { badge(t, CUT[4], '✓ SOLUZIONE', GREEN, 330, 52); if (t > S.ban - .1) badge(t, S.ban - .1, 'BUDDY', '#6d4bff', 450, 46); }
     if (i === 5) { badge(t, CUT[5], 'ACQUISTO ≥ 10 €', '#1d1d24', 330, 48); if (t > S.g50 - .05) { grp(540, 520, 1, 0, 1, () => {}); counter(t, count(t, S.g50 - .05, .5, 0, 50), GREEN); burst(t, S.g50 + .05, 540, 520, 34, ['#ffc94d', '#fff2b0', GREEN, '#fff'], 800, 2); } }
     if (i === 6) { badge(t, CUT[6], 'IL TUO CODICE', '#6d4bff', 330, 48); const v = t < S.alt ? 50 : t < S.d10 ? 50 : t < S.c100 ? count(t, S.d10, .5, 50, 500) : count(t, S.c100, 1.6, 500, 5000);
       const n = t < S.ami ? 0 : t < S.d10 ? 1 : t < S.c100 ? 10 : Math.min(100, 10 + Math.floor((t - S.c100) / .012)); if (t > S.ami) { counter(t, v, GREEN); badge(t, S.ami, `👥 ${n} ${n === 1 ? 'AMICO' : 'AMICI'}`, '#ffffff', 720, 42, 1e9, '#1d1d24'); }
