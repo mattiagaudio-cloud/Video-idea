@@ -97,3 +97,16 @@ Descrizione A:
 Torni a casa in treno per le feste? Puoi farti tornare 50€ 🚆 Iscriviti con il codice amico B2601M2FCQ7OBC e fai un acquisto da almeno 10€ con la carta. Se hai dubbi scrivi INFO nei commenti 👇 #adv #codiceamico #guadagnare50euro #treno #risparmio #trucchi
 Descrizione B:
 Torni a casa in treno per le feste? Puoi farti tornare 50€ 🚆 Apri il conto Buddy con il codice amico B2601M2FCQ7OBC e fai un acquisto da almeno 10€ con la carta. Se hai dubbi scrivi INFO nei commenti 👇 #adv #buddybank #codiceamicobuddy #buddy50euro #treno #risparmio
+
+=== NATALE: DOPO I REGALI RESTANO 10 € (rg-natale-10euro = versione normale, rh-natale-3d = versione 3D) ===
+Copione ElevenLabs (incolla così, uguale per entrambe):
+[sighs] Hai fatto i regali di Natale... e ti sono rimasti solo dieci euro? Trasformali in cinquanta!
+[confident] Esiste una banca che, se ti iscrivi con un codice amico...
+[confident] e paghi qualcosa da almeno dieci euro con la sua carta, ti fa guadagnare cinquanta euro.
+[happy] Natale salvato... e quaranta euro in tasca!
+[excited] E per ogni amico che usa il tuo codice, altri cinquanta!
+[friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+Descrizione A: Hai finito i soldi coi regali di Natale? 🎁 Quei 10€ che ti restano possono diventare 50€. Iscriviti con il codice amico B2601M2FCQ7OBC e fai un acquisto da almeno 10€ con la carta. Se hai dubbi scrivi INFO nei commenti 👇 #adv #natale #regalidinatale #codiceamico #guadagnare50euro #risparmio
+Descrizione B: Hai finito i soldi coi regali di Natale? 🎁 Quei 10€ che ti restano possono diventare 50€. Apri il conto Buddy con il codice amico B2601M2FCQ7OBC e fai un acquisto da almeno 10€ con la carta. Se hai dubbi scrivi INFO nei commenti 👇 #adv #natale #regalidinatale #buddybank #codiceamicobuddy #buddy50euro
+Pubblica la versione normale su un profilo e la 3D su un altro, non sullo stesso. Vanno pubblicati subito: dopo il 6 gennaio il gancio perde forza.

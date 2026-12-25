@@ -1,0 +1,54 @@
+COPIONI PER ELEVENLABS – 7 copioni (uno vale per entrambe le versioni del video di Natale)
+
+IMPOSTAZIONI
+- Modello: Eleven v3 (gli [tag] tra parentesi quadre funzionano solo con v3).
+- Voce: una sola per tutti i video. Nei video ho usato la voce con ID 13Cuh3NuYvWOVQtLbRN8.
+  Se ne preferisci un'altra: maschile, italiana, conversazionale, tipo "narratore/amico". Evita le voci da documentario.
+- Stability: 0.5 (Natural). Velocità: 1.2.
+- Incolla ogni copione TUTTO INSIEME in un'unica generazione, non riga per riga: così l'intonazione resta continua.
+- Ascolta la prima frase: deve dire chiaramente "cinquanta euro". Se una parola viene mangiata, rigenera.
+- I numeri sono scritti in lettere apposta: ElevenLabs li pronuncia meglio.
+- Dopo aver generato l'audio mandamelo: rimonto il video sulla nuova voce (tempi, scritte ed effetti si riallineano da soli).
+
+============================================================
+NATALE – DOPO I REGALI RESTANO 10 € (versione normale e versione 3D)
+============================================================
+
+[sighs] Hai fatto i regali di Natale... e ti sono rimasti solo dieci euro? Trasformali in cinquanta! [confident] Esiste una banca che, se ti iscrivi con un codice amico... [confident] e paghi qualcosa da almeno dieci euro con la sua carta, ti fa guadagnare cinquanta euro. [happy] Natale salvato... e quaranta euro in tasca! [excited] E per ogni amico che usa il tuo codice, altri cinquanta! [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+============================================================
+TRENO PER LE FESTE
+============================================================
+
+[excited] Devi prendere il treno per le feste? Fatti tornare cinquanta euro! [confident] Esiste una banca che, se ti iscrivi con un codice amico... [confident] e paghi il biglietto con la sua carta, ti fa guadagnare cinquanta euro. [happy] Biglietto da venticinque euro... e anche il ritorno è pagato! [excited] E per ogni amico che usa il tuo codice, altri cinquanta! [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+============================================================
+BENZINA
+============================================================
+
+[excited] Devi fare dieci euro di benzina? Fatti tornare cinquanta euro! [confident] Esiste una banca che, se ti iscrivi con un codice amico... [confident] e paghi la benzina con la sua carta, ti fa guadagnare cinquanta euro. [happy] Benzina pagata... e quaranta euro in tasca! [excited] E per ogni amico che usa il tuo codice, altri cinquanta! [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+============================================================
+SPESA
+============================================================
+
+[excited] Devi fare la spesa? Fatti tornare cinquanta euro! [confident] Esiste una banca che, se ti iscrivi con un codice amico... [confident] e paghi la spesa con la sua carta, ti fa guadagnare cinquanta euro. [happy] Spesa da trenta euro pagata... e venti euro in tasca! [excited] E per ogni amico che usa il tuo codice, altri cinquanta! [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+============================================================
+ABBONAMENTO STREAMING
+============================================================
+
+[excited] Paghi un abbonamento in streaming? Fatti tornare cinquanta euro! [confident] Esiste una banca che, se ti iscrivi con un codice amico... [confident] e paghi l'abbonamento con la sua carta, ti fa guadagnare cinquanta euro. [happy] Abbonamento da tredici euro... e quasi quattro mesi già pagati! [excited] E per ogni amico che usa il tuo codice, altri cinquanta! [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+============================================================
+ORDINE ONLINE
+============================================================
+
+[excited] Devi fare un ordine online? Fatti tornare cinquanta euro! [confident] Esiste una banca che, se ti iscrivi con un codice amico... [confident] e paghi l'ordine con la sua carta, ti fa guadagnare cinquanta euro. [happy] Ordine da venti euro pagato... e trenta euro in tasca! [excited] E per ogni amico che usa il tuo codice, altri cinquanta! [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+============================================================
+PALESTRA
+============================================================
+
+[excited] Devi rinnovare la palestra? Fatti tornare cinquanta euro! [confident] Esiste una banca che, se ti iscrivi con un codice amico... [confident] e paghi il mese di palestra con la sua carta, ti fa guadagnare cinquanta euro. [happy] Mese di palestra pagato... e venti euro in tasca! [excited] E per ogni amico che usa il tuo codice, altri cinquanta! [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
