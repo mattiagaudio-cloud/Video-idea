@@ -136,7 +136,7 @@ fetch('timeline.json').then(r => r.json()).then(TL => {
     if (i === 1) { badge(t, CUT[1], 'TENTATIVO 1/3', '#ffffff', 330, 44, 1e9, '#1d1d24'); counter(t, 10, '#fff'); if (t > S.rest) cross(t, S.rest + .1); }
     if (i === 2) { badge(t, CUT[2], 'TENTATIVO 2/3', '#ffffff', 330, 44, 1e9, '#1d1d24'); counter(t, Math.round(lerp(10, 0, eio(clamp((t - S.caf) / 1.1)))), t > S.fin ? RED : '#fff'); if (t > S.fin) cross(t, S.fin + .05); }
     if (i === 3) { badge(t, CUT[3], 'TENTATIVO 3/3', '#ffffff', 330, 44, 1e9, '#1d1d24'); counter(t, t > S.non ? 0 : 10, t > S.non ? RED : '#fff'); if (t > S.non + .3) cross(t, S.non + .3); }
-    if (i === 4) { badge(t, CUT[4], '✓ SOLUZIONE', GREEN, 330, 52); if (t > S.ban - .1) badge(t, S.ban - .1, 'BUDDY', '#6d4bff', 450, 46); }
+    if (i === 4) { badge(t, CUT[4], '✓ SOLUZIONE', GREEN, 330, 52); if (t > S.ban - .1) badge(t, S.ban - .1, 'CONTO BUDDY UNICREDIT', '#6d4bff', 450, 40); }
     if (i === 5) { badge(t, CUT[5], 'ACQUISTO ≥ 10 €', '#1d1d24', 330, 48); if (t > S.g50 - .05) { grp(540, 520, 1, 0, 1, () => {}); counter(t, count(t, S.g50 - .05, .5, 0, 50), GREEN); burst(t, S.g50 + .05, 540, 520, 34, ['#ffc94d', '#fff2b0', GREEN, '#fff'], 800, 2); } }
     if (i === 6) { badge(t, CUT[6], 'IL TUO CODICE', '#6d4bff', 330, 48); const v = t < S.alt ? 50 : t < S.d10 ? 50 : t < S.c100 ? count(t, S.d10, .5, 50, 500) : count(t, S.c100, 1.6, 500, 5000);
       const n = t < S.ami ? 0 : t < S.d10 ? 1 : t < S.c100 ? 10 : Math.min(100, 10 + Math.floor((t - S.c100) / .012)); if (t > S.ami) { counter(t, v, GREEN); badge(t, S.ami, `👥 ${n} ${n === 1 ? 'AMICO' : 'AMICI'}`, '#ffffff', 720, 42, 1e9, '#1d1d24'); }
