@@ -1,0 +1,9 @@
+[
+ {"id":"l00","tag":"[curious]","text":"Se hai solo dieci euro, come li trasformi in cinquanta?"},
+ {"id":"l01","tag":"[matter-of-fact]","text":"Li metti nel salvadanaio? Restano dieci."},
+ {"id":"l02","tag":"[matter-of-fact]","text":"Li spendi in caffè e brioche? Finiti."},
+ {"id":"l03","tag":"[matter-of-fact]","text":"Li presti a un amico? Non tornano più."},
+ {"id":"l04","tag":"[confident]","text":"Allora fai così. Esiste una banca che, se ti iscrivi con un codice amico e fai un acquisto da almeno dieci euro con la sua carta, ti fa guadagnare cinquanta euro."},
+ {"id":"l05","tag":"[excited]","text":"Ma il trucco vero è il tuo codice: ogni amico che lo usa, altri cinquanta. Dieci amici, cinquecento. Cento amici... cinquemila euro."},
+ {"id":"l06","tag":"[friendly]","text":"Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"}
+]
