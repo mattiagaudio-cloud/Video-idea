@@ -1,0 +1,99 @@
+IL TRUCCO DELLA SPESA – 6 video (lupo, ~25 s)
+
+Voce: ElevenLabs Eleven v3, narratore unico, stabilità 0.5, velocità 1.2, un'unica generazione per video.
+
+COME PUBBLICARLI
+- 1 video al giorno, la sera (21:00–24:00). Il tuo pubblico è più attivo di notte, picco giovedì 00–01.
+- Non caricare lo stesso file su più profili: TikTok lo segna come non originale e lo toglie dai Per te.
+  Per il secondo profilo chiedimi la variante (gancio, colori o ordine diversi).
+- Attiva "Contenuto promozionale" e metti #adv.
+- Fissa un commento con il codice: B2601M2FCQ7OBC
+- Rispondi a TUTTI i commenti "INFO" entro la prima ora; ai migliori rispondi con un video-risposta (lo preparo io).
+
+DESCRIZIONE
+Versione A (senza nome della banca): usa questa se resti con la regola attuale.
+Versione B (con nome): consigliata, perché chi cerca "buddy bank 50€" trova il video. Decidi tu.
+
+=== BENZINA (ra-trucco-benzina) ===
+Copione ElevenLabs (incolla così):
+[excited] Devi fare dieci euro di benzina? Fatti tornare cinquanta euro!
+[confident] Esiste una banca che, se ti iscrivi con un codice amico...
+[confident] e paghi la benzina con la sua carta, ti fa guadagnare cinquanta euro.
+[happy] Benzina pagata... e quaranta euro in tasca!
+[excited] E per ogni amico che usa il tuo codice, altri cinquanta!
+[friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+Descrizione A:
+Devi fare 10€ di benzina? Puoi farti tornare 50€ ⛽️ Iscriviti con il codice amico B2601M2FCQ7OBC e fai un acquisto da almeno 10€ con la carta. Se hai dubbi scrivi INFO nei commenti 👇 #adv #codiceamico #guadagnare50euro #benzina #risparmio #trucchi
+Descrizione B:
+Devi fare 10€ di benzina? Puoi farti tornare 50€ ⛽️ Apri il conto Buddy con il codice amico B2601M2FCQ7OBC e fai un acquisto da almeno 10€ con la carta. Se hai dubbi scrivi INFO nei commenti 👇 #adv #buddybank #codiceamicobuddy #buddy50euro #benzina #risparmio
+
+=== SPESA (rb-trucco-spesa) ===
+Copione ElevenLabs (incolla così):
+[excited] Devi fare la spesa? Fatti tornare cinquanta euro!
+[confident] Esiste una banca che, se ti iscrivi con un codice amico...
+[confident] e paghi la spesa con la sua carta, ti fa guadagnare cinquanta euro.
+[happy] Spesa da trenta euro pagata... e venti euro in tasca!
+[excited] E per ogni amico che usa il tuo codice, altri cinquanta!
+[friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+Descrizione A:
+Devi fare la spesa? Puoi farti tornare 50€ 🛒 Iscriviti con il codice amico B2601M2FCQ7OBC e fai un acquisto da almeno 10€ con la carta. Se hai dubbi scrivi INFO nei commenti 👇 #adv #codiceamico #guadagnare50euro #spesa #risparmio #trucchi
+Descrizione B:
+Devi fare la spesa? Puoi farti tornare 50€ 🛒 Apri il conto Buddy con il codice amico B2601M2FCQ7OBC e fai un acquisto da almeno 10€ con la carta. Se hai dubbi scrivi INFO nei commenti 👇 #adv #buddybank #codiceamicobuddy #buddy50euro #spesa #risparmio
+
+=== STREAMING (rc-trucco-streaming) ===
+Copione ElevenLabs (incolla così):
+[excited] Paghi un abbonamento in streaming? Fatti tornare cinquanta euro!
+[confident] Esiste una banca che, se ti iscrivi con un codice amico...
+[confident] e paghi l'abbonamento con la sua carta, ti fa guadagnare cinquanta euro.
+[happy] Abbonamento da tredici euro... e quasi quattro mesi già pagati!
+[excited] E per ogni amico che usa il tuo codice, altri cinquanta!
+[friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+Descrizione A:
+Paghi un abbonamento in streaming? Puoi farti tornare 50€ 📺 Iscriviti con il codice amico B2601M2FCQ7OBC e fai un acquisto da almeno 10€ con la carta. Se hai dubbi scrivi INFO nei commenti 👇 #adv #codiceamico #guadagnare50euro #abbonamento #risparmio #trucchi
+Descrizione B:
+Paghi un abbonamento in streaming? Puoi farti tornare 50€ 📺 Apri il conto Buddy con il codice amico B2601M2FCQ7OBC e fai un acquisto da almeno 10€ con la carta. Se hai dubbi scrivi INFO nei commenti 👇 #adv #buddybank #codiceamicobuddy #buddy50euro #abbonamento #risparmio
+
+=== ORDINE ONLINE (rd-trucco-ordine) ===
+Copione ElevenLabs (incolla così):
+[excited] Devi fare un ordine online? Fatti tornare cinquanta euro!
+[confident] Esiste una banca che, se ti iscrivi con un codice amico...
+[confident] e paghi l'ordine con la sua carta, ti fa guadagnare cinquanta euro.
+[happy] Ordine da venti euro pagato... e trenta euro in tasca!
+[excited] E per ogni amico che usa il tuo codice, altri cinquanta!
+[friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+Descrizione A:
+Devi fare un ordine online? Puoi farti tornare 50€ 📦 Iscriviti con il codice amico B2601M2FCQ7OBC e fai un acquisto da almeno 10€ con la carta. Se hai dubbi scrivi INFO nei commenti 👇 #adv #codiceamico #guadagnare50euro #ordineonline #risparmio #trucchi
+Descrizione B:
+Devi fare un ordine online? Puoi farti tornare 50€ 📦 Apri il conto Buddy con il codice amico B2601M2FCQ7OBC e fai un acquisto da almeno 10€ con la carta. Se hai dubbi scrivi INFO nei commenti 👇 #adv #buddybank #codiceamicobuddy #buddy50euro #ordineonline #risparmio
+
+=== PALESTRA (re-trucco-palestra) ===
+Copione ElevenLabs (incolla così):
+[excited] Devi rinnovare la palestra? Fatti tornare cinquanta euro!
+[confident] Esiste una banca che, se ti iscrivi con un codice amico...
+[confident] e paghi il mese di palestra con la sua carta, ti fa guadagnare cinquanta euro.
+[happy] Mese di palestra pagato... e venti euro in tasca!
+[excited] E per ogni amico che usa il tuo codice, altri cinquanta!
+[friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+Descrizione A:
+Devi rinnovare la palestra? Puoi farti tornare 50€ 💪 Iscriviti con il codice amico B2601M2FCQ7OBC e fai un acquisto da almeno 10€ con la carta. Se hai dubbi scrivi INFO nei commenti 👇 #adv #codiceamico #guadagnare50euro #palestra #risparmio #trucchi
+Descrizione B:
+Devi rinnovare la palestra? Puoi farti tornare 50€ 💪 Apri il conto Buddy con il codice amico B2601M2FCQ7OBC e fai un acquisto da almeno 10€ con la carta. Se hai dubbi scrivi INFO nei commenti 👇 #adv #buddybank #codiceamicobuddy #buddy50euro #palestra #risparmio
+
+=== TRENO (rf-trucco-treno) ===
+Copione ElevenLabs (incolla così):
+[excited] Devi prendere il treno per le feste? Fatti tornare cinquanta euro!
+[confident] Esiste una banca che, se ti iscrivi con un codice amico...
+[confident] e paghi il biglietto con la sua carta, ti fa guadagnare cinquanta euro.
+[happy] Biglietto da venticinque euro... e anche il ritorno è pagato!
+[excited] E per ogni amico che usa il tuo codice, altri cinquanta!
+[friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+Descrizione A:
+Torni a casa in treno per le feste? Puoi farti tornare 50€ 🚆 Iscriviti con il codice amico B2601M2FCQ7OBC e fai un acquisto da almeno 10€ con la carta. Se hai dubbi scrivi INFO nei commenti 👇 #adv #codiceamico #guadagnare50euro #treno #risparmio #trucchi
+Descrizione B:
+Torni a casa in treno per le feste? Puoi farti tornare 50€ 🚆 Apri il conto Buddy con il codice amico B2601M2FCQ7OBC e fai un acquisto da almeno 10€ con la carta. Se hai dubbi scrivi INFO nei commenti 👇 #adv #buddybank #codiceamicobuddy #buddy50euro #treno #risparmio

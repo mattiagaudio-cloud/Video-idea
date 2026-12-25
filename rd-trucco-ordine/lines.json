@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[excited]",
+  "text": "Devi fare un ordine online? Fatti tornare cinquanta euro!"
+ },
+ {
+  "id": "l01",
+  "tag": "[confident]",
+  "text": "Esiste una banca che, se ti iscrivi con un codice amico..."
+ },
+ {
+  "id": "l02",
+  "tag": "[confident]",
+  "text": "e paghi l'ordine con la sua carta, ti fa guadagnare cinquanta euro."
+ },
+ {
+  "id": "l03",
+  "tag": "[happy]",
+  "text": "Ordine da venti euro pagato... e trenta euro in tasca!"
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "E per ogni amico che usa il tuo codice, altri cinquanta!"
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]
