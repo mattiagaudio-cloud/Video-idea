@@ -1,0 +1,71 @@
+IL LUPO E IL KEBAB
+
+Con i tag ElevenLabs (incolla così):
+[excited] Esci dalla discoteca alle quattro... e stai morendo di fame!
+[sighs] In tasca hai solo dieci euro.
+[sarcastic] La persona normale prende il kebab... e rimane con cinque centesimi.
+[confident] Il lupo, invece, sa che esiste una banca: apre il conto con un codice amico, e paga il kebab, dieci euro, con la carta.
+[excited] E sai cosa succede? Gli arrivano cinquanta euro!
+[happy] Cinquanta euro: altro che taxi! E per ogni amico che usa il suo codice, altri cinquanta.
+[confident] Stessa notte, stesso kebab... ma il lupo torna a casa in taxi.
+[whispers] Vuoi sapere qual è la banca? Scrivimi.
+
+Solo testo:
+Esci dalla discoteca alle quattro... e stai morendo di fame!
+In tasca hai solo dieci euro.
+La persona normale prende il kebab... e rimane con cinque centesimi.
+Il lupo, invece, sa che esiste una banca: apre il conto con un codice amico, e paga il kebab, dieci euro, con la carta.
+E sai cosa succede? Gli arrivano cinquanta euro!
+Cinquanta euro: altro che taxi! E per ogni amico che usa il suo codice, altri cinquanta.
+Stessa notte, stesso kebab... ma il lupo torna a casa in taxi.
+Vuoi sapere qual è la banca? Scrivimi.
+
+
+
+IL LUPO E I SALDI
+
+Con i tag ElevenLabs (incolla così):
+[excited] Iniziano i saldi... e vedi le scarpe che volevi da mesi!
+[sighs] Prezzo: sessanta euro.
+[sarcastic] La persona normale le compra... e per il resto del mese mangia pasta in bianco.
+[confident] Il lupo, invece, sa che esiste una banca: apre il conto con un codice amico, e paga le scarpe, sessanta euro, con la carta.
+[excited] E sai cosa succede? Gli arrivano cinquanta euro!
+[happy] Scarpe da sessanta euro... pagate dieci! E per ogni amico che usa il suo codice, altri cinquanta.
+[confident] Stessi saldi, stesse scarpe... ma il lupo ha ancora il portafoglio pieno.
+[whispers] Vuoi sapere qual è la banca? Scrivimi.
+
+Solo testo:
+Iniziano i saldi... e vedi le scarpe che volevi da mesi!
+Prezzo: sessanta euro.
+La persona normale le compra... e per il resto del mese mangia pasta in bianco.
+Il lupo, invece, sa che esiste una banca: apre il conto con un codice amico, e paga le scarpe, sessanta euro, con la carta.
+E sai cosa succede? Gli arrivano cinquanta euro!
+Scarpe da sessanta euro... pagate dieci! E per ogni amico che usa il suo codice, altri cinquanta.
+Stessi saldi, stesse scarpe... ma il lupo ha ancora il portafoglio pieno.
+Vuoi sapere qual è la banca? Scrivimi.
+
+
+
+IL LUPO IN PIZZERIA
+
+Con i tag ElevenLabs (incolla così):
+[excited] Sei in pizzeria con gli amici... e arriva il conto: quindici euro a testa!
+[sighs] Tutti tirano fuori il portafoglio.
+[sarcastic] La persona normale paga in contanti... e torna a casa al verde.
+[confident] Il lupo, invece, sa che esiste una banca: apre il conto con un codice amico, e paga la sua pizza, quindici euro, con la carta.
+[excited] E sai cosa succede? Gli arrivano cinquanta euro!
+[happy] Poi passa il suo codice a tutto il tavolo: per ogni amico che lo usa, altri cinquanta.
+[confident] La prossima pizza? La offre il lupo.
+[whispers] Vuoi sapere qual è la banca? Scrivimi.
+
+Solo testo:
+Sei in pizzeria con gli amici... e arriva il conto: quindici euro a testa!
+Tutti tirano fuori il portafoglio.
+La persona normale paga in contanti... e torna a casa al verde.
+Il lupo, invece, sa che esiste una banca: apre il conto con un codice amico, e paga la sua pizza, quindici euro, con la carta.
+E sai cosa succede? Gli arrivano cinquanta euro!
+Poi passa il suo codice a tutto il tavolo: per ogni amico che lo usa, altri cinquanta.
+La prossima pizza? La offre il lupo.
+Vuoi sapere qual è la banca? Scrivimi.
+
+

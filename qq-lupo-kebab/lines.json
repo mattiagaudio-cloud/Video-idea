@@ -1,0 +1,42 @@
+[
+ {
+  "id": "l00",
+  "tag": "[excited]",
+  "text": "Esci dalla discoteca alle quattro... e stai morendo di fame!"
+ },
+ {
+  "id": "l01",
+  "tag": "[sighs]",
+  "text": "In tasca hai solo dieci euro."
+ },
+ {
+  "id": "l02",
+  "tag": "[sarcastic]",
+  "text": "La persona normale prende il kebab... e rimane con cinque centesimi."
+ },
+ {
+  "id": "l03",
+  "tag": "[confident]",
+  "text": "Il lupo, invece, sa che esiste una banca: apre il conto con un codice amico, e paga il kebab, dieci euro, con la carta."
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "E sai cosa succede? Gli arrivano cinquanta euro!"
+ },
+ {
+  "id": "l05",
+  "tag": "[happy]",
+  "text": "Cinquanta euro: altro che taxi! E per ogni amico che usa il suo codice, altri cinquanta."
+ },
+ {
+  "id": "l06",
+  "tag": "[confident]",
+  "text": "Stessa notte, stesso kebab... ma il lupo torna a casa in taxi."
+ },
+ {
+  "id": "l07",
+  "tag": "[whispers]",
+  "text": "Vuoi sapere qual è la banca? Scrivimi."
+ }
+]
