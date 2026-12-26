@@ -1,0 +1,38 @@
+SERIE "PERSONA NORMALE vs PERSONA FURBA"
+
+Schema: split screen NORMALE vs FURBO + situazione + "Uno ci guadagna 50 €" → la persona normale (scena grigia, +0 €) → la persona furba (codice, carta Buddy, +50 €) → RISULTATO a confronto 0 € vs +50 € → codice + INFO
+
+Ricorda: #adv + interruttore "Contenuto promozionale".
+Commento fissato: Codice amico: B2601M2FCQ7OBC ✅ Crea il conto Buddy UniCredit con il codice e fai un acquisto da almeno 10 € con la carta. Valido fino al 20/01/2027, maggiorenni residenti in Italia. Bonifici e ricariche non valgono.
+
+============================================================
+xa-normale-furbo-spesa — DEVONO SPENDERE 10 €
+COPIONE ElevenLabs v3 (con emozioni):
+[intrigued] Persona normale contro persona furba. Devono spendere dieci euro. [mysterious] Uno ci guadagna cinquanta. [matter-of-fact] La persona normale paga con la carta di sempre. [sighs] Fine. [smug] La persona furba prima crea un conto Buddy UniCredit con un codice amico, poi paga con la carta Buddy: è il suo acquisto da almeno dieci euro, [excited] e guadagna cinquanta euro. [confident] Risultato? Normale: zero. [excited] Furba: cinquanta euro. E ogni amico che usa il suo codice, altri cinquanta. [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+DESCRIZIONE:
+Persona normale vs persona furba: chi ci guadagna 50 €? 👀 #adv #normalevsfurbo #trucchi #furbo #furetto
+
+============================================================
+xb-normale-furbo-conto — DEVONO APRIRE UN CONTO
+COPIONE ElevenLabs v3 (con emozioni):
+[intrigued] Persona normale contro persona furba. Devono aprire un conto online. [mysterious] Uno ci guadagna cinquanta euro. [matter-of-fact] La persona normale si registra e lascia vuoto il campo codice amico. [sighs] Fine. [smug] La persona furba crea il conto Buddy UniCredit inserendo un codice amico, poi fa un acquisto da almeno dieci euro con la carta Buddy: [excited] cinquanta euro. [confident] Risultato? Normale: zero. [excited] Furba: cinquanta euro. E ogni amico che usa il suo codice, altri cinquanta. [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+DESCRIZIONE:
+Persona normale vs persona furba: aprire un conto online 👀 #adv #normalevsfurbo #trucchi #furbo #furetto
+
+============================================================
+xc-normale-furbo-amico — "CHE CONTO USI?"
+COPIONE ElevenLabs v3 (con emozioni):
+[intrigued] Persona normale contro persona furba. Un amico gli chiede: che conto usi? [mysterious] Una risposta vale cento euro. [matter-of-fact] La persona normale gli dice il nome della banca. [sighs] Fine. [smug] La persona furba gli manda il suo codice amico Buddy UniCredit: l'amico crea il conto, fa un acquisto da almeno dieci euro con la carta, [excited] e prendono cinquanta euro a testa. [confident] Risultato? Normale: zero. [excited] Furba: cinquanta euro. E l'amico pure. E ogni altro amico che usa il codice, altri cinquanta. [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+DESCRIZIONE:
+Persona normale vs persona furba: una risposta da 100 € 👀 Tagga l'amico #adv #normalevsfurbo #trucchi #amici #furetto
+
+============================================================
+xd-normale-furbo-ristorante — CONTO AL RISTORANTE
+COPIONE ElevenLabs v3 (con emozioni):
+[intrigued] Persona normale contro persona furba. Cena tra amici, conto da centocinquanta euro. [mysterious] Uno ci guadagna cinquanta. [matter-of-fact] La persona normale divide per cinque e paga la sua parte. [sighs] Fine. [smug] La persona furba dice: pago io. Ha creato un conto Buddy UniCredit con un codice amico, paga tutto con la carta Buddy, gli amici gli ridanno la quota... [excited] e guadagna cinquanta euro. [confident] Risultato? Normale: zero. [excited] Furba: cinquanta euro. E ogni amico che usa il suo codice, altri cinquanta. [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+DESCRIZIONE:
+Persona normale vs persona furba: il conto al ristorante 🍕 Tagga chi paga sempre #adv #normalevsfurbo #trucchi #furbo #furetto

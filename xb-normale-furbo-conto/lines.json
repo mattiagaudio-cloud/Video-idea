@@ -1,0 +1,27 @@
+[
+ {
+  "id": "l00",
+  "tag": "[intrigued]",
+  "text": "Persona normale contro persona furba. Devono aprire un conto online. [mysterious] Uno ci guadagna cinquanta euro."
+ },
+ {
+  "id": "l01",
+  "tag": "[matter-of-fact]",
+  "text": "La persona normale si registra e lascia vuoto il campo codice amico. [sighs] Fine."
+ },
+ {
+  "id": "l02",
+  "tag": "[smug]",
+  "text": "La persona furba crea il conto Buddy UniCredit inserendo un codice amico, poi fa un acquisto da almeno dieci euro con la carta Buddy: [excited] cinquanta euro."
+ },
+ {
+  "id": "l03",
+  "tag": "[confident]",
+  "text": "Risultato? Normale: zero. [excited] Furba: cinquanta euro. E ogni amico che usa il suo codice, altri cinquanta."
+ },
+ {
+  "id": "l04",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]

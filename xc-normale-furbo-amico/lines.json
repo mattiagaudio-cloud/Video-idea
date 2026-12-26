@@ -1,0 +1,27 @@
+[
+ {
+  "id": "l00",
+  "tag": "[intrigued]",
+  "text": "Persona normale contro persona furba. Un amico gli chiede: che conto usi? [mysterious] Una risposta vale cento euro."
+ },
+ {
+  "id": "l01",
+  "tag": "[matter-of-fact]",
+  "text": "La persona normale gli dice il nome della banca. [sighs] Fine."
+ },
+ {
+  "id": "l02",
+  "tag": "[smug]",
+  "text": "La persona furba gli manda il suo codice amico Buddy UniCredit: l'amico crea il conto, fa un acquisto da almeno dieci euro con la carta, [excited] e prendono cinquanta euro a testa."
+ },
+ {
+  "id": "l03",
+  "tag": "[confident]",
+  "text": "Risultato? Normale: zero. [excited] Furba: cinquanta euro. E l'amico pure. E ogni altro amico che usa il codice, altri cinquanta."
+ },
+ {
+  "id": "l04",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]
