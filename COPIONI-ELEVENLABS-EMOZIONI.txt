@@ -1,0 +1,43 @@
+COPIONI ELEVENLABS CON EMOZIONI (modello Eleven v3, tag audio tra parentesi quadre)
+Consigli: modello "Eleven v3", stessa voce per tutti, Stability "Creative" o "Natural".
+I tag NON vengono letti: servono a dare l'emozione. Le parole sono identiche ai video, così riallineo tutto senza problemi.
+
+============================================================
+SOLDI CHE LAVORANO (sa-lavorano-stick + se-lavorano-lupo + sf-lavorano-3d)
+
+[intense] Vuoi che i tuoi soldi lavorino per te? [short pause] [serious] Quasi tutti pensano che servano migliaia di euro, un broker, o un'intelligenza artificiale che fa trading. [pause] [whispers] Ma la prima cosa che lavora per te... [dramatic] può essere un codice. [confident] Crea un conto Buddy UniCredit con un codice amico, fai un acquisto da almeno dieci euro con la carta Buddy, e ti fa guadagnare cinquanta euro. [inspired] Da lì, il tuo codice lavora al posto tuo: lo condividi una volta, e ogni amico che lo usa ti porta altri cinquanta euro. [excited] Fino a cento amici: cinquemila euro. [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+============================================================
+QUIZ (sb-quiz-stick)
+
+[intense] Il novanta per cento delle persone sbaglia questo calcolo. [short pause] [matter-of-fact] Crei un conto Buddy UniCredit con un codice amico e fai un acquisto da dieci euro con la carta: ti arrivano cinquanta euro. Poi tre amici usano il tuo codice: cinquanta euro per ognuno. [pause] [curious] Domanda: [short pause] quanto hai guadagnato in tutto? [playful] Scrivi la tua risposta nei commenti. [friendly] E se vuoi il codice, è qui!
+
+============================================================
+CAPODANNO (sc-capodanno)
+
+[excited] Devi pagare il cenone di Capodanno? Fatti tornare cinquanta euro! [confident] Crea un conto Buddy UniCredit con un codice amico... e paghi il cenone con la carta Buddy: ti fa guadagnare cinquanta euro. [happy] Cenone da trenta euro pagato... [laughs] e venti euro per i fuochi! [excited] E per ogni amico che usa il tuo codice, altri cinquanta! [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+============================================================
+MARCO E LUCA (sd-marco-luca)
+
+[matter-of-fact] Marco e Luca fanno la stessa spesa: dieci euro. Marco paga con la solita carta. [flat] Fine. [short pause] [confident] Luca invece crea un conto Buddy UniCredit con un codice amico, e paga con la carta Buddy. [pause] [serious] Stessa spesa. Marco ha speso dieci euro. [smug] Luca ne ha guadagnati cinquanta. [excited] Poi Luca passa il suo codice: cinquanta euro per ogni amico che lo usa. Un mese dopo, dieci amici: cinquecentocinquanta euro. [calm] Stessa spesa, solo una regola diversa. [friendly] Il codice è qui: se non lo trovi, scrivi INFO nei commenti!
+
+============================================================
+NEON SPESA (sg-neon-spesa)
+
+[tired] Ogni mese spendi, e il conto torna a zero. [matter-of-fact] Spesa, benzina, una pizza. [sighs] I soldi escono, e non tornano più. [pause] [intrigued] Ma esiste un acquisto da dieci euro che ne vale cinquanta. [confident] Crea un conto Buddy UniCredit con un codice amico, fai un acquisto da almeno dieci euro con la carta Buddy, e ti fa guadagnare cinquanta euro. [excited] Poi condividi il tuo codice: cinquanta euro per ogni amico che lo usa. Fino a cento amici: cinquemila euro. [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+============================================================
+CASSAFORTE (sh-cassaforte) — SUSPENSE
+
+[whispers] Dentro questa cassaforte ci sono cinquanta euro. [mysterious] E la combinazione è nascosta in questo video. [pause] [suspenseful] Primo indizio: [short pause] serve un conto Buddy UniCredit, aperto con un codice amico. [suspenseful] Secondo indizio: [short pause] un acquisto da almeno dieci euro, con la carta Buddy. [excited] Ultimo indizio: ogni amico che usa il tuo codice apre un'altra cassaforte da cinquanta euro. Fino a cento amici: cinquemila euro. [dramatic] Ed ecco la combinazione completa. [friendly] Se non la vedi, scrivi INFO nei commenti!
+
+============================================================
+TRE PORTE (si-tre-porte) — SUSPENSE
+
+[mysterious] Tre porte. [short pause] Dietro una sola ci sono cinquanta euro. [whispers] Tu quale scegli? [pause] [matter-of-fact] Porta uno: metti dieci euro sotto il materasso. Dopo un anno... [disappointed] sono ancora dieci. [matter-of-fact] Porta due: li spendi nei saldi. [flat] Spariti. [pause] [confident] Porta tre: crei un conto Buddy UniCredit con un codice amico, fai un acquisto da almeno dieci euro con la carta Buddy... [excited] e ti fa guadagnare cinquanta euro. E ogni amico che usa il tuo codice apre un'altra porta da cinquanta euro. Fino a cento amici: cinquemila euro. [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+============================================================
+SCATOLA MISTERIOSA (sj-scatola-3d) — SUSPENSE
+
+[whispers] Dentro questa scatola ci sono dieci euro. [mysterious] Tra pochi secondi diventano cinquanta. [whispers] Guarda bene. [pause] [mysterious] Il trucco non è la scatola. [short pause] È un codice amico. [confident] Crea un conto Buddy UniCredit con un codice amico, e fai un acquisto da almeno dieci euro con la carta Buddy. [pause] [suspenseful] Tre... [pause] due... [pause] uno... [pause] [shouts] cinquanta euro! [excited] E ogni amico che usa il tuo codice ne aggiunge altri cinquanta. Fino a cento amici: cinquemila euro. [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
