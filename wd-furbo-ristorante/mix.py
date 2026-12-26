@@ -99,6 +99,7 @@ MAPS['toon'].update({'step': (lambda: thump(.5, 110), .22), 'fail': (lambda: nor
 for _k, _v in {'stamp': (lambda: thump(1, 80), .5), 'shatter': (lambda: norm(mixat(hp(noise(.5), 1200) * env_exp(.5, .12), mixat(bell(2600, .5, .08), bell(3400, .4, .06), .04) * .5, 0)), .4),
     'fanfare': (lambda: mixat(mixat(bell(784, .8, .3), bell(1046, .8, .3), .1), bell(1568, 1.0, .4), .2), .3), 'pencil': (lambda: pencil(.3), .16), 'heart': (lambda: thump(.9, 60), .5), 'hum': (lambda: lp(engine(1.2), 900), .14), 'tick': (lambda: click(1.8, .5), .25), 'tap': (lambda: click(1.3, .7), .3)}.items(): MAPS['toon'].setdefault(_k, _v)
 MAPS['toon'].update({'drone': (lambda: drone(7.0), .3), 'sting': MAPS['news']['sting'], 'heart': (lambda: mixat(thump(1, 55), thump(.7, 50) * .7, .17), .6), 'type': (lambda: sq(1500, 1500, .025, .5, .015), .2)})
+MAPS['toon'].update({'hit': (lambda: thump(1, 80), .5), 'coins': (lambda: mixat(coin(1.0), coin(1.3), .06), .3), 'menu': (lambda: sq(660, 990, .06, .5, .05), .25)})
 M = MAPS[STYLE]; fx = np.zeros((N, 2))
 for i, e in enumerate(E['ev']):
     if e['type'] not in M: print('no sound for', e['type']); continue
