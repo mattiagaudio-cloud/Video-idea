@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[mysterious]",
+  "text": "C'è un motivo se nelle collette la sorpresa la compro sempre io. [mischievously] E no... non sono generoso. [excited] Ci guadagno."
+ },
+ {
+  "id": "l01",
+  "tag": "[confident]",
+  "text": "E ci guadagnerai anche tu. [smug] Ti spiego."
+ },
+ {
+  "id": "l02",
+  "tag": "[confident]",
+  "text": "Funziona così: crei un conto Buddy UniCredit con un codice amico. Poi paghi la sorpresa con la carta Buddy: è il tuo acquisto da almeno dieci euro, [excited] e ti fa guadagnare cinquanta euro."
+ },
+ {
+  "id": "l03",
+  "tag": "[smug]",
+  "text": "Gli altri ti danno la loro quota... [laughs] e tu hai cinquanta euro in più."
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "E se nel gruppo passi il tuo codice, ogni amico che lo usa te ne porta altri cinquanta."
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]
