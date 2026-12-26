@@ -1,0 +1,10 @@
+// small props shared by the "cine" videos
+import { X, rr, cardShape, billNote, lerp, clamp, ease } from './cine.js';
+export const holdCard = kind => () => { X.rotate(-1.4); X.translate(0, 70); cardShape(kind, .8); };
+export const holdPhone = () => { X.rotate(-1.2); X.translate(0, 40); rr(-48, -86, 96, 172, 16, '#18181c', 5); X.fillStyle = '#9fd3ff'; X.fillRect(-38, -74, 76, 148); };
+export function flipNote(t, t0, a, b, x = 540, y = 960, s = 1.7) { const q = clamp((t - t0) / .5), sx = Math.cos(q * Math.PI); X.save(); X.translate(x, y); X.scale(Math.max(.04, Math.abs(sx)), 1); billNote(0, 0, s, -.08, q < .5 ? a : b); X.restore(); }
+export function plates(t) { [[330, 990], [540, 1060], [750, 990], [430, 1110], [650, 1110]].forEach(([x, y]) => { X.fillStyle = '#f2efe8'; X.beginPath(); X.ellipse(x, y, 70, 26, 0, 0, 7); X.fill(); X.strokeStyle = '#141418'; X.lineWidth = 4; X.stroke(); X.fillStyle = '#c0392b'; X.beginPath(); X.ellipse(x, y - 4, 34, 10, 0, 0, 7); X.fill(); });
+  [[400, 950], [690, 950]].forEach(([x, y]) => { X.fillStyle = 'rgba(200,230,255,.35)'; X.beginPath(); X.roundRect(x - 16, y - 70, 32, 70, 6); X.fill(); X.strokeStyle = '#141418'; X.lineWidth = 3; X.stroke(); }); }
+export function receipt(x, y, s, rot, rows, total) { X.save(); X.translate(x, y); X.rotate(rot); X.scale(s, s); X.fillStyle = 'rgba(0,0,0,.35)'; X.fillRect(-112, -178, 240, 370); X.fillStyle = '#f7f3ea'; X.fillRect(-120, -188, 240, 370);
+  X.fillStyle = '#1d1d24'; X.textAlign = 'center'; X.textBaseline = 'middle'; X.font = "30px 'Lilita One'"; X.fillText('CONTO', 0, -150); X.textAlign = 'left'; X.font = "20px 'JB Mono'"; rows.forEach((r, k) => { X.fillText(r[0], -100, -100 + k * 34); X.textAlign = 'right'; X.fillText(r[1], 100, -100 + k * 34); X.textAlign = 'left'; });
+  X.strokeStyle = '#1d1d24'; X.setLineDash([6, 6]); X.beginPath(); X.moveTo(-100, 90); X.lineTo(100, 90); X.stroke(); X.setLineDash([]); X.font = "700 32px 'JB Mono'"; X.textAlign = 'center'; X.fillText(total, 0, 135); X.restore(); }

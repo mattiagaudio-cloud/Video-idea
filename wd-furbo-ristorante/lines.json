@@ -1,0 +1,27 @@
+[
+ {
+  "id": "l00",
+  "tag": "[serious]",
+  "text": "Siete in cinque al ristorante. Arriva il conto: centocinquanta euro. [mysterious] Qui si vede chi è furbo."
+ },
+ {
+  "id": "l01",
+  "tag": "[matter-of-fact]",
+  "text": "La persona normale divide per cinque, ognuno paga la sua parte. [sighs] Fine della storia."
+ },
+ {
+  "id": "l02",
+  "tag": "[smug]",
+  "text": "Il furbo dice: pago io. Prima però ha creato un conto Buddy UniCredit con un codice amico. Paga tutto con la carta Buddy: è il suo acquisto da almeno dieci euro, [excited] e guadagna cinquanta euro."
+ },
+ {
+  "id": "l03",
+  "tag": "[excited]",
+  "text": "Gli amici gli ridanno la loro quota, e lui passa il suo codice al tavolo: ogni amico che lo usa, altri cinquanta."
+ },
+ {
+  "id": "l04",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]

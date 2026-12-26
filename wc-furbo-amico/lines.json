@@ -1,0 +1,27 @@
+[
+ {
+  "id": "l00",
+  "tag": "[curious]",
+  "text": "Un amico ti chiede: che conto usi? [serious] Occhio a cosa rispondi. [mysterious] Quella domanda vale cento euro."
+ },
+ {
+  "id": "l01",
+  "tag": "[matter-of-fact]",
+  "text": "La persona normale gli risponde col nome della banca. [sighs] Fine della storia."
+ },
+ {
+  "id": "l02",
+  "tag": "[smug]",
+  "text": "Il furbo invece gli manda il suo codice amico Buddy UniCredit. L'amico crea il conto con il codice, fa un acquisto da almeno dieci euro con la carta, [excited] e prende cinquanta euro. E altri cinquanta arrivano al furbo."
+ },
+ {
+  "id": "l03",
+  "tag": "[excited]",
+  "text": "Cento euro in tutto, da una domanda. E ogni amico che usa il codice, altri cinquanta."
+ },
+ {
+  "id": "l04",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]

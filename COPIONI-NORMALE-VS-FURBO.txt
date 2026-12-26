@@ -1,0 +1,38 @@
+SERIE "LA PERSONA NORMALE vs IL FURBO" — montaggio veloce, un'inquadratura per frase
+
+Schema: situazione con una cifra → "Fermati/Aspetta/Occhio" (primo piano del furetto) → la persona normale (scena grigia, +0 €) → il furbo (scena calda) → codice/carta/+50 € → amici → codice + INFO
+
+Ricorda: #adv + interruttore "Contenuto promozionale".
+Commento fissato: Codice amico: B2601M2FCQ7OBC ✅ Crea il conto Buddy UniCredit con il codice e fai un acquisto da almeno 10 € con la carta. Valido fino al 20/01/2027, maggiorenni residenti in Italia. Bonifici e ricariche non valgono.
+
+============================================================
+wa-furbo-spesa — DEVI SPENDERE 10 €?
+COPIONE ElevenLabs v3 (con emozioni):
+[serious] Devi spendere dieci euro? [whispers] Fermati. [mysterious] Quei dieci euro possono diventarne cinquanta. [matter-of-fact] La persona normale tira fuori la carta di sempre, paga... e finisce lì. [smug] Il furbo invece, prima crea un conto Buddy UniCredit con un codice amico. Poi fa quell'acquisto da almeno dieci euro con la carta Buddy... [excited] e ci guadagna cinquanta euro. [excited] E non è finita: ogni amico che usa il suo codice, altri cinquanta. Fino a cento amici. [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+DESCRIZIONE:
+Quei 10 € possono diventarne 50 👀 La persona normale vs il furbo. #adv #trucchi #furbo #risparmio #furetto
+
+============================================================
+wb-furbo-conto — STAI PER APRIRE UN CONTO?
+COPIONE ElevenLabs v3 (con emozioni):
+[serious] Stai per aprire un conto online? [whispers] Aspetta. [mysterious] Rischi di lasciare cinquanta euro sul tavolo. [matter-of-fact] La persona normale si registra di fretta... e il campo codice amico lo lascia vuoto. [smug] Il furbo invece crea il conto Buddy UniCredit inserendo un codice amico. Poi fa un acquisto da almeno dieci euro con la carta Buddy... [excited] e guadagna cinquanta euro. [excited] Poi passa il suo codice agli altri: ogni amico che lo usa, altri cinquanta. [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+DESCRIZIONE:
+Non lasciare quel campo vuoto 👀 #adv #trucchi #furbo #conto #furetto
+
+============================================================
+wc-furbo-amico — CHE CONTO USI?
+COPIONE ElevenLabs v3 (con emozioni):
+[curious] Un amico ti chiede: che conto usi? [serious] Occhio a cosa rispondi. [mysterious] Quella domanda vale cento euro. [matter-of-fact] La persona normale gli risponde col nome della banca. [sighs] Fine della storia. [smug] Il furbo invece gli manda il suo codice amico Buddy UniCredit. L'amico crea il conto con il codice, fa un acquisto da almeno dieci euro con la carta, [excited] e prende cinquanta euro. E altri cinquanta arrivano al furbo. [excited] Cento euro in tutto, da una domanda. E ogni amico che usa il codice, altri cinquanta. [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+DESCRIZIONE:
+Quella domanda vale 100 € 👀 Tagga l'amico che te l'ha chiesto #adv #trucchi #furbo #amici #furetto
+
+============================================================
+wd-furbo-ristorante — IL CONTO AL RISTORANTE
+COPIONE ElevenLabs v3 (con emozioni):
+[serious] Siete in cinque al ristorante. Arriva il conto: centocinquanta euro. [mysterious] Qui si vede chi è furbo. [matter-of-fact] La persona normale divide per cinque, ognuno paga la sua parte. [sighs] Fine della storia. [smug] Il furbo dice: pago io. Prima però ha creato un conto Buddy UniCredit con un codice amico. Paga tutto con la carta Buddy: è il suo acquisto da almeno dieci euro, [excited] e guadagna cinquanta euro. [excited] Gli amici gli ridanno la loro quota, e lui passa il suo codice al tavolo: ogni amico che lo usa, altri cinquanta. [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+DESCRIZIONE:
+Qui si vede chi è furbo 😏 Tagga chi paga sempre #adv #trucchi #furbo #ristorante #furetto

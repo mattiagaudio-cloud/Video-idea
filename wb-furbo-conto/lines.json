@@ -1,0 +1,27 @@
+[
+ {
+  "id": "l00",
+  "tag": "[serious]",
+  "text": "Stai per aprire un conto online? [whispers] Aspetta. [mysterious] Rischi di lasciare cinquanta euro sul tavolo."
+ },
+ {
+  "id": "l01",
+  "tag": "[matter-of-fact]",
+  "text": "La persona normale si registra di fretta... e il campo codice amico lo lascia vuoto."
+ },
+ {
+  "id": "l02",
+  "tag": "[smug]",
+  "text": "Il furbo invece crea il conto Buddy UniCredit inserendo un codice amico. Poi fa un acquisto da almeno dieci euro con la carta Buddy... [excited] e guadagna cinquanta euro."
+ },
+ {
+  "id": "l03",
+  "tag": "[excited]",
+  "text": "Poi passa il suo codice agli altri: ogni amico che lo usa, altri cinquanta."
+ },
+ {
+  "id": "l04",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]

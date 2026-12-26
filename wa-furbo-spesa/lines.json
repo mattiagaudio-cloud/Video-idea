@@ -1,0 +1,27 @@
+[
+ {
+  "id": "l00",
+  "tag": "[serious]",
+  "text": "Devi spendere dieci euro? [whispers] Fermati. [mysterious] Quei dieci euro possono diventarne cinquanta."
+ },
+ {
+  "id": "l01",
+  "tag": "[matter-of-fact]",
+  "text": "La persona normale tira fuori la carta di sempre, paga... e finisce lì."
+ },
+ {
+  "id": "l02",
+  "tag": "[smug]",
+  "text": "Il furbo invece, prima crea un conto Buddy UniCredit con un codice amico. Poi fa quell'acquisto da almeno dieci euro con la carta Buddy... [excited] e ci guadagna cinquanta euro."
+ },
+ {
+  "id": "l03",
+  "tag": "[excited]",
+  "text": "E non è finita: ogni amico che usa il suo codice, altri cinquanta. Fino a cento amici."
+ },
+ {
+  "id": "l04",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]
