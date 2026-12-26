@@ -1,0 +1,8 @@
+[
+ {"id":"l00","tag":"[matter-of-fact]","text":"Marco e Luca fanno la stessa spesa: dieci euro."},
+ {"id":"l01","tag":"[matter-of-fact]","text":"Marco paga con la solita carta. Fine."},
+ {"id":"l02","tag":"[confident]","text":"Luca invece crea un conto Buddy UniCredit con un codice amico, e paga con la carta Buddy."},
+ {"id":"l03","tag":"[matter-of-fact]","text":"Stessa spesa. Marco ha speso dieci euro. Luca ne ha guadagnati cinquanta."},
+ {"id":"l04","tag":"[excited]","text":"Poi Luca passa il suo codice: cinquanta euro per ogni amico che lo usa. Un mese dopo, dieci amici: cinquecentocinquanta euro."},
+ {"id":"l05","tag":"[friendly]","text":"Stessa spesa, solo una regola diversa. Il codice è qui: se non lo trovi, scrivi INFO nei commenti!"}
+]
