@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[mysterious]",
+  "text": "Ecco perché a Capodanno dovresti pagare tu la casa per tutti. [mischievously] Sembra una follia... [excited] ma ci guadagni."
+ },
+ {
+  "id": "l01",
+  "tag": "[confident]",
+  "text": "Te lo spiego in trenta secondi."
+ },
+ {
+  "id": "l02",
+  "tag": "[confident]",
+  "text": "Funziona così: crei un conto Buddy UniCredit con un codice amico. Poi paghi la casa con la carta Buddy: è il tuo acquisto da almeno dieci euro, [excited] e ti fa guadagnare cinquanta euro."
+ },
+ {
+  "id": "l03",
+  "tag": "[smug]",
+  "text": "Gli amici ti ridanno la loro parte... [laughs] e tu inizi l'anno con cinquanta euro in più."
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "E se nel gruppo passi il tuo codice, ogni amico che lo usa te ne porta altri cinquanta."
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]

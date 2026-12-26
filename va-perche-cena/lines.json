@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[mysterious]",
+  "text": "Ecco perché dovresti fare sempre tu la spesa per la cena con gli amici. [mischievously] Sembra una follia... [excited] ma ci guadagni."
+ },
+ {
+  "id": "l01",
+  "tag": "[confident]",
+  "text": "Te lo spiego in trenta secondi."
+ },
+ {
+  "id": "l02",
+  "tag": "[confident]",
+  "text": "Funziona così: crei un conto Buddy UniCredit con un codice amico. Poi paghi la spesa con la carta Buddy: è il tuo acquisto da almeno dieci euro, [excited] e ti fa guadagnare cinquanta euro."
+ },
+ {
+  "id": "l03",
+  "tag": "[smug]",
+  "text": "Dividete lo scontrino... [laughs] e a te restano cinquanta euro in più."
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "E se nel gruppo passi il tuo codice, ogni amico che lo usa te ne porta altri cinquanta."
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]
