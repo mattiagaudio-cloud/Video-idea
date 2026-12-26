@@ -1,0 +1,38 @@
+SERIE "PROBLEMA → SOLUZIONE" (come i video di riferimento)
+
+Schema: problema comune con una cifra → cosa fa la persona normale → "Aspetta." (primo piano del furetto) → la soluzione furba con Buddy → amici → codice + INFO
+
+Ricorda: #adv + interruttore "Contenuto promozionale".
+Commento fissato: Codice amico: B2601M2FCQ7OBC ✅ Crea il conto Buddy UniCredit con il codice e fai un acquisto da almeno 10 € con la carta. Valido fino al 20/01/2027, maggiorenni residenti in Italia. Bonifici e ricariche non valgono.
+
+============================================================
+ya-furbo-fine-mese — FINE MESE
+COPIONE ElevenLabs v3 (con emozioni):
+[worried] È il venti del mese, e sul conto ti restano trenta euro. [matter-of-fact] La persona normale chiede soldi ai genitori, o rinuncia all'uscita con gli amici... e si sente pure in colpa. [whispers] Aspetta. [smug] La spesa da dieci euro la devi fare comunque. Se prima crei un conto Buddy UniCredit con un codice amico, e quella spesa la paghi con la carta Buddy, [excited] quell'acquisto ti fa guadagnare cinquanta euro. [excited] E se passi il tuo codice agli amici, ogni amico che lo usa, altri cinquanta. [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+DESCRIZIONE:
+È il 20 del mese e sul conto hai 30 €? Aspetta 👀 #adv #finemese #trucchi #furbo #furetto
+
+============================================================
+yb-furbo-anticipo — ANTICIPI SEMPRE TU
+COPIONE ElevenLabs v3 (con emozioni):
+[annoyed] Organizzi la cena, anticipi tu centocinquanta euro... e poi passi due settimane a rincorrere gli amici. [matter-of-fact] La persona normale anticipa con la sua carta, manda dieci messaggi per farsi ridare i soldi... e qualcuno non paga mai. [whispers] Aspetta. [smug] Se crei un conto Buddy UniCredit con un codice amico, e anticipi con la carta Buddy, quell'acquisto ti fa guadagnare cinquanta euro. [excited] Anticipare ti conviene. [excited] E mentre ti ridanno le quote, passa il tuo codice nel gruppo: ogni amico che lo usa, altri cinquanta. [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+DESCRIZIONE:
+Anticipi sempre tu e poi rincorri gli amici? Aspetta 👀 Tagga chi non ti ha ancora ridato i soldi #adv #amici #trucchi #furbo #furetto
+
+============================================================
+yc-furbo-spesa — LA SPESA COSTA SEMPRE DI PIÙ
+COPIONE ElevenLabs v3 (con emozioni):
+[worried] La spesa costa sempre di più: ottanta euro per due borse. [matter-of-fact] La persona normale guarda lo scontrino, sospira, e paga come sempre. [whispers] Aspetta. [smug] Se crei un conto Buddy UniCredit con un codice amico, e paghi questa spesa con la carta Buddy, è il tuo acquisto da almeno dieci euro, [excited] e guadagni cinquanta euro. Su ottanta di spesa, non male. [excited] E ogni amico che usa il tuo codice, altri cinquanta. [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+DESCRIZIONE:
+80 € per due borse di spesa? Aspetta 👀 #adv #spesa #trucchi #furbo #furetto
+
+============================================================
+yd-furbo-diciotto — 18 ANNI E ZERO IN TASCA
+COPIONE ElevenLabs v3 (con emozioni):
+[sad] Hai appena compiuto diciotto anni, vuoi uscire con gli amici, ma in tasca hai sempre zero. [matter-of-fact] La persona normale aspetta la paghetta, e al sabato sera dice sempre di no. [whispers] Aspetta. [smug] Se crei un conto Buddy UniCredit con un codice amico, e fai un acquisto da almeno dieci euro con la carta Buddy, [excited] guadagni cinquanta euro. [excited] Poi passi il tuo codice nel gruppo della classe: ogni amico che lo usa, altri cinquanta. [friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+DESCRIZIONE:
+18 anni e in tasca sempre zero? Aspetta 👀 #adv #18anni #trucchi #furbo #furetto

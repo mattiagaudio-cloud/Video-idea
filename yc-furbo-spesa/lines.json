@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[worried]",
+  "text": "La spesa costa sempre di più: ottanta euro per due borse."
+ },
+ {
+  "id": "l01",
+  "tag": "[matter-of-fact]",
+  "text": "La persona normale guarda lo scontrino, sospira, e paga come sempre."
+ },
+ {
+  "id": "l02",
+  "tag": "[whispers]",
+  "text": "Aspetta."
+ },
+ {
+  "id": "l03",
+  "tag": "[smug]",
+  "text": "Se crei un conto Buddy UniCredit con un codice amico, e paghi questa spesa con la carta Buddy, è il tuo acquisto da almeno dieci euro, [excited] e guadagni cinquanta euro. Su ottanta di spesa, non male."
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "E ogni amico che usa il tuo codice, altri cinquanta."
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]

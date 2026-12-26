@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[annoyed]",
+  "text": "Organizzi la cena, anticipi tu centocinquanta euro... e poi passi due settimane a rincorrere gli amici."
+ },
+ {
+  "id": "l01",
+  "tag": "[matter-of-fact]",
+  "text": "La persona normale anticipa con la sua carta, manda dieci messaggi per farsi ridare i soldi... e qualcuno non paga mai."
+ },
+ {
+  "id": "l02",
+  "tag": "[whispers]",
+  "text": "Aspetta."
+ },
+ {
+  "id": "l03",
+  "tag": "[smug]",
+  "text": "Se crei un conto Buddy UniCredit con un codice amico, e anticipi con la carta Buddy, quell'acquisto ti fa guadagnare cinquanta euro. [excited] Anticipare ti conviene."
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "E mentre ti ridanno le quote, passa il tuo codice nel gruppo: ogni amico che lo usa, altri cinquanta."
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]

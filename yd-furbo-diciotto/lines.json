@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[sad]",
+  "text": "Hai appena compiuto diciotto anni, vuoi uscire con gli amici, ma in tasca hai sempre zero."
+ },
+ {
+  "id": "l01",
+  "tag": "[matter-of-fact]",
+  "text": "La persona normale aspetta la paghetta, e al sabato sera dice sempre di no."
+ },
+ {
+  "id": "l02",
+  "tag": "[whispers]",
+  "text": "Aspetta."
+ },
+ {
+  "id": "l03",
+  "tag": "[smug]",
+  "text": "Se crei un conto Buddy UniCredit con un codice amico, e fai un acquisto da almeno dieci euro con la carta Buddy, [excited] guadagni cinquanta euro."
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "Poi passi il tuo codice nel gruppo della classe: ogni amico che lo usa, altri cinquanta."
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]
