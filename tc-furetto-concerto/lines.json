@@ -1,0 +1,27 @@
+[
+ {
+  "id": "l00",
+  "tag": "[smug]",
+  "text": "Andate a un concerto con gli amici? Compra tu i biglietti per tutti. [excited] E ci guadagnerai! [whispers] Ti spiego perché."
+ },
+ {
+  "id": "l01",
+  "tag": "[confident]",
+  "text": "Prima crei un conto Buddy UniCredit con un codice amico. Poi compri i biglietti con la carta Buddy: è il tuo acquisto da almeno dieci euro, [excited] e ti fa guadagnare cinquanta euro."
+ },
+ {
+  "id": "l02",
+  "tag": "[smug]",
+  "text": "Gli amici ti ridanno i soldi del biglietto... [laughs] e tu vai al concerto con cinquanta euro in più."
+ },
+ {
+  "id": "l03",
+  "tag": "[excited]",
+  "text": "E se nel gruppo passi il tuo codice, ogni amico che lo usa te ne porta altri cinquanta."
+ },
+ {
+  "id": "l04",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]
