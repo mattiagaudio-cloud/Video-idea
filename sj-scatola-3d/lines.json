@@ -1,0 +1,8 @@
+[
+ {"id":"l00","tag":"[mysterious]","text":"Dentro questa scatola ci sono dieci euro. Tra pochi secondi diventano cinquanta. Guarda bene."},
+ {"id":"l01","tag":"[mysterious]","text":"Il trucco non è la scatola. È un codice amico."},
+ {"id":"l02","tag":"[confident]","text":"Crea un conto Buddy UniCredit con un codice amico, e fai un acquisto da almeno dieci euro con la carta Buddy."},
+ {"id":"l03","tag":"[excited]","text":"Tre... due... uno... cinquanta euro!"},
+ {"id":"l04","tag":"[excited]","text":"E ogni amico che usa il tuo codice ne aggiunge altri cinquanta. Fino a cento amici: cinquemila euro."},
+ {"id":"l05","tag":"[friendly]","text":"Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"}
+]
