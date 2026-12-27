@@ -1,0 +1,31 @@
+COPIONI PER ELEVENLABS (Eleven v3): un blocco per video, senza titolo dentro il blocco
+
+=== zw-volo-amici ===
+[excited] Ecco perché dovresti pagare sempre tu il volo ai tuoi amici!
+[sarcastic] La persona normale dice: ognuno paga il suo. E sono cinquanta euro a testa.
+[whispers] Aspetta.
+[smug] La persona furba dice: pago io per tutti! Crea un conto Buddy UniCredit con un codice amico, paga i quattro voli con la carta Buddy, e guadagna cinquanta euro.
+[excited] Poi manda il suo codice ai tre amici. Aprono il conto, fanno un acquisto da almeno dieci euro, e guadagnano cinquanta euro a testa. E lei pure, per ognuno: cento, centocinquanta, duecento euro!
+[laughs] Quattro voli, coperti!
+[friendly] Il codice è qui. Mandalo a chi parte con te!
+
+=== zx-tombola-nonna ===
+[excited] Non giocare mai a tombola con tua nonna. Mai!
+[fast-paced] Esce il ventitré: ambo, nonna! Esce il settantasette: terno, nonna! Zio controlla le cartelle. Il cane controlla zio.
+[shouting] Tombola! Nonna! Per la nona volta!
+[sarcastic] E tu, persona normale? Tre ore di gioco. Hai vinto un mandarino.
+[whispers] Aspetta.
+[smug] La persona furba manda il suo codice a tutto il tavolo. Aprono un conto Buddy UniCredit, fanno un acquisto da almeno dieci euro, e guadagnano cinquanta euro a testa. E lei pure, per ognuno: zio, cinquanta! Cugina, cento! Cognato, centocinquanta!
+[excited] Nonna si alza. Silenzio. Posa la dentiera, e urla: lo voglio anch'io! Duecento!
+[friendly] Il codice è qui. Mandalo a chi bara a tombola!
+
+=== zy-carta-insulti ===
+[excited] Se la tua carta potesse parlare, ti insulterebbe così!
+[angry] Genio! Settanta euro per una felpa nera. Ne hai già sei! Sei, pirla!
+[shouting] Fenomeno! Un anno di palestra. Ci sei andato due volte, e una era per la foto!
+[angry] E dopo tutti questi acquisti, che ti è tornato indietro? Un cavolo di niente, babbeo!
+[sarcastic] Il cassiere si nasconde. Il POS si spegne da solo, per la vergogna.
+[whispers] Aspetta.
+[smug] La carta della persona furba, invece, le fa i complimenti: amore mio! Hai aperto un conto Buddy UniCredit con un codice amico, hai fatto un acquisto da almeno dieci euro, e hai guadagnato cinquanta euro!
+[sarcastic] E la tua carta? Fa la valigia, e se ne va.
+[laughs] Il codice è qui. Mandalo al più pirla dei tuoi amici!

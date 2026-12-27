@@ -1,0 +1,37 @@
+[
+ {
+  "id": "l00",
+  "tag": "[excited]",
+  "text": "Ecco perché dovresti pagare sempre tu il volo ai tuoi amici!"
+ },
+ {
+  "id": "l01",
+  "tag": "[sarcastic]",
+  "text": "La persona normale dice: ognuno paga il suo. E sono cinquanta euro a testa."
+ },
+ {
+  "id": "l02",
+  "tag": "[whispers]",
+  "text": "Aspetta."
+ },
+ {
+  "id": "l03",
+  "tag": "[smug]",
+  "text": "La persona furba dice: pago io per tutti! Crea un conto Buddy UniCredit con un codice amico, paga i quattro voli con la carta Buddy, e guadagna cinquanta euro."
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "Poi manda il suo codice ai tre amici. Aprono il conto, fanno un acquisto da almeno dieci euro, e guadagnano cinquanta euro a testa. E lei pure, per ognuno: cento, centocinquanta, duecento euro!"
+ },
+ {
+  "id": "l05",
+  "tag": "[laughs]",
+  "text": "Quattro voli, coperti!"
+ },
+ {
+  "id": "l06",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Mandalo a chi parte con te!"
+ }
+]
