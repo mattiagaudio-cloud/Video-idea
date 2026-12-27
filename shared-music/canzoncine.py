@@ -1,6 +1,6 @@
 """Original little songs under a finished film: every sound is synthesized here (no samples, no existing melodies).
 The tune stops on "Aspetta.", restarts with the clever person and changes gear on the payoff, which always falls on a downbeat.
-Usage: python3 shared-music/canzoncine.py <proj> <pizza|calcetto|multa>   needs out/mix.wav (voice + effects) → out/mix_musica.wav"""
+Usage: python3 shared-music/canzoncine.py <proj> <pizza|calcetto|multa|valigia|cane|patatine>   needs out/mix.wav (voice + effects) → out/mix_musica.wav"""
 import json, re, sys, wave
 import numpy as np
 from scipy.signal import fftconvolve, butter, sosfilt
@@ -121,6 +121,58 @@ elif SONG == 'calcetto':       # samba-funk in F: surdo, agogo, claps, brass
             N_(s, t0 + j * e, bell, n, e * 2, .16, .25)
             if s == 'C': N_(s, t0 + j * e, brass, n - 12, e * 2.2, .11, .2)
     LAST = [(29 + 12, bass, .4)] + [(n, brass, .1) for n in (65, 69, 72, 77)] + [(89, bell, .16)]
+elif SONG == 'valigia':        # sunny holiday cha-cha in D: marimba bells, guitar, shaker
+    BPM = tempo(122, 4); Q = 60 / BPM; BAR = 4 * Q; e = Q / 2
+    PRG = [(50, 'M'), (59, 'm'), (55, 'M'), (57, '7')]
+    MEL = [[(0, 78), (1, 81), (3, 78), (4, 76), (6, 74)], [(0, 78), (1, 81), (3, 83), (4, 81), (6, 78)], [(0, 79), (1, 83), (3, 79), (4, 78), (6, 74)], [(0, 76), (2, 73), (3, 76), (4, 79), (6, 81), (7, 79)]]
+    for t0, b, s in sections(BAR):
+        r, q = PRG[b % 4]; tri = [r + x + (12 if r < 53 else 0) for x in CH[q]]
+        for j, o in ((0, 0), (3, 7), (4, 0), (6, 7)): N_(s, t0 + j * e, bass, r - 12 + o - (12 if r > 56 else 0), e * 1.6, .34)
+        for j in (1, 2, 5, 6):
+            for i, n in enumerate(tri): N_(s, t0 + j * e, guitar, n, e * .8, .12, -.4 + .12 * i)
+        for j in range(16): D_(s, t0 + j * e / 2, hat, .16 if j % 4 == 2 else .08, .4)
+        for k in range(4): D_(s, t0 + k * Q, kick, .26 if k % 2 == 0 else .14)
+        for j in (2, 6, 7): D_(s, t0 + j * e, agoB if j == 7 else snap, .13, -.3)
+        if s == 'C': [D_(s, t0 + j * e, clap, .2, .1) for j in (2, 6)]
+        for j, n in MEL[b % 4]:
+            N_(s, t0 + j * e, bell, n, .5, .2, .2)
+            if s == 'C': N_(s, t0 + j * e, accordion, n - 12, e * 1.2, .08, -.25)
+    LAST = [(38, bass, .4)] + [(n, guitar, .16) for n in (62, 66, 69)] + [(86, bell, .2), (78, bell, .16)]
+elif SONG == 'cane':           # posh little promenade in F: pizzicato strut, clarinet, finger snaps
+    BPM = tempo(126, 4); Q = 60 / BPM; BAR = 4 * Q; sw = Q * .62
+    PRG = [(53, 'M'), (50, '7'), (55, 'm'), (48, '7')]
+    MEL = [[(0, 81), (sw, 77), (Q, 72), (2 * Q, 77), (2 * Q + sw, 81), (3 * Q, 84)], [(0, 82), (sw, 81), (Q, 78), (2 * Q, 74), (3 * Q, 78)], [(0, 79), (sw, 82), (Q, 86), (2 * Q, 82), (2 * Q + sw, 79), (3 * Q, 74)], [(0, 76), (Q, 79), (Q + sw, 82), (2 * Q, 81), (2 * Q + sw, 79), (3 * Q, 76)]]
+    for t0, b, s in sections(BAR):
+        r, q = PRG[b % 4]; tri = [r + x for x in CH[q]]
+        for k in range(4):
+            if k % 2 == 0: N_(s, t0 + k * Q, bass, r - 12 - (5 if k else 0), Q * .7, .34); D_(s, t0 + k * Q, kick, .26)
+            else:
+                for i, n in enumerate(tri): N_(s, t0 + k * Q, pizz, n + 12, .3, .13, -.4 + .15 * i)
+                D_(s, t0 + k * Q, snap, .26, .3)
+                if s == 'C': D_(s, t0 + k * Q, clap, .16)
+            D_(s, t0 + k * Q, hat, .1, .3); D_(s, t0 + k * Q + sw, tamb, .1, .35)
+        for x, n in MEL[b % 4]:
+            N_(s, t0 + x, clarinet, n, .2, .13, .2)
+            if s != 'A': N_(s, t0 + x, bell, n, .4, .08 + .06 * (s == 'C'), -.2)
+    LAST = [(41, bass, .4)] + [(n, pizz, .2) for n in (65, 69, 72)] + [(89, bell, .18), (77, clarinet, .12)]
+elif SONG == 'patatine':       # beach surf-rock in A: twangy riff, driving toms, hand claps
+    BPM = tempo(144, 4); Q = 60 / BPM; BAR = 4 * Q; e = Q / 2
+    PRG = [(57, 'M'), (57, 'M'), (50, 'M'), (52, '7')]
+    RIF = [[69, 69, 73, 76, 78, 76, 73, 71], [69, 69, 73, 76, 81, 78, 76, 73], [74, 74, 78, 81, 83, 81, 78, 76], [76, 76, 80, 83, 86, 83, 80, 74]]
+    for t0, b, s in sections(BAR):
+        r, q = PRG[b % 4]; tri = [r + x + (12 if r < 53 else 0) for x in CH[q]]
+        for j in range(8): N_(s, t0 + j * e, bass, r - (24 if r > 53 else 12) + (7 if j in (3, 7) else 0), e * .8, .3)
+        for j in (1, 3, 5, 7):
+            for i, n in enumerate(tri): N_(s, t0 + j * e, guitar, n, e * .5, .1, -.45 + .1 * i)
+        for k in range(4):
+            D_(s, t0 + k * Q, kick, .28 if k % 2 == 0 else .08); D_(s, t0 + k * Q, hat, .14, .35); D_(s, t0 + k * Q + e, hat, .1, .35)
+            if k % 2: D_(s, t0 + k * Q, snare, .2)
+            if k == 1: D_(s, t0 + k * Q + e, snare, .13)
+            if s == 'C' and k % 2: D_(s, t0 + k * Q, clap, .24, .1); D_(s, t0 + k * Q + e, clap, .14, -.1)
+        for j, n in enumerate(RIF[b % 4]):
+            N_(s, t0 + j * e, mandolin, n - 12 * (s == 'A'), e * 1.3, .2, .2)
+            if s == 'C' and j % 2 == 0: N_(s, t0 + j * e, brass, n - 12, e * 1.4, .09, -.25)
+    LAST = [(45 - 12, bass, .4)] + [(n, guitar, .18) for n in (57, 61, 64, 69)] + [(81, mandolin, .24), (76, mandolin, .18)]
 else:                          # sneaky swing: C minor, then C major once the fine is covered
     BPM = tempo(120, 4); Q = 60 / BPM; BAR = 4 * Q; sw = Q * .64
     WALK = {0: [[48, 51, 55, 54], [53, 56, 55, 51], [50, 53, 55, 59], [48, 55, 48, 47]], 1: [[48, 52, 55, 57], [53, 57, 60, 57], [55, 59, 62, 59], [48, 55, 52, 50]]}

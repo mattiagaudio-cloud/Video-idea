@@ -47,4 +47,4 @@ Guarda un fotogramma per scena (teste tagliate, oggetti sul muso, scritte sovrap
 
 ## Musica di sottofondo (originale, sintetizzata)
 
-`python3 shared-music/canzoncine.py P pizza|calcetto|multa` dopo `finish.sh`, poi `sh P/mux_local.sh P/P-nomusica.mp4 P/out/mix_musica.wav P/P-musica.mp4`. Si ferma su "Aspetta." e riparte a tempo su "guadagna", circa 16 dB sotto la voce. Consegna sempre anche la versione nomusica.
+`python3 shared-music/canzoncine.py P pizza|calcetto|multa|valigia|cane|patatine` dopo `finish.sh`, poi `sh P/mux_local.sh P/P-nomusica.mp4 P/out/mix_musica.wav P/P-musica.mp4`. Si ferma su "Aspetta." e riparte a tempo su "guadagna", circa 16 dB sotto la voce. Consegna sempre anche la versione nomusica.

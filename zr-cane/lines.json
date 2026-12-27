@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[excited]",
+  "text": "Il tuo cane dal parrucchiere spende cinquanta euro. Tu, dodici!"
+ },
+ {
+  "id": "l01",
+  "tag": "[sarcastic]",
+  "text": "La persona normale paga, e la frangia se la taglia da sola."
+ },
+ {
+  "id": "l02",
+  "tag": "[whispers]",
+  "text": "Aspetta."
+ },
+ {
+  "id": "l03",
+  "tag": "[smug]",
+  "text": "La persona furba prima crea un conto Buddy UniCredit con un codice amico, poi paga il parrucchiere con la carta Buddy, e guadagna cinquanta euro!"
+ },
+ {
+  "id": "l04",
+  "tag": "[laughs]",
+  "text": "Cane bellissimo. E il conto è in pari!"
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Mandalo a chi ha un cane: scade il venti gennaio!"
+ }
+]
