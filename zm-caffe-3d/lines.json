@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[mysterious]",
+  "text": "Questo è un iPhone diciotto Pro. E questi sono tutti i caffè che ti costa."
+ },
+ {
+  "id": "l01",
+  "tag": "[amazed]",
+  "text": "Milleduecentoquaranta! Uno sopra l'altro, superano la Torre di Pisa. E la persona normale dice: è solo un telefono."
+ },
+ {
+  "id": "l02",
+  "tag": "[whispers]",
+  "text": "Aspetta."
+ },
+ {
+  "id": "l03",
+  "tag": "[smug]",
+  "text": "La persona furba prima crea un conto Buddy UniCredit con un codice amico, poi fa un acquisto da almeno dieci euro con la carta Buddy, [excited] e guadagna cinquanta euro: sono quarantuno caffè!"
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "E ogni amico che usa il suo codice, altri cinquanta. Con ventinove amici, la torre è pagata!"
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]

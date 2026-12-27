@@ -1,0 +1,24 @@
+IL VECCHIO TELEFONO
+[sad] Sono il tuo vecchio telefono. Ti ho visto, sai, mentre guardavi l'iPhone diciotto Pro.
+[sarcastic] Ti ho svegliato ogni mattina. Sono caduto in bagno, per te! E tu vuoi spendere millequattrocentottantanove euro, per mandare gli stessi messaggi di prima.
+[whispers] Aspetta.
+[hopeful] Facciamo un'ultima cosa insieme. Crea un conto Buddy UniCredit con un codice amico, fai un acquisto da almeno dieci euro con la carta Buddy, [excited] e guadagni cinquanta euro!
+[excited] E ogni amico che usa il tuo codice, altri cinquanta. Con ventinove amici l'iPhone è coperto, e io vado in pensione!
+[friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+IL RING
+[dramatic announcer] Signore e signori! iPhone diciotto Pro, contro iPhone Duo! E al tappeto ci finisce il tuo conto.
+[excited] Primo round, millequattrocentottantanove euro. Secondo round, duemilatrecentosessantanove! La persona normale non sa quale scegliere, e intanto le prende da tutti e due.
+[whispers] Aspetta.
+[smug] Sul ring sale la persona furba. Ha creato un conto Buddy UniCredit con un codice amico, ha fatto un acquisto da almeno dieci euro con la carta Buddy, [excited] e ha guadagnato cinquanta euro!
+[excited] E ogni amico che usa il suo codice, altri cinquanta. Con quarantasette amici, stende anche il Duo!
+[friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+I CAFFÈ IN 3D
+[mysterious] Questo è un iPhone diciotto Pro. E questi sono tutti i caffè che ti costa.
+[amazed] Milleduecentoquaranta! Uno sopra l'altro, superano la Torre di Pisa. E la persona normale dice: è solo un telefono.
+[whispers] Aspetta.
+[smug] La persona furba prima crea un conto Buddy UniCredit con un codice amico, poi fa un acquisto da almeno dieci euro con la carta Buddy, [excited] e guadagna cinquanta euro: sono quarantuno caffè!
+[excited] E ogni amico che usa il suo codice, altri cinquanta. Con ventinove amici, la torre è pagata!
+[friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+

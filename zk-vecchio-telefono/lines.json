@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[sad]",
+  "text": "Sono il tuo vecchio telefono. Ti ho visto, sai, mentre guardavi l'iPhone diciotto Pro."
+ },
+ {
+  "id": "l01",
+  "tag": "[sarcastic]",
+  "text": "Ti ho svegliato ogni mattina. Sono caduto in bagno, per te! E tu vuoi spendere millequattrocentottantanove euro, per mandare gli stessi messaggi di prima."
+ },
+ {
+  "id": "l02",
+  "tag": "[whispers]",
+  "text": "Aspetta."
+ },
+ {
+  "id": "l03",
+  "tag": "[hopeful]",
+  "text": "Facciamo un'ultima cosa insieme. Crea un conto Buddy UniCredit con un codice amico, fai un acquisto da almeno dieci euro con la carta Buddy, [excited] e guadagni cinquanta euro!"
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "E ogni amico che usa il tuo codice, altri cinquanta. Con ventinove amici l'iPhone è coperto, e io vado in pensione!"
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[dramatic announcer]",
+  "text": "Signore e signori! iPhone diciotto Pro, contro iPhone Duo! E al tappeto ci finisce il tuo conto."
+ },
+ {
+  "id": "l01",
+  "tag": "[excited]",
+  "text": "Primo round, millequattrocentottantanove euro. Secondo round, duemilatrecentosessantanove! La persona normale non sa quale scegliere, e intanto le prende da tutti e due."
+ },
+ {
+  "id": "l02",
+  "tag": "[whispers]",
+  "text": "Aspetta."
+ },
+ {
+  "id": "l03",
+  "tag": "[smug]",
+  "text": "Sul ring sale la persona furba. Ha creato un conto Buddy UniCredit con un codice amico, ha fatto un acquisto da almeno dieci euro con la carta Buddy, [excited] e ha guadagnato cinquanta euro!"
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "E ogni amico che usa il suo codice, altri cinquanta. Con quarantasette amici, stende anche il Duo!"
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]
