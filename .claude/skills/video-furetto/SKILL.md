@@ -44,3 +44,7 @@ Guarda un fotogramma per scena (teste tagliate, oggetti sul muso, scritte sovrap
 - Meglio: scene chiare, personaggio in movimento, tema capito nel primo secondo (volo 39,8% di salti, 14 s medi). Peggio: buio, mistero, atmosfera lenta (58-60% di salti).
 - Quindi: oggetto e prezzo nel primo secondo, set luminosi, circa 20-24 s, codice fisso a schermo da metà video, finale "Salva il video" o "Mandalo nel gruppo" (INFO resta in piccolo), copertina leggibile.
 - `dati.js` contiene set luminosi, `badge`, `cta`, `cover`. Copertina: `node tools/render.mjs P --cover x --still 1.3 --stillOut DIR`. Esempi: zn-multa, zo-calcetto, zp-pizza-3d.
+
+## Musica di sottofondo (originale, sintetizzata)
+
+`python3 shared-music/canzoncine.py P pizza|calcetto|multa` dopo `finish.sh`, poi `sh P/mux_local.sh P/P-nomusica.mp4 P/out/mix_musica.wav P/P-musica.mp4`. Si ferma su "Aspetta." e riparte a tempo su "guadagna", circa 16 dB sotto la voce. Consegna sempre anche la versione nomusica.
