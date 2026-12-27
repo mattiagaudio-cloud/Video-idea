@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[excited]",
+  "text": "Il tuo gruppo del calcetto vale cinquecento euro. E tu lo tieni silenziato!"
+ },
+ {
+  "id": "l01",
+  "tag": "[sarcastic]",
+  "text": "La persona normale ci scrive solo: chi porta il pallone?"
+ },
+ {
+  "id": "l02",
+  "tag": "[whispers]",
+  "text": "Aspetta."
+ },
+ {
+  "id": "l03",
+  "tag": "[smug]",
+  "text": "La persona furba crea un conto Buddy UniCredit con un codice amico, fa un acquisto da almeno dieci euro con la carta Buddy, e guadagna cinquanta euro."
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "Poi manda il suo codice agli altri nove. Ognuno che fa lo stesso, altri cinquanta. Totale: cinquecento euro!"
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Mandalo nel gruppo, prima che lo faccia un altro!"
+ }
+]

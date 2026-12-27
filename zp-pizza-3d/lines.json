@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[excited]",
+  "text": "Questa pizza costa dieci euro. E te ne paga altre cinque!"
+ },
+ {
+  "id": "l01",
+  "tag": "[sarcastic]",
+  "text": "La persona normale la mangia, la paga, e finisce lì."
+ },
+ {
+  "id": "l02",
+  "tag": "[whispers]",
+  "text": "Aspetta."
+ },
+ {
+  "id": "l03",
+  "tag": "[smug]",
+  "text": "La persona furba prima crea un conto Buddy UniCredit con un codice amico, poi la paga con la carta Buddy, e guadagna cinquanta euro!"
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "Una, due, tre, quattro, cinque pizze! E ogni amico che usa il suo codice, altre cinque!"
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Salva il video: scade il venti gennaio!"
+ }
+]

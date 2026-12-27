@@ -38,3 +38,9 @@ Dalla radice del progetto:
 
 ## 4. Controlli prima di consegnare
 Guarda un fotogramma per scena (teste tagliate, oggetti sul muso, scritte sovrapposte), riascolta con una trascrizione, controlla l'ortografia a schermo e che il codice sia identico. Consegna la versione nomusica con descrizione e promemoria #adv e "Contenuto promozionale".
+
+## Cosa dicono i dati Instagram (27/12/2026, 10 reel, campione piccolo)
+
+- Meglio: scene chiare, personaggio in movimento, tema capito nel primo secondo (volo 39,8% di salti, 14 s medi). Peggio: buio, mistero, atmosfera lenta (58-60% di salti).
+- Quindi: oggetto e prezzo nel primo secondo, set luminosi, circa 20-24 s, codice fisso a schermo da metà video, finale "Salva il video" o "Mandalo nel gruppo" (INFO resta in piccolo), copertina leggibile.
+- `dati.js` contiene set luminosi, `badge`, `cta`, `cover`. Copertina: `node tools/render.mjs P --cover x --still 1.3 --stillOut DIR`. Esempi: zn-multa, zo-calcetto, zp-pizza-3d.
