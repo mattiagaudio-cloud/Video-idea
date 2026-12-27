@@ -1,0 +1,27 @@
+[
+ {
+  "id": "l00",
+  "tag": "[frustrated]",
+  "text": "Volo venti euro. Valigia, cinquanta!"
+ },
+ {
+  "id": "l01",
+  "tag": "[smug]",
+  "text": "Aspetta. La persona furba li recupera con un codice!"
+ },
+ {
+  "id": "l02",
+  "tag": "[excited]",
+  "text": "Uno: crea un conto Buddy UniCredit con un codice amico. Due: paga il volo con la carta Buddy, bastano dieci euro. Tre: guadagna cinquanta euro!"
+ },
+ {
+  "id": "l03",
+  "tag": "[laughs]",
+  "text": "Valigia pagata. La persona normale, invece, paga e basta."
+ },
+ {
+  "id": "l04",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Salva il video: scade il venti gennaio!"
+ }
+]

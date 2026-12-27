@@ -7,8 +7,8 @@ from scipy.signal import fftconvolve, butter, sosfilt
 from scipy.ndimage import uniform_filter1d, minimum_filter1d
 SR = 48000; R = np.random.default_rng(4); P, SONG = sys.argv[1], sys.argv[2]
 L = json.load(open(f'{P}/timeline.json'))['lines']; DUR = json.load(open(f'{P}/events.json'))['dur']
-STOP, BACK = L[2]['t0'] - .06, L[3]['t0'] - .02
-WIN = next(w['t0'] for w in L[3]['words'] if re.match('guadagna', w['w'], re.I))
+WD = [w for l in L for w in l['words']]; IA = next(i for i, w in enumerate(WD) if w['w'].startswith('Aspetta')); STOP, BACK = WD[IA]['t0'] - .06, WD[IA + 1]['t0'] - .02
+WIN = next(w['t0'] for w in WD if re.match('guadagna', w['w'], re.I))
 T = lambda d: np.arange(int(d * SR)) / SR
 hz = lambda m: 440 * 2 ** ((m - 69) / 12)
 def filt(x, a, b=None, kind=None): return sosfilt(butter(2, [a, b] if b else a, kind or 'bandpass', fs=SR, output='sos'), x)

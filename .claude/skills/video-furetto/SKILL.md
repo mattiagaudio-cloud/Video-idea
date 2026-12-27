@@ -48,3 +48,15 @@ Guarda un fotogramma per scena (teste tagliate, oggetti sul muso, scritte sovrap
 ## Musica di sottofondo (originale, sintetizzata)
 
 `python3 shared-music/canzoncine.py P pizza|calcetto|multa|valigia|cane|patatine` dopo `finish.sh`, poi `sh P/mux_local.sh P/P-nomusica.mp4 P/out/mix_musica.wav P/P-musica.mp4`. Si ferma su "Aspetta." e riparte a tempo su "guadagna", circa 16 dB sotto la voce. Consegna sempre anche la versione nomusica.
+
+## Regola dei 5 secondi (richiesta dell'utente, ha la precedenza sulla vecchia scaletta)
+
+Entro 5 secondi lo spettatore deve vedere il problema E capire come risolverlo.
+
+1. 0-2 s: il problema con la cifra persa in rosso ("Volo venti euro. Valigia, cinquanta!").
+2. 2-5 s: "Aspetta. La persona furba li recupera con un codice!" con cifra sbarrata, codice e +50 € (`soluzione` in `dati.js`), più la riga delle condizioni.
+3. Tre passi numerati: "Uno: crea un conto Buddy UniCredit con un codice amico. Due: paga ... con la carta Buddy, bastano dieci euro. Tre: guadagna cinquanta euro!" (`passo`, `vinto`).
+4. Problema chiuso, poi il confronto: "La persona normale, invece, paga e basta."
+5. "Il codice è qui. Salva il video: scade il venti gennaio!"
+
+Dopo la voce controlla in `timeline.json` che "codice" della riga 2 cada prima di 5 s. Niente promesse sui tempi di accredito. Copertina: problema in rosso, "SI RECUPERANO COSÌ" in verde. Esempi: zt-valigia-risolta, zu-multa-risolta, zv-cane-risolto.

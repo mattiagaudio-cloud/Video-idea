@@ -1,0 +1,21 @@
+LA VALIGIA
+[frustrated] Volo venti euro. Valigia, cinquanta!
+[smug] Aspetta. La persona furba li recupera con un codice!
+[excited] Uno: crea un conto Buddy UniCredit con un codice amico. Due: paga il volo con la carta Buddy, bastano dieci euro. Tre: guadagna cinquanta euro!
+[laughs] Valigia pagata. La persona normale, invece, paga e basta.
+[friendly] Il codice è qui. Salva il video: scade il venti gennaio!
+
+LA MULTA
+[frustrated] Quarantadue euro di multa, per due minuti!
+[smug] Aspetta. La persona furba li recupera con un codice!
+[excited] Uno: crea un conto Buddy UniCredit con un codice amico. Due: fai un acquisto da almeno dieci euro con la carta Buddy. Tre: guadagna cinquanta euro!
+[laughs] Multa coperta. La persona normale, invece, paga e basta.
+[friendly] Il codice è qui. Salva il video: scade il venti gennaio!
+
+IL CANE
+[frustrated] Il cane dal parrucchiere? Cinquanta euro!
+[smug] Aspetta. La persona furba li recupera con un codice!
+[excited] Uno: crea un conto Buddy UniCredit con un codice amico. Due: paga il parrucchiere con la carta Buddy, bastano dieci euro. Tre: guadagna cinquanta euro!
+[laughs] Conto in pari. La persona normale, invece, paga e basta.
+[friendly] Il codice è qui. Mandalo a chi ha un cane: scade il venti gennaio!
+
