@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[whispers]",
+  "text": "Silenzio. Ecco la persona normale, nel suo habitat naturale: il divano."
+ },
+ {
+  "id": "l01",
+  "tag": "[mysterious]",
+  "text": "A fine mese controlla il conto, vede dodici euro... e si finge morta. È il suo unico meccanismo di difesa."
+ },
+ {
+  "id": "l02",
+  "tag": "[whispers]",
+  "text": "Aspetta."
+ },
+ {
+  "id": "l03",
+  "tag": "[whispers]",
+  "text": "Dall'erba alta esce un esemplare rarissimo: la persona furba. [excited] Ha creato un conto Buddy UniCredit con un codice amico, ha fatto un acquisto da almeno dieci euro con la carta Buddy, e ha guadagnato cinquanta euro."
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "E non caccia da sola: ogni amico del branco che usa il suo codice, altri cinquanta."
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]

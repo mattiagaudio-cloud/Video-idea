@@ -1,0 +1,40 @@
+---
+name: video-furetto
+description: Crea video verticali TikTok/Reels animati con il furetto in completo verde (persona normale contro persona furba) nello stile approvato, dal copione alla voce al render. Usala ogni volta che in questo progetto si chiede un nuovo video, un'altra idea, un gancio, una serie, di rifare un vecchio video o di migliorare animazioni, anche se il furetto non viene nominato.
+---
+
+# Video del furetto
+
+Video 1080x1920 di 25-32 secondi, voce unica, senza musica. Lo stile approvato racconta prima un problema comune, poi la soluzione.
+
+## 1. Idea e copione
+Sei battute in `lines.json` (`id`, `tag` con l'emozione, `text`):
+1. **Gancio** (meno di 5 secondi): un mondo riconoscibile e una domanda aperta. Funzionano i generi presi in prestito (giallo, documentario, museo del futuro) e i punti di vista insoliti (parla una banconota), perché lo spettatore resta per capire dove si va a parare.
+2. **Problema**: cosa succede alla persona normale, con dettagli concreti e una battuta.
+3. **"Aspetta."**: da sola, seguita da 0,4 s di silenzio. È lo stacco verso la soluzione.
+4. **Soluzione**: coerente con il genere del gancio, con le condizioni vere.
+5. **Amici**: il codice condiviso.
+6. **Invito**: "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+
+Circa 75-85 parole. Regole di linguaggio e promo: `references/regole.md`, da leggere prima di scrivere.
+
+## 2. Regia
+Una scena diversa per ogni frase: la ripetizione della stessa inquadratura è ciò che rendeva noiosi i primi video. In `film.js` si chiama `pro({...})` di `pro.js`; ogni scena ha transizione, telecamera, `draw` (mondo) e `ui` (scritte ferme). Le scene comuni (`SHOT.aspetta/code/pay/win/friends/cta`) si riusano; gancio e problema si disegnano da zero.
+- `genere.js` contiene scenografie e personaggi dei generi (giallo, banconota parlante, documentario, museo): riusarli o aggiungerne di nuovi li.
+- Il primo fotogramma deve già incuriosire: niente schermo vuoto.
+- Cose importanti in x 70-880, y 170-1400; sottotitoli a y 1250, quindi niente visi o numeri lì. Il resto lo coprono i pulsanti e la descrizione di TikTok.
+- Verde = guadagno, rosso = problema, giallo = parola chiave.
+- Le parole di `words` agganciano gli effetti alla voce: ogni numero deve comparire quando viene detto.
+
+### Stili grafici
+Lo stesso copione si puo rifare con un altro aspetto importando `stili.js` e chiamando una sola funzione prima di `pro(...)`: `gioco(over)` (videogioco 16 bit), `fumetto(over)` (retino, vignette, onomatopee), `carta(over)` (carta ritagliata in stop-motion). Il filtro da solo non basta: anche gancio e problema vanno ridisegnati nel linguaggio dello stile (barra vita e inventario, pagina a vignette, cartellini appesi). Il carattere si cambia in `index.html`, puntando 'Anton' a un altro file. Esempi: `zf-benzina-videogioco`, `zg-palestra-fumetto`, `zh-treno-carta`.
+
+## 3. Produzione
+Dalla radice del progetto:
+1. `sh .claude/skills/video-furetto/scripts/nuovo.sh <progetto>` crea la cartella con motore e caratteri.
+2. Scrivi `lines.json`, genera la voce con `tools/eltts.py` (chiave gestita dal proxy: non chiederla in chat) e i tempi delle parole.
+3. Scrivi `film.js`, poi `node tools/render.mjs P --only events` e fotogrammi di prova con `--still t1,t2 --stillOut dir`.
+4. `node tools/render.mjs P --workers 2`, `sh tools/finish.sh P`: esce `P/P-nomusica.mp4`. Due render insieme al massimo.
+
+## 4. Controlli prima di consegnare
+Guarda un fotogramma per scena (teste tagliate, oggetti sul muso, scritte sovrapposte), riascolta con una trascrizione, controlla l'ortografia a schermo e che il codice sia identico. Consegna la versione nomusica con descrizione e promemoria #adv e "Contenuto promozionale".

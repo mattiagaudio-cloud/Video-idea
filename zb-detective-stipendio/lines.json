@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[mysterious]",
+  "text": "Ore ventitré e quaranta. Lo stipendio è stato trovato morto. Aveva solo dodici giorni."
+ },
+ {
+  "id": "l01",
+  "tag": "[suspicious]",
+  "text": "I sospettati sono tre: il caffè al bar, l'abbonamento dimenticato, e la cena a domicilio."
+ },
+ {
+  "id": "l02",
+  "tag": "[whispers]",
+  "text": "Aspetta."
+ },
+ {
+  "id": "l03",
+  "tag": "[dramatic]",
+  "text": "Il colpevole... sei tu. Spendi ogni giorno, e non ti torna mai niente. [smug] Caso risolto: crea un conto Buddy UniCredit con un codice amico, fai un acquisto da almeno dieci euro con la carta Buddy, [excited] e guadagni cinquanta euro."
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "E ogni amico che usa il tuo codice, altri cinquanta."
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]

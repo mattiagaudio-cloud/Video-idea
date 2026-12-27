@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[dramatic]",
+  "text": "Sono una banconota da dieci euro. E nel tuo portafoglio, di solito, sopravvivo tre ore."
+ },
+ {
+  "id": "l01",
+  "tag": "[sad]",
+  "text": "Mio fratello è finito in un parcheggio. Mia cugina, in un panino. Di loro non si è saputo più niente."
+ },
+ {
+  "id": "l02",
+  "tag": "[whispers]",
+  "text": "Aspetta."
+ },
+ {
+  "id": "l03",
+  "tag": "[smug]",
+  "text": "Con lui è andata diversamente. Ha creato un conto Buddy UniCredit con un codice amico, ha fatto un acquisto da almeno dieci euro con la carta Buddy, [excited] e ha guadagnato cinquanta euro. Sono arrivati i rinforzi!"
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "E ogni amico che usa il suo codice, altri cinquanta."
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]

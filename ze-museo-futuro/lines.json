@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[mysterious]",
+  "text": "Anno duemilacento. In questo museo c'è l'ultimo portafoglio vuoto della storia."
+ },
+ {
+  "id": "l01",
+  "tag": "[matter-of-fact]",
+  "text": "Apparteneva a una persona normale. Pagava ogni giorno con la carta, e non le tornava mai niente."
+ },
+ {
+  "id": "l02",
+  "tag": "[whispers]",
+  "text": "Aspetta."
+ },
+ {
+  "id": "l03",
+  "tag": "[smug]",
+  "text": "Nella sala accanto c'è il segreto della persona furba: un codice amico. Con quello ha creato un conto Buddy UniCredit, ha fatto un acquisto da almeno dieci euro con la carta Buddy, [excited] e ha guadagnato cinquanta euro."
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "E ogni amico che usava il suo codice, altri cinquanta. Per fortuna, siamo ancora in tempo."
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]

@@ -1,0 +1,31 @@
+IL DETECTIVE – CHI HA UCCISO LO STIPENDIO
+[mysterious] Ore ventitré e quaranta. Lo stipendio è stato trovato morto. Aveva solo dodici giorni.
+[suspicious] I sospettati sono tre: il caffè al bar, l'abbonamento dimenticato, e la cena a domicilio.
+[whispers] Aspetta.
+[dramatic] Il colpevole... sei tu. Spendi ogni giorno, e non ti torna mai niente. [smug] Caso risolto: crea un conto Buddy UniCredit con un codice amico, fai un acquisto da almeno dieci euro con la carta Buddy, [excited] e guadagni cinquanta euro.
+[excited] E ogni amico che usa il tuo codice, altri cinquanta.
+[friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+SONO UNA BANCONOTA DA 10 EURO
+[dramatic] Sono una banconota da dieci euro. E nel tuo portafoglio, di solito, sopravvivo tre ore.
+[sad] Mio fratello è finito in un parcheggio. Mia cugina, in un panino. Di loro non si è saputo più niente.
+[whispers] Aspetta.
+[smug] Con lui è andata diversamente. Ha creato un conto Buddy UniCredit con un codice amico, ha fatto un acquisto da almeno dieci euro con la carta Buddy, [excited] e ha guadagnato cinquanta euro. Sono arrivati i rinforzi!
+[excited] E ogni amico che usa il suo codice, altri cinquanta.
+[friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+DOCUMENTARIO – LA PERSONA NORMALE
+[whispers] Silenzio. Ecco la persona normale, nel suo habitat naturale: il divano.
+[mysterious] A fine mese controlla il conto, vede dodici euro... e si finge morta. È il suo unico meccanismo di difesa.
+[whispers] Aspetta.
+[whispers] Dall'erba alta esce un esemplare rarissimo: la persona furba. [excited] Ha creato un conto Buddy UniCredit con un codice amico, ha fatto un acquisto da almeno dieci euro con la carta Buddy, e ha guadagnato cinquanta euro.
+[excited] E non caccia da sola: ogni amico del branco che usa il suo codice, altri cinquanta.
+[friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+MUSEO DEL 2100
+[mysterious] Anno duemilacento. In questo museo c'è l'ultimo portafoglio vuoto della storia.
+[matter-of-fact] Apparteneva a una persona normale. Pagava ogni giorno con la carta, e non le tornava mai niente.
+[whispers] Aspetta.
+[smug] Nella sala accanto c'è il segreto della persona furba: un codice amico. Con quello ha creato un conto Buddy UniCredit, ha fatto un acquisto da almeno dieci euro con la carta Buddy, [excited] e ha guadagnato cinquanta euro.
+[excited] E ogni amico che usava il suo codice, altri cinquanta. Per fortuna, siamo ancora in tempo.
+[friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
