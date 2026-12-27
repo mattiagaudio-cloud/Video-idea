@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[mysterious]",
+  "text": "Entri in negozio solo per guardare. Ma lui, l'iPhone diciotto Pro, ti ha già visto."
+ },
+ {
+  "id": "l01",
+  "tag": "[playful]",
+  "text": "Ti fa l'occhiolino e ti sussurra: prendimi! E la persona normale esce con millequattrocentottantanove euro in meno, per guardare gli stessi video di prima."
+ },
+ {
+  "id": "l02",
+  "tag": "[whispers]",
+  "text": "Aspetta."
+ },
+ {
+  "id": "l03",
+  "tag": "[smug]",
+  "text": "La persona furba non ci casca. Prima crea un conto Buddy UniCredit con un codice amico, poi fa un acquisto da almeno dieci euro con la carta Buddy, [excited] e guadagna cinquanta euro!"
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "E ogni amico che usa il suo codice, altri cinquanta. Con ventinove amici arriva a millecinquecento euro: iPhone coperto!"
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]
