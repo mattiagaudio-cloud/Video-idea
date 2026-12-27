@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[annoyed]",
+  "text": "Devi prendere il treno: trentacinque euro di biglietto... e parte pure in ritardo."
+ },
+ {
+  "id": "l01",
+  "tag": "[matter-of-fact]",
+  "text": "La persona normale paga, sbuffa, e aspetta un'ora al freddo sul binario."
+ },
+ {
+  "id": "l02",
+  "tag": "[whispers]",
+  "text": "Aspetta."
+ },
+ {
+  "id": "l03",
+  "tag": "[smug]",
+  "text": "Se prima crei un conto Buddy UniCredit con un codice amico, e paghi il biglietto con la carta Buddy, [excited] guadagni cinquanta euro. Viaggio pagato, e quindici euro in tasca!"
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "E mentre aspetti, manda il codice agli amici: ogni amico che lo usa, altri cinquanta."
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]

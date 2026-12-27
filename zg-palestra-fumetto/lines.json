@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[annoyed]",
+  "text": "A gennaio ti iscrivi in palestra: quaranta euro al mese... e ci vai tre volte."
+ },
+ {
+  "id": "l01",
+  "tag": "[matter-of-fact]",
+  "text": "La persona normale paga, si fa il selfie allo specchio, e a febbraio è già sul divano."
+ },
+ {
+  "id": "l02",
+  "tag": "[whispers]",
+  "text": "Aspetta."
+ },
+ {
+  "id": "l03",
+  "tag": "[smug]",
+  "text": "Se prima crei un conto Buddy UniCredit con un codice amico, e paghi la palestra con la carta Buddy, [excited] guadagni cinquanta euro. Il primo mese è coperto... adesso però vacci!"
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "E passa il codice nello spogliatoio: ogni amico che lo usa, altri cinquanta."
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]
