@@ -1,0 +1,31 @@
+LUCA E SARA – BENZINA
+[mysterious] Luca e Sara mettono dieci euro di benzina, allo stesso distributore. Ma Sara, alla fine, ne ha quaranta in più.
+[matter-of-fact] Luca paga con la carta di sempre. Dieci euro andati... ciao.
+[whispers] Aspetta.
+[smug] Sara prima ha creato un conto Buddy UniCredit con un codice amico, poi ha pagato la benzina con la carta Buddy, [excited] e ha guadagnato cinquanta euro. Benzina pagata, e quaranta euro in tasca!
+[excited] E ogni amico che usa il suo codice, altri cinquanta.
+[friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+TRUCCO BENZINA
+[worried] Si accende la spia della benzina, e in tasca hai solo dieci euro.
+[matter-of-fact] La persona normale mette dieci euro, li guarda sparire in tre secondi... e riparte con la spia ancora accesa.
+[whispers] Aspetta.
+[smug] Quei dieci euro li spendi comunque. Se prima crei un conto Buddy UniCredit con un codice amico, e paghi la benzina con la carta Buddy, [excited] guadagni cinquanta euro.
+[excited] E se in macchina siete in cinque, passa il codice a tutti: ogni amico che lo usa, altri cinquanta.
+[friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+TRUCCO PALESTRA
+[annoyed] A gennaio ti iscrivi in palestra: quaranta euro al mese... e ci vai tre volte.
+[matter-of-fact] La persona normale paga, si fa il selfie allo specchio, e a febbraio è già sul divano.
+[whispers] Aspetta.
+[smug] Se prima crei un conto Buddy UniCredit con un codice amico, e paghi la palestra con la carta Buddy, [excited] guadagni cinquanta euro. Il primo mese è coperto... adesso però vacci!
+[excited] E passa il codice nello spogliatoio: ogni amico che lo usa, altri cinquanta.
+[friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+TRUCCO TRENO
+[annoyed] Devi prendere il treno: trentacinque euro di biglietto... e parte pure in ritardo.
+[matter-of-fact] La persona normale paga, sbuffa, e aspetta un'ora al freddo sul binario.
+[whispers] Aspetta.
+[smug] Se prima crei un conto Buddy UniCredit con un codice amico, e paghi il biglietto con la carta Buddy, [excited] guadagni cinquanta euro. Viaggio pagato, e quindici euro in tasca!
+[excited] E mentre aspetti, manda il codice agli amici: ogni amico che lo usa, altri cinquanta.
+[friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!

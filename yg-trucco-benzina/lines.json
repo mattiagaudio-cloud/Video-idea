@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[worried]",
+  "text": "Si accende la spia della benzina, e in tasca hai solo dieci euro."
+ },
+ {
+  "id": "l01",
+  "tag": "[matter-of-fact]",
+  "text": "La persona normale mette dieci euro, li guarda sparire in tre secondi... e riparte con la spia ancora accesa."
+ },
+ {
+  "id": "l02",
+  "tag": "[whispers]",
+  "text": "Aspetta."
+ },
+ {
+  "id": "l03",
+  "tag": "[smug]",
+  "text": "Quei dieci euro li spendi comunque. Se prima crei un conto Buddy UniCredit con un codice amico, e paghi la benzina con la carta Buddy, [excited] guadagni cinquanta euro."
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "E se in macchina siete in cinque, passa il codice a tutti: ogni amico che lo usa, altri cinquanta."
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]

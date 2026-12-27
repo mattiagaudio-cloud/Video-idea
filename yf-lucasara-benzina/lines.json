@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[mysterious]",
+  "text": "Luca e Sara mettono dieci euro di benzina, allo stesso distributore. Ma Sara, alla fine, ne ha quaranta in più."
+ },
+ {
+  "id": "l01",
+  "tag": "[matter-of-fact]",
+  "text": "Luca paga con la carta di sempre. Dieci euro andati... ciao."
+ },
+ {
+  "id": "l02",
+  "tag": "[whispers]",
+  "text": "Aspetta."
+ },
+ {
+  "id": "l03",
+  "tag": "[smug]",
+  "text": "Sara prima ha creato un conto Buddy UniCredit con un codice amico, poi ha pagato la benzina con la carta Buddy, [excited] e ha guadagnato cinquanta euro. Benzina pagata, e quaranta euro in tasca!"
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "E ogni amico che usa il suo codice, altri cinquanta."
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]
