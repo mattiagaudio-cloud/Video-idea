@@ -24,7 +24,7 @@ function sleeve(a, b, c, w, col, stripes) { limb(a, b, c, w, col); if (!stripes)
 function torsoPath(shY, hipY) { X.beginPath(); X.moveTo(-112, shY + 8); X.quadraticCurveTo(-120, shY + 2, -108, shY - 6); X.lineTo(108, shY - 6); X.quadraticCurveTo(120, shY + 2, 112, shY + 8);
   X.quadraticCurveTo(96, (shY + hipY) / 2, 82, hipY - 40); X.quadraticCurveTo(96, hipY + 40, 102, hipY + 120); X.lineTo(4, hipY + 128); X.lineTo(-4, hipY + 128); X.lineTo(-102, hipY + 120); X.quadraticCurveTo(-96, hipY + 40, -82, hipY - 40); X.quadraticCurveTo(-96, (shY + hipY) / 2, -112, shY + 8); X.closePath(); }
 export function figure(kind, x, y, s, P = {}) {
-  const fer = kind === 'ferret', wolf = kind === 'wolf' || fer; SUIT = fer ? '#1f7a4a' : NAVY; SUIT2 = fer ? '#17633b' : NAVY2; STR = fer ? 'rgba(200,245,215,.38)' : 'rgba(165,182,232,.42)'; TIE = fer ? ['#d9a91a', '#f2c230'] : ['#c8161f', '#e0232c']; const body = wolf ? SUIT : '#8d8f94', skin = wolf ? '#ffffff' : '#8d8f94', t = P.t || 0;
+  const fer = kind === 'ferret', wolf = kind === 'wolf' || fer; SUIT = fer ? '#1f7a4a' : NAVY; SUIT2 = fer ? '#17633b' : NAVY2; STR = fer ? 'rgba(200,245,215,.38)' : 'rgba(165,182,232,.42)'; TIE = fer ? ['#d9a91a', '#f2c230'] : ['#c8161f', '#e0232c']; const body = wolf ? SUIT : (P.col || '#8d8f94'), skin = wolf ? '#ffffff' : (P.col || '#8d8f94'), t = P.t || 0, GC = P.col || '#8d8f94', GL = P.col2 || '#86888d';
   X.save(); X.translate(x, y); X.scale(s, s); X.rotate((P.lean || 0) * D2R);
   const sit = P.sit || 0, LL = fer ? 245 : 300, hipY = lerp(-(2 * LL + 40), -250, sit), shY = hipY - 360;
   // tail: long, hangs behind the left leg down to the floor
@@ -36,8 +36,8 @@ export function figure(kind, x, y, s, P = {}) {
   [-1, 1].forEach(d => { const hip = [d * 44, hipY + 40];
     let knee, ank;
     if (sit) { knee = [d * 170, hipY - 20 + (1 - sit) * 300]; ank = [d * 100, hipY + 40 + 210 * sit]; }
-    else { const sw = wk === null ? 0 : Math.sin(wk + (d > 0 ? Math.PI : 0)) * 24; const a1 = dir(sw), kb = wk === null ? 0 : Math.max(0, Math.cos(wk + (d > 0 ? Math.PI : 0))) * 30; knee = [hip[0] + a1[0] * LL, hip[1] + a1[1] * LL]; const a2 = dir(sw - kb); ank = [knee[0] + a2[0] * LL, knee[1] + a2[1] * LL]; }
-    sleeve(hip, knee, ank, 68, wolf ? SUIT : '#86888d', wolf);
+    else { const sw = wk === null ? 0 : Math.sin(wk + (d > 0 ? Math.PI : 0)) * (P.stride || 24); const a1 = dir(sw), kb = wk === null ? 0 : Math.max(0, Math.cos(wk + (d > 0 ? Math.PI : 0))) * (P.knee || 30); knee = [hip[0] + a1[0] * LL, hip[1] + a1[1] * LL]; const a2 = dir(sw - kb); ank = [knee[0] + a2[0] * LL, knee[1] + a2[1] * LL]; }
+    sleeve(hip, knee, ank, 68, wolf ? SUIT : GL, wolf);
     X.beginPath(); X.moveTo(ank[0] - 40, ank[1] - 6); X.quadraticCurveTo(ank[0] + 20, ank[1] - 22, ank[0] + 96, ank[1] + 18); X.quadraticCurveTo(ank[0] + 40, ank[1] + 36, ank[0] - 40, ank[1] + 32); X.closePath(); fs(wolf ? '#101013' : '#7a7c81');
     if (wolf) { X.fillStyle = 'rgba(255,255,255,.25)'; X.beginPath(); X.ellipse(ank[0] + 30, ank[1] + 2, 22, 5, .2, 0, 7); X.fill(); } });
   // torso
@@ -60,10 +60,10 @@ export function figure(kind, x, y, s, P = {}) {
   else { X.beginPath(); X.roundRect(-104, shY - 6, 208, hipY - shY + 90, [60, 60, 30, 30]); fs(body); }
   // neck + head
   const hy = shY - 108;
-  if (!wolf) { X.beginPath(); X.roundRect(-28, shY - 40, 56, 50, 12); fs('#8d8f94'); }
+  if (!wolf) { X.beginPath(); X.roundRect(-28, shY - 40, 56, 50, 12); fs(GC); }
   else { X.beginPath(); X.roundRect(-30, shY - 60, 60, 70, 14); fs(fer ? FER : FUR, 5); }
   X.save(); X.translate(0, hy); X.rotate((P.tilt || 0) * D2R);
-  if (fer) { X.translate(0, 14); X.scale(.8, .8); ferretHead(P.face || {}, t); } else if (wolf) { X.scale(1.02, 1.02); wolfHead(P.face || {}, t); } else { X.beginPath(); X.ellipse(0, -18, 80, 100, 0, 0, 7); fs('#8d8f94'); }
+  if (fer) { X.translate(0, 14); X.scale(.8, .8); ferretHead(P.face || {}, t); } else if (wolf) { X.scale(1.02, 1.02); wolfHead(P.face || {}, t); } else { X.beginPath(); X.ellipse(0, -18, 80, 100, 0, 0, 7); fs(GC); }
   X.restore();
   // arms (shoulder pads, slim sleeves, white cuffs)
   [['L', -1], ['R', 1]].forEach(([k, d]) => { const [a, e, hand] = P['arm' + k] || [8, 6, 'open']; const sh = [d * 104, shY + 30], u = dir(a), el = [sh[0] + d * u[0] * 230, sh[1] + u[1] * 230], v = dir(a + e), wr = [el[0] + d * v[0] * 215, el[1] + v[1] * 215];
@@ -135,7 +135,8 @@ export function ferretHead(f, t) {
   // nose (pink, rounded) + mouth
   X.beginPath(); X.moveTo(196, -8); X.quadraticCurveTo(224, -12, 224, 6); X.quadraticCurveTo(216, 22, 204, 16); X.quadraticCurveTo(190, 8, 196, -8); fs('#ee8a9c', 4); X.fillStyle = 'rgba(255,255,255,.6)'; X.beginPath(); X.ellipse(208, -3, 6, 3, .2, 0, 7); X.fill();
   X.strokeStyle = INK; X.lineWidth = 4.5; X.lineCap = 'round';
-  if (f.shock) { X.beginPath(); X.ellipse(176, 46, 16, 20, 0, 0, 7); fs('#5a1a24', 4); }
+  if (f.talk > .08) { const k = f.talk; X.beginPath(); X.moveTo(206, 24); X.quadraticCurveTo(170, 30, 132, 34); X.quadraticCurveTo(140, 44 + 40 * k, 172, 42 + 36 * k); X.quadraticCurveTo(204, 38 + 26 * k, 206, 24); X.closePath(); fs('#5a1a24', 4.5); X.save(); X.clip(); X.fillStyle = '#ee8a9c'; X.beginPath(); X.ellipse(166, 48 + 34 * k, 24, 12, -.2, 0, 7); X.fill(); X.fillStyle = '#fff'; X.beginPath(); X.roundRect(182, 24, 10, 12, 2); X.fill(); X.restore(); }
+  else if (f.shock) { X.beginPath(); X.ellipse(176, 46, 16, 20, 0, 0, 7); fs('#5a1a24', 4); }
   else if (f.grin) { X.beginPath(); X.moveTo(200, 20); X.quadraticCurveTo(200, 34, 186, 36); X.quadraticCurveTo(160, 58, 128, 38); X.quadraticCurveTo(160, 44, 186, 36); X.stroke(); X.beginPath(); X.moveTo(186, 36); X.quadraticCurveTo(160, 64, 130, 40); X.quadraticCurveTo(160, 50, 186, 36); fs('#7a2232', 3); X.fillStyle = '#fff'; X.beginPath(); X.roundRect(178, 34, 9, 11, 2); X.fill(); X.lineWidth = 2; X.stroke(); }
   else { X.beginPath(); X.moveTo(200, 20); X.quadraticCurveTo(200, 34, 184, 36); X.quadraticCurveTo(164, 38, 150, 30); X.stroke(); }
   // whiskers
@@ -159,7 +160,7 @@ export function buddyHeader(w, title) { X.fillStyle = '#f4f4f6'; X.fillRect(0, 0
 export function codeScreen(w, h, t, tc, code) { buddyHeader(w, 'Buddy'); X.fillStyle = '#1d1d24'; X.font = "38px 'Lilita One'"; X.fillText('APRI IL CONTO', 30, 210); X.font = "24px 'Lilita One'"; X.fillStyle = '#6a6a78'; X.fillText('Codice amico', 30, 285);
   X.lineWidth = 4; X.strokeStyle = t > tc ? '#ee1d25' : '#b8b8c4'; X.strokeRect(30, 305, w - 60, 74); const n = clamp(Math.floor((t - tc) / .055), 0, code.length); X.fillStyle = '#1d1d24'; X.font = "700 30px 'JB Mono'"; X.fillText(code.slice(0, n) + (t > tc && n < code.length && Math.floor(t * 4) % 2 ? '|' : ''), 44, 343);
   const ok = n >= code.length; X.fillStyle = ok ? '#16a34a' : '#c9c9d2'; X.beginPath(); X.roundRect(30, 420, w - 60, 80, 40); X.fill(); X.fillStyle = '#fff'; X.textAlign = 'center'; X.font = "34px 'Lilita One'"; X.fillText(ok ? 'CONTINUA ✓' : 'CONTINUA', w / 2, 462);
-  X.textAlign = 'left'; X.fillStyle = '#6a6a78'; X.font = "22px 'Lilita One'"; X.fillText('Acquisto ≥ 10 € entro 30 giorni', 30, 560); }
+  X.textAlign = 'left'; X.fillStyle = '#6a6a78'; X.font = "17px 'Lilita One'"; X.fillText('Acquisto ≥ 10 € entro 30 giorni', 30, 560); }
 export function pos(x, y, s, mode, total = '10,00 €', label = 'TOTALE', rot = 0) { X.save(); X.translate(x, y); X.rotate(rot); X.scale(s, s);
   rr(-130, -230, 260, 460, 34, '#25282f', 7); X.fillStyle = mode === 'no' ? '#c4121c' : mode === 'ok' ? '#16a34a' : '#0f1720'; X.beginPath(); X.roundRect(-108, -205, 216, 250, 18); X.fill();
   X.fillStyle = '#fff'; X.textAlign = 'center'; X.textBaseline = 'middle'; X.lineCap = 'round'; X.lineJoin = 'round';
