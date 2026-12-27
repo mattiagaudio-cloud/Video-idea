@@ -65,6 +65,6 @@ Dopo la voce controlla in `timeline.json` che "codice" della riga 2 cada prima d
 Dati: multa e patatine (piccola lamentela + furetto) sotto le 300 views: BOCCIATI dall'utente, insieme agli schemi "problema con cifra rossa, poi tre passi". Funzionano meglio viaggi e amici. L'utente vuole idee nuove e vuole che la persona normale abbia una vera parte prima della furba.
 - Gancio assurdo o contrario al buon senso ("pagare sempre tu il volo agli amici", "mai a tombola con nonna", "la tua carta ti insulta"), poi crescendo comico: un'immagine nuova ogni 1-1,5 s, facce enormi, si parla a "tu".
 - La persona normale recita (perde, si vergogna, prende un cavolo in testa); "Aspetta" verso il 40%; la furba risolve con lo stesso gioco della scena, non con una spiegazione staccata.
-- Insulti leggeri ammessi (pirla, babbeo, genio); niente volgarita' pesanti, bestemmie o insulti a gruppi.
+- Se l'utente chiede insulti li vuole veri (coglione, stronzo, testa di cazzo), non da cartone ("babbeo" bocciato): la voce li dice interi, a schermo e in descrizione con l'asterisco. Mai bestemmie o insulti a gruppi.
 - Finale: mandalo a qualcuno ("a chi bara a tombola", "al piu' pirla dei tuoi amici").
 - Codice: `toon.js` (personaggi con faccia, carta viva, stanze, `shot()`), esempi `zx-tombola-nonna/film.js`, `zy-carta-insulti/film.js`; piano sequenza unico in `zw-volo-amici/film.js`. Texture fisse con `still()` (si ridisegnano quando i font sono pronti). Mai copiare i personaggi di altri creator.

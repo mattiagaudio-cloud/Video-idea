@@ -29,3 +29,14 @@ COPIONI PER ELEVENLABS (Eleven v3): un blocco per video, senza titolo dentro il 
 [smug] La carta della persona furba, invece, le fa i complimenti: amore mio! Hai aperto un conto Buddy UniCredit con un codice amico, hai fatto un acquisto da almeno dieci euro, e hai guadagnato cinquanta euro!
 [sarcastic] E la tua carta? Fa la valigia, e se ne va.
 [laughs] Il codice è qui. Mandalo al più pirla dei tuoi amici!
+
+=== zy-carta-insulti-forte ===
+[excited] Se la tua carta potesse parlare, ti insulterebbe così!
+[angry, shouting] Coglione! Settanta euro per una felpa nera. Ne hai già sei! Sei, cazzo!
+[shouting] Fenomeno del cazzo! Un anno di palestra. Ci sei andato due volte, e una era per la foto. Stronzo!
+[furious] E dopo tutti questi acquisti, che ti è tornato indietro? Un cavolo di niente, testa di cazzo!
+[sarcastic] Il cassiere si nasconde. Il POS si spegne da solo, per la vergogna.
+[whispers] Aspetta.
+[smug] La carta della persona furba, invece, le fa i complimenti: amore mio! Hai aperto un conto Buddy UniCredit con un codice amico, hai fatto un acquisto da almeno dieci euro, e hai guadagnato cinquanta euro!
+[sarcastic] E la tua carta? Fa la valigia, e se ne va.
+[laughs] Il codice è qui. Mandalo al più coglione dei tuoi amici!

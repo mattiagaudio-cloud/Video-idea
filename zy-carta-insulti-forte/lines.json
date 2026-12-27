@@ -1,0 +1,47 @@
+[
+ {
+  "id": "l00",
+  "tag": "[excited]",
+  "text": "Se la tua carta potesse parlare, ti insulterebbe così!"
+ },
+ {
+  "id": "l01",
+  "tag": "[angry, shouting]",
+  "text": "Coglione! Settanta euro per una felpa nera. Ne hai già sei! Sei, cazzo!"
+ },
+ {
+  "id": "l02",
+  "tag": "[shouting]",
+  "text": "Fenomeno del cazzo! Un anno di palestra. Ci sei andato due volte, e una era per la foto. Stronzo!"
+ },
+ {
+  "id": "l03",
+  "tag": "[furious]",
+  "text": "E dopo tutti questi acquisti, che ti è tornato indietro? Un cavolo di niente, testa di cazzo!"
+ },
+ {
+  "id": "l04",
+  "tag": "[sarcastic]",
+  "text": "Il cassiere si nasconde. Il POS si spegne da solo, per la vergogna."
+ },
+ {
+  "id": "l05",
+  "tag": "[whispers]",
+  "text": "Aspetta."
+ },
+ {
+  "id": "l06",
+  "tag": "[smug]",
+  "text": "La carta della persona furba, invece, le fa i complimenti: amore mio! Hai aperto un conto Buddy UniCredit con un codice amico, hai fatto un acquisto da almeno dieci euro, e hai guadagnato cinquanta euro!"
+ },
+ {
+  "id": "l07",
+  "tag": "[sarcastic]",
+  "text": "E la tua carta? Fa la valigia, e se ne va."
+ },
+ {
+  "id": "l08",
+  "tag": "[laughs]",
+  "text": "Il codice è qui. Mandalo al più coglione dei tuoi amici!"
+ }
+]
