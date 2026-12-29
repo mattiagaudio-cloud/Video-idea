@@ -1,0 +1,15 @@
+IL VOLO DA 9 EURO
+[excited] Volo a nove euro! Lo prendi subito. [deadpan] Errore.
+[sarcastic] Valigia? Quaranta euro. Posto al finestrino? Quindici. Vuoi salire per primo? Altri venti. E al gate, lo zaino non entra: sessanta euro! Così la persona normale paga centoquarantaquattro euro, per un volo da nove.
+[whispers] Aspetta.
+[smug] La persona furba prima crea un conto Buddy UniCredit con un codice amico, poi fa un acquisto da almeno dieci euro con la carta Buddy, [excited] e guadagna cinquanta euro!
+[excited] E ogni amico che usa il suo codice, altri cinquanta. Con due amici arriva a centocinquanta euro: volo coperto, zaino compreso!
+[friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
+
+IL VIAGGIO DI GRUPPO
+[excited] Quest'estate si parte tutti insieme! [deadpan] Lo dite ogni anno.
+[sarcastic] Lunedì il volo costa quarantanove euro. Uno scrive: poi vediamo. Martedì, novantanove. Vi faccio sapere! Venerdì, centonovantanove. E la persona normale fa le vacanze in salotto.
+[whispers] Aspetta.
+[smug] La persona furba non aspetta il gruppo. Crea un conto Buddy UniCredit con un codice amico, fa un acquisto da almeno dieci euro con la carta Buddy, [excited] e guadagna cinquanta euro!
+[excited] Poi manda il suo codice al gruppo: ogni amico che lo usa, altri cinquanta. Con tre amici arriva a duecento euro: volo coperto!
+[friendly] Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!
