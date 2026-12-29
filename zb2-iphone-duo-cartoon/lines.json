@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[dramatic]",
+  "text": "L'iPhone Duo si apre in due. E anche il tuo conto."
+ },
+ {
+  "id": "l01",
+  "tag": "[playful]",
+  "text": "Entri in negozio, lo apri, lo chiudi, lo riapri, e sei già in trappola. Duemilatrecentosessantanove euro! La persona normale lo mostra a tutti per due giorni, e poi lo tiene sempre chiuso."
+ },
+ {
+  "id": "l02",
+  "tag": "[whispers]",
+  "text": "Aspetta."
+ },
+ {
+  "id": "l03",
+  "tag": "[smug]",
+  "text": "La persona furba apre un'altra cosa: un conto Buddy UniCredit, con un codice amico. Fa un acquisto da almeno dieci euro con la carta Buddy, [excited] e guadagna cinquanta euro!"
+ },
+ {
+  "id": "l04",
+  "tag": "[excited]",
+  "text": "E ogni amico che usa il suo codice, altri cinquanta. Con quarantasette amici arriva a duemilaquattrocento euro: iPhone Duo coperto!"
+ },
+ {
+  "id": "l05",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]
