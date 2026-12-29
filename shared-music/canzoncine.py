@@ -7,7 +7,9 @@ from scipy.signal import fftconvolve, butter, sosfilt
 from scipy.ndimage import uniform_filter1d, minimum_filter1d
 SR = 48000; R = np.random.default_rng(4); P, SONG = sys.argv[1], sys.argv[2]
 L = json.load(open(f'{P}/timeline.json'))['lines']; DUR = json.load(open(f'{P}/events.json'))['dur']
-WD = [w for l in L for w in l['words']]; IA = next(i for i, w in enumerate(WD) if w['w'].startswith('Aspetta')); STOP, BACK = WD[IA]['t0'] - .06, WD[IA + 1]['t0'] - .02
+WD = [w for l in L for w in l['words']]; IA = next((i for i, w in enumerate(WD) if w['w'].startswith('Aspetta')), None)
+if IA is None: IF = next(i for i, w in enumerate(WD) if w['w'].startswith('furba')); STOP, BACK = WD[IF - 2]['t0'] - .06, WD[IF]['t0'] - .02  # no "Aspetta": the band stops on "La persona" and comes back on "furba"
+else: STOP, BACK = WD[IA]['t0'] - .06, WD[IA + 1]['t0'] - .02
 WIN = next(w['t0'] for w in WD if re.match('guadagna', w['w'], re.I))
 T = lambda d: np.arange(int(d * SR)) / SR
 hz = lambda m: 440 * 2 ** ((m - 69) / 12)
