@@ -77,3 +77,5 @@ Dati: multa e patatine (piccola lamentela + furetto) sotto le 300 views: BOCCIAT
 
 ## Stile "noir 3D" (30/12)
 Base: `zk1-dodici-euro/` (`noir.js` = kit, `film.js` = regia). Bianco e nero con pedine bianche senza volto, un solo colore alla volta: rosso il saldo, verde il guadagno, cibo a colori naturali. Seconda persona, insulto nel primo secondo, schermo rotto, una sola scena-esempio, un solo modo. Sottotitoli InterB maiuscoli con la parola chiave più grande. Il carattere 3D non ha il simbolo euro: `noir.js` lo costruisce dalla C.
+
+Noir 3D, scene pronte da riusare: `zl1-auguri-noir/notte3.js` (cappellino/occhiali, letto, piazza a mezzanotte, fuochi, fiamma, razzo, porcellino, insulto, tutta la metà "persona furba"). Una voce già approvata si riusa copiando `timeline.json`, `lines.json` e `audio/voce.wav`.
