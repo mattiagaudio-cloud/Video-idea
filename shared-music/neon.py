@@ -20,6 +20,7 @@ buf = {k: np.zeros((N + SR, 2)) for k in ('bass', 'pad', 'arp', 'drum', 'lead')}
 def put(k, t, x, g=1, pan=0):
     i = int(t * SR)
     if i < 0: x = x[-i:]; i = 0
+    if i >= len(buf[k]) or not len(x): return
     x = x[:len(buf[k]) - i]; buf[k][i:i + len(x)] += np.outer(x, [g * (1 - max(0, pan)), g * (1 + min(0, pan))])
 kick = edge(np.sin(2 * np.pi * (46 * T(.3) + 5 * (1 - np.exp(-T(.3) / .03)))) * np.exp(-T(.3) / .1)); nz = lambda d: R.standard_normal(int(d * SR))
 clap = edge(hp(lp(nz(.22), 5200), 900) * np.exp(-T(.22) / .055)); hat = edge(hp(nz(.05), 7500) * np.exp(-T(.05) / .012))
