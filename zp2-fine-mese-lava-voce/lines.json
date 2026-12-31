@@ -1,0 +1,27 @@
+[
+ {
+  "id": "l00",
+  "tag": "[dramatic]",
+  "text": "Arrivare a fine mese è un percorso a ostacoli. E tu cadi sempre nello stesso punto!"
+ },
+ {
+  "id": "l01",
+  "tag": "[excited]",
+  "text": "Spesa: saltata! Benzina: saltata! Poi arriva il sabato sera... e sei nella lava. Zero euro!"
+ },
+ {
+  "id": "l02",
+  "tag": "[mischievous]",
+  "text": "Ma c'è chi conosce la porta segreta. Mette un codice, fa un acquisto da dieci euro... e guadagna cinquanta euro!"
+ },
+ {
+  "id": "l03",
+  "tag": "[excited]",
+  "text": "E per ogni amico che passa dalla stessa porta, altri cinquanta!"
+ },
+ {
+  "id": "l04",
+  "tag": "[mischievous]",
+  "text": "Vuoi sapere dov'è la porta? Scrivi PORTA nei commenti!"
+ }
+]
