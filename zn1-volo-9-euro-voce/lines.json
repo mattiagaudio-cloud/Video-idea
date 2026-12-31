@@ -1,0 +1,27 @@
+[
+ {
+  "id": "l00",
+  "tag": "[excited]",
+  "text": "Volo a nove euro! Lo prendi subito. Errore!"
+ },
+ {
+  "id": "l01",
+  "tag": "[sarcastic]",
+  "text": "Valigia? Quaranta euro. Posto al finestrino? Quindici. Vuoi salire per primo? Altri venti. E al gate, lo zaino non entra: sessanta euro! Così la persona normale paga centoquarantaquattro euro, per un volo da nove."
+ },
+ {
+  "id": "l02",
+  "tag": "[smug]",
+  "text": "La persona furba invece, prima crea un conto Buddy UniCredit con un codice amico, poi fa un acquisto da almeno dieci euro con la carta Buddy, e guadagna cinquanta euro!"
+ },
+ {
+  "id": "l03",
+  "tag": "[excited]",
+  "text": "E ogni amico che usa il suo codice, altri cinquanta. Con due amici arriva a centocinquanta euro: volo coperto, zaino compreso!"
+ },
+ {
+  "id": "l04",
+  "tag": "[friendly]",
+  "text": "Il codice è qui. Se non lo trovi, scrivi INFO nei commenti!"
+ }
+]

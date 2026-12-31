@@ -1,0 +1,32 @@
+[
+ {
+  "id": "l00",
+  "tag": "[urgent]",
+  "text": "Questo volo costa trenta euro. Se aspetti i tuoi amici, novanta!"
+ },
+ {
+  "id": "l01",
+  "tag": "[amused]",
+  "text": "La persona normale scrive nel gruppo: ragazzi, chi viene? Devo vedere. Quarantacinque euro. Fammi sapere. Sessanta! Poi vi dico. Novanta! E ad agosto... siete ancora tutti a casa."
+ },
+ {
+  "id": "l02",
+  "tag": "[mischievous]",
+  "text": "La persona furba non aspetta nessuno. Crea un conto Buddy UniCredit con un codice amico, e paga il volo con la carta Buddy."
+ },
+ {
+  "id": "l03",
+  "tag": "[excited]",
+  "text": "E guadagna cinquanta euro! Volo pagato, e venti euro in tasca!"
+ },
+ {
+  "id": "l04",
+  "tag": "[confident]",
+  "text": "Poi manda il suo codice nel gruppo: ogni amico che lo usa, altri cinquanta!"
+ },
+ {
+  "id": "l05",
+  "tag": "[laughs]",
+  "text": "Il codice è qui. Mandalo a quello che risponde sempre: poi vi dico!"
+ }
+]
