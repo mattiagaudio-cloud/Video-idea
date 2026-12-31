@@ -1,0 +1,27 @@
+[
+ {
+  "id": "l00",
+  "tag": "[suspicious]",
+  "text": "Il mio vicino non esce mai. Eppure ha sempre qualcosa di nuovo!"
+ },
+ {
+  "id": "l01",
+  "tag": "[suspicious]",
+  "text": "Lunedì, la pizza. Mercoledì, le scarpe. Venerdì, una tele gigante. Ma che lavoro fa?!"
+ },
+ {
+  "id": "l02",
+  "tag": "[whispers]",
+  "text": "Allora l'ho spiato. Ha un telefono, un codice... e una lista di amici. Ogni amico che lo usa: cinquanta euro!"
+ },
+ {
+  "id": "l03",
+  "tag": "[excited]",
+  "text": "Non è magia: è una banca che premia chi porta gli amici. E chi si iscrive ne guadagna cinquanta pure lui, con un acquisto da dieci euro!"
+ },
+ {
+  "id": "l04",
+  "tag": "[laughs]",
+  "text": "Adesso il vicino strano sono io. Scrivi VICINO nei commenti!"
+ }
+]
