@@ -1,0 +1,17 @@
+LADRI IN CASA - Eleven v3, una voce per personaggio
+
+CAPO (roca e profonda)
+[shouting] Fermo! Dove tieni i soldi?!
+[shocked] Ma come fai a vivere così?!
+[suspicious] E tu che ci guadagni?
+[confused] Aspetta... siamo entrati per rubare, e ci guadagni tu?!
+
+IO (giovane e calma)
+[calm] Magari lo sapessi... li sto cercando pure io.
+[confident] Posate il sacco. Aprite un conto Buddy, di UniCredit, con il mio codice. Un acquisto da dieci euro, e ne guadagnate cinquanta. A testa!
+[smug] Cinquanta euro per ognuno. Siete in due. Quindi... cento!
+[cheerful] Il codice è qui. Mandalo all'amico che ti svuota sempre il frigo!
+
+LADRO IMBRANATO (giovane e impaurita)
+[worried] Capo... nel portafoglio ha due euro. E un buono scaduto.
+[amazed] Capo... io stanotte ho rubato un tostapane!
