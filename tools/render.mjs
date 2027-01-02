@@ -17,9 +17,10 @@ const srv = http.createServer((q, r) => {
   r.writeHead(200, { 'content-type': TYPES[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r);
 });
 await new Promise(ok => srv.listen(0, '127.0.0.1', ok)); const URL_ = `http://127.0.0.1:${srv.address().port}/index.html`;
-const browser = await pw.chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
-async function open() {
-  const p = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
+const launch = () => pw.chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+const browser = await launch();
+async function open(br = browser) {
+  const p = await br.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
   p.on('requestfailed', r => console.error('reqfail', r.url())); p.on('response', r => { if (r.status() >= 400) console.error('http', r.status(), r.url()); }); p.on('pageerror', e => console.error('pageerror:', e.message)); p.on('console', m => { if (m.type() !== 'log') console.error('console:', m.type(), m.text()); });
   if (args.includes('--cover')) await p.addInitScript(() => { window.COVER = 1; });
   await p.goto(URL_); await p.waitForFunction(() => window.READY === true, null, { timeout: 300000 }); return p;
@@ -34,6 +35,13 @@ if (opt('still')) {
   const out = opt('stillOut') || path.join(dir, 'out'); fs.mkdirSync(out, { recursive: true });
   for (const t of opt('still').split(',').map(Number)) { await p0.evaluate(t => window.render(t), t); await p0.screenshot({ path: path.join(out, `still_${t}.jpg`), quality: 85 }); }
   console.log('stills in', out);
+} else if (opt('seg')) {
+  const [k, n] = opt('seg').split('/').map(Number), N = Math.ceil(DUR * FPS), a = Math.round(k * N / n), b = Math.round((k + 1) * N / n), outDir = path.join(dir, 'out'); fs.mkdirSync(outDir, { recursive: true });
+  const tmp = path.join(outDir, `tmp_${k}.mp4`), t0 = Date.now();
+  const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', '-r', String(FPS), tmp], { stdio: ['pipe', 'inherit', 'inherit'] });
+  for (let i = a; i < b; i++) { await p0.evaluate(t => window.render(t), i / FPS); const buf = await p0.screenshot({ type: 'jpeg', quality: 93 }); if (!ff.stdin.write(buf)) await new Promise(ok => ff.stdin.once('drain', ok)); }
+  ff.stdin.end(); const code = await new Promise(ok => ff.on('close', ok)); if (code) process.exit(1);
+  fs.renameSync(tmp, path.join(outDir, `seg_${String(k).padStart(2, '0')}.mp4`)); console.log(`seg ${k}/${n} ${b - a} frames ${((Date.now() - t0) / 1000).toFixed(0)} s`);
 } else if (ONLY !== 'events') {
   const N = Math.ceil(DUR * FPS), outDir = path.join(dir, 'out'); fs.mkdirSync(outDir, { recursive: true });
   const per = Math.ceil(N / WORKERS); let done = 0; const t0 = Date.now();
