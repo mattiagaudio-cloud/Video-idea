@@ -1,0 +1,52 @@
+[
+ {
+  "id": "l00",
+  "tag": "B",
+  "text": "Fermo! Dove tieni i soldi?!"
+ },
+ {
+  "id": "l01",
+  "tag": "H",
+  "text": "Magari lo sapessi... li sto cercando pure io."
+ },
+ {
+  "id": "l02",
+  "tag": "D",
+  "text": "Capo... nel portafoglio ha due euro. E un buono scaduto."
+ },
+ {
+  "id": "l03",
+  "tag": "B",
+  "text": "Ma come fai a vivere così?!"
+ },
+ {
+  "id": "l04",
+  "tag": "H",
+  "text": "Posate il sacco. Aprite un conto Buddy, di UniCredit, con il mio codice. Un acquisto da dieci euro, e ne guadagnate cinquanta. A testa!"
+ },
+ {
+  "id": "l05",
+  "tag": "D",
+  "text": "Capo... io stanotte ho rubato un tostapane!"
+ },
+ {
+  "id": "l06",
+  "tag": "B",
+  "text": "E tu che ci guadagni?"
+ },
+ {
+  "id": "l07",
+  "tag": "H",
+  "text": "Cinquanta euro per ognuno. Siete in due. Quindi... cento!"
+ },
+ {
+  "id": "l08",
+  "tag": "B",
+  "text": "Aspetta... siamo entrati per rubare, e ci guadagni tu?!"
+ },
+ {
+  "id": "l09",
+  "tag": "H",
+  "text": "Il codice è qui. Mandalo all'amico che ti svuota sempre il frigo!"
+ }
+]

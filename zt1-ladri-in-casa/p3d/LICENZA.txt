@@ -1,0 +1,2 @@
+Personaggi e animazioni: Microsoft Rocketbox Avatar Library, licenza MIT, Copyright (c) 2020 Microsoft.
+https://github.com/microsoft/Microsoft-Rocketbox
