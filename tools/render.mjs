@@ -22,7 +22,7 @@ async function open() {
   const p = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
   p.on('requestfailed', r => console.error('reqfail', r.url())); p.on('response', r => { if (r.status() >= 400) console.error('http', r.status(), r.url()); }); p.on('pageerror', e => console.error('pageerror:', e.message)); p.on('console', m => { if (m.type() !== 'log') console.error('console:', m.type(), m.text()); });
   if (args.includes('--cover')) await p.addInitScript(() => { window.COVER = 1; });
-  await p.goto(URL_); await p.waitForFunction(() => window.READY === true, null, { timeout: 40000 }); return p;
+  await p.goto(URL_); await p.waitForFunction(() => window.READY === true, null, { timeout: 300000 }); return p;
 }
 const p0 = await open(); const DUR = await p0.evaluate(() => window.DUR);
 if (ONLY !== 'video') {
