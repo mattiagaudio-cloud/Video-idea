@@ -7,8 +7,8 @@ let pw; try { pw = require('playwright'); } catch { pw = require('/opt/node-tool
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2); const dir = path.resolve(args[0]);
 const opt = k => { const i = args.indexOf('--' + k); return i > 0 ? args[i + 1] : undefined; };
-const FPS = +(opt('fps') || 30), W = 1080, H = 1920, WORKERS = +(opt('workers') || 4), ONLY = opt('only');
-const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.wav': 'audio/wav' };
+const FPS = +(opt('fps') || 30), [W, H] = (opt('size') || '1080x1920').split('x').map(Number), WORKERS = +(opt('workers') || 4), ONLY = opt('only');
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.wav': 'audio/wav', '.bin': 'application/octet-stream' };
 const roots = [['/core/', path.join(HERE, 'core')], ['/node_modules/', path.join(HERE, 'node_modules')], ['/', dir]];
 const srv = http.createServer((q, r) => {
   const u = decodeURIComponent(q.url.split('?')[0]); const [pre, root] = roots.find(([p]) => u.startsWith(p));
@@ -16,14 +16,14 @@ const srv = http.createServer((q, r) => {
   if (!f.startsWith(root) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { r.writeHead(404); return r.end(); }
   r.writeHead(200, { 'content-type': TYPES[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r);
 });
-await new Promise(ok => srv.listen(0, '127.0.0.1', ok)); const URL_ = `http://127.0.0.1:${srv.address().port}/index.html`;
+await new Promise(ok => srv.listen(0, '127.0.0.1', ok)); const URL_ = `http://127.0.0.1:${srv.address().port}/index.html${opt('pagina') ? '#' + opt('pagina') : ''}`;
 const launch = () => pw.chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 const browser = await launch();
 async function open(br = browser) {
   const p = await br.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
   p.on('requestfailed', r => console.error('reqfail', r.url())); p.on('response', r => { if (r.status() >= 400) console.error('http', r.status(), r.url()); }); p.on('pageerror', e => console.error('pageerror:', e.message)); p.on('console', m => { if (m.type() !== 'log') console.error('console:', m.type(), m.text()); });
   if (args.includes('--cover')) await p.addInitScript(() => { window.COVER = 1; });
-  await p.goto(URL_); await p.waitForFunction(() => window.READY === true, null, { timeout: 300000 }); return p;
+  await p.goto(URL_); let bad; const fail = new Promise((_, no) => { bad = e => no(new Error('page failed before READY: ' + e.message)); }); p.on('pageerror', bad); await Promise.race([p.waitForFunction(() => window.READY === true, null, { timeout: 300000 }), fail]); p.off('pageerror', bad); fail.catch(() => {}); return p;
 }
 const p0 = await open(); const DUR = await p0.evaluate(() => window.DUR);
 if (ONLY !== 'video') {
